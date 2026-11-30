@@ -4,3 +4,4 @@
 - 16/11 — [Pesquisa de imagens em acervos para o MKUltra](2026-11-16-pesquisa-imagens-mkultra.md)
 - 22/11 — [Shorts "você criou", vozes do ElevenLabs e documentário do Golfo de Tonkin](2026-11-22-tonkin-e-shorts.md)
 - 23/11 — [Iceberg das Conspirações e os testes biológicos em cidades americanas](2026-11-23-iceberg-e-testes-biologicos.md)
+- 30/11 — [Análise quadro a quadro das referências 02 e 03 e comparação com o Rasura](2026-11-30-analise-referencias-02-03.md)
