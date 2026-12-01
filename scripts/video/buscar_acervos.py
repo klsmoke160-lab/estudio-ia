@@ -20,9 +20,15 @@ Imagens (busque em inglês; os museus respondem melhor ao nome do artista ou ao 
   eu    = Europeana (museus e arquivos europeus; só licenças reutilizáveis)
   ov    = Openverse (Flickr, museus e outros; só licenças que permitem uso comercial)
   nasa  = NASA Image Library (domínio público, salvo marcas e pessoas identificáveis)
+Com chave (gratuita; sem a chave, o acervo é pulado). Ver 02-ferramentas/acervos-de-imagem.md:
+  si    = Smithsonian Open Access (CC0; chave injetada pela rede do ambiente no cabeçalho X-Api-Key)
+  pex   = Pexels (fotos atuais; variável PEXELS_API_KEY)
+  pix   = Pixabay (fotos e ilustrações atuais; variável PIXABAY_API_KEY)
+  uns   = Unsplash (fotos atuais; variável UNSPLASH_ACCESS_KEY)
+  dpla  = Biblioteca Digital Pública dos EUA (arquivos e museus americanos; variável DPLA_API_KEY)
   img   = atalho: roda todos os acervos de imagem de uma vez
 """
-import json, re, sys, time, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.parse, urllib.request
 
 UA = "RasuraResearch/1.0 (documentary research)"
 def get(url, tries=4):
@@ -183,8 +189,73 @@ def nasa(q, n=6):
                     "direitos": "domínio público (NASA); não usar logotipo nem sugerir apoio da NASA"})
     return out
 
-FUNC = {"ia": ia, "wm": wm, "mix": mix, "met": met, "aic": aic, "cle": cle, "rijks": rijks, "loc": loc, "wel": wel, "eu": eu, "ov": ov, "nasa": nasa}
-IMAGENS = ["met", "aic", "cle", "rijks", "loc", "wel", "eu", "ov", "nasa", "wm"]
+def gjh(url, cab):
+    try:
+        req = urllib.request.Request(url, headers=dict({"User-Agent": UA}, **cab))
+        return json.loads(urllib.request.urlopen(req, timeout=40).read())
+    except Exception: return None
+
+AVISADO = set()
+def chave(var):
+    v = os.environ.get(var, "").strip()
+    if not v and var not in AVISADO:
+        AVISADO.add(var); print(f"  ({var} não configurada: acervo pulado)", file=sys.stderr)
+    return v
+
+def si(q, n=6):
+    # a chave é posta pela rede do ambiente (cabeçalho X-Api-Key); o Open Access só devolve itens CC0
+    d = gj("https://api.si.edu/openaccess/api/v1.0/search?" + urllib.parse.urlencode({"q": f'{q} AND online_media_type:"Images"', "rows": n * 2}))
+    out = []
+    for x in (((d or {}).get("response") or {}).get("rows") or []):
+        dn = (x.get("content") or {}).get("descriptiveNonRepeating") or {}
+        md = ((dn.get("online_media") or {}).get("media") or [{}])[0]
+        if not md.get("content"): continue
+        out.append({"fonte": "Smithsonian", "titulo": x.get("title"), "link": dn.get("record_link"), "arquivo": md.get("content"),
+                    "autor": (dn.get("data_source") or ""), "direitos": "CC0 (Smithsonian Open Access)"})
+        if len(out) >= n: break
+    return out
+
+def pex(q, n=6):
+    k = chave("PEXELS_API_KEY")
+    if not k: return []
+    d = gjh("https://api.pexels.com/v1/search?" + urllib.parse.urlencode({"query": q, "per_page": n}), {"Authorization": k})
+    return [{"fonte": "Pexels", "titulo": x.get("alt"), "autor": x.get("photographer"), "link": x.get("url"),
+             "arquivo": (x.get("src") or {}).get("original"), "tamanho": f"{x.get('width')}x{x.get('height')}",
+             "direitos": "Pexels License (uso comercial sem crédito obrigatório)"} for x in (d or {}).get("photos", [])]
+
+def pix(q, n=6):
+    k = chave("PIXABAY_API_KEY")
+    if not k: return []
+    d = gj("https://pixabay.com/api/?" + urllib.parse.urlencode({"key": k, "q": q, "per_page": max(3, n), "safesearch": "true"}))
+    return [{"fonte": "Pixabay", "titulo": x.get("tags"), "autor": x.get("user"), "link": x.get("pageURL"),
+             "arquivo": x.get("largeImageURL"), "tamanho": f"{x.get('imageWidth')}x{x.get('imageHeight')}",
+             "direitos": "Pixabay Content License (uso comercial sem crédito obrigatório)"} for x in (d or {}).get("hits", [])[:n]]
+
+def uns(q, n=6):
+    k = chave("UNSPLASH_ACCESS_KEY")
+    if not k: return []
+    d = gjh("https://api.unsplash.com/search/photos?" + urllib.parse.urlencode({"query": q, "per_page": n}), {"Authorization": "Client-ID " + k})
+    return [{"fonte": "Unsplash", "titulo": x.get("alt_description"), "autor": (x.get("user") or {}).get("name"),
+             "link": (x.get("links") or {}).get("html"), "arquivo": (x.get("urls") or {}).get("full"),
+             "direitos": "Unsplash License (uso comercial; dar crédito ao fotógrafo é pedido)"} for x in (d or {}).get("results", [])]
+
+def dpla(q, n=6):
+    k = chave("DPLA_API_KEY")
+    if not k: return []
+    d = gj("https://api.dp.la/v2/items?" + urllib.parse.urlencode({"q": q, "page_size": n * 2, "api_key": k, "sourceResource.type": "image"}))
+    out = []
+    for x in (d or {}).get("docs", []):
+        sr = x.get("sourceResource") or {}; tit = sr.get("title"); tit = tit[0] if isinstance(tit, list) else tit
+        dr = x.get("rights") or (sr.get("rights") or [""]); dr = dr[0] if isinstance(dr, list) else dr
+        if not x.get("object"): continue
+        out.append({"fonte": "DPLA/" + ((x.get("provider") or {}).get("name") or "?"), "titulo": tit, "link": x.get("isShownAt"),
+                    "arquivo": x.get("object"), "direitos": dr or "conferir a página do acervo de origem"})
+        if len(out) >= n: break
+    return out
+
+FUNC = {"ia": ia, "wm": wm, "mix": mix, "met": met, "aic": aic, "cle": cle, "rijks": rijks, "loc": loc, "wel": wel, "eu": eu, "ov": ov, "nasa": nasa,
+        "si": si, "pex": pex, "pix": pix, "uns": uns, "dpla": dpla}
+IMAGENS = ["met", "aic", "cle", "rijks", "loc", "wel", "eu", "ov", "nasa", "wm", "si", "pex", "pix", "uns", "dpla"]
 
 def buscar(c):
     r = []
