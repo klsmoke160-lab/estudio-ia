@@ -19,6 +19,11 @@ Imagens (busque em inglês; os museus respondem melhor ao nome do artista ou ao 
   wel   = Wellcome Collection (história da medicina e da ciência; tira as licenças não comerciais)
   eu    = Europeana (museus e arquivos europeus; só licenças reutilizáveis)
   ov    = Openverse (Flickr, museus e outros; só licenças que permitem uso comercial)
+Sem chave, pelo Openverse, no lugar dos acervos com chave:
+  smith = Smithsonian (12 museus e o arquivo do Smithsonian; CC0)
+  foto  = StockSnap (fotos atuais em alta resolução; CC0) — no lugar de Pexels, Pixabay e Unsplash
+  pd    = rawpixel (pinturas, gravuras e fotos antigas restauradas; CC0)
+  mus   = Brooklyn Museum, Biblioteca Pública de Nova York, Galeria Nacional da Dinamarca, museus nórdicos e outros
   nasa  = NASA Image Library (domínio público, salvo marcas e pessoas identificáveis)
 Com chave (gratuita; sem a chave, o acervo é pulado). Ver 02-ferramentas/acervos-de-imagem.md:
   si    = Smithsonian Open Access (CC0; chave injetada pela rede do ambiente no cabeçalho X-Api-Key)
@@ -170,14 +175,36 @@ def eu(q, n=6):
                     "arquivo": (x.get("edmIsShownBy") or x.get("edmPreview") or [""])[0], "direitos": (x.get("rights") or [""])[0]})
     return out
 
-def ov(q, n=6):
-    d = gj("https://api.openverse.org/v1/images/?" + urllib.parse.urlencode({"q": q, "page_size": n, "license_type": "commercial"}))
+def ov(q, n=6, fontes=None, rotulo="Openverse"):
+    par = {"q": q, "page_size": n, "license_type": "commercial"}
+    if fontes: par["source"] = ",".join(fontes)
+    d = gj("https://api.openverse.org/v1/images/?" + urllib.parse.urlencode(par))
     out = []
     for x in (d or {}).get("results", []):
-        out.append({"fonte": "Openverse/" + (x.get("source") or "?"), "titulo": x.get("title"), "autor": x.get("creator"),
+        lic = (x.get("license") or "").lower()
+        nota = {"cc0": "CC0 (domínio público)", "pdm": "domínio público"}.get(lic) or \
+               f"CC {lic.upper()} {x.get('license_version') or ''}".strip() + " (dar crédito ao autor)"
+        out.append({"fonte": f"{rotulo}/{x.get('source') or '?'}", "titulo": x.get("title"), "autor": x.get("creator"),
                     "link": x.get("foreign_landing_url"), "arquivo": x.get("url"), "tamanho": f"{x.get('width')}x{x.get('height')}",
-                    "direitos": f"CC {x.get('license', '').upper()} {x.get('license_version') or ''}".strip() + " (dar crédito ao autor se for BY)"})
+                    "direitos": nota})
     return out
+
+# Substitutos sem chave, pelo Openverse (API oficial e aberta), separados por fonte
+SMITH = ["smithsonian_national_museum_of_natural_history", "smithsonian_american_history_museum", "smithsonian_portrait_gallery",
+         "smithsonian_air_and_space_museum", "smithsonian_institution_archives", "smithsonian_american_art_museum",
+         "smithsonian_african_american_history_museum", "smithsonian_postal_museum", "smithsonian_cooper_hewitt_museum",
+         "smithsonian_freer_gallery_of_art", "smithsonian_hirshhorn_museum", "smithsonian_gardens"]
+MUSEUS = ["brooklynmuseum", "nypl", "smk", "digitaltmuseum", "finnish_heritage_agency", "museumsvictoria", "bib_gulbenkian"]
+def smith(q, n=6):
+    r = ov(q, n, SMITH, "Smithsonian (via Openverse)")
+    for x in r: x["arquivo"] = re.sub(r"&max=\d+", "", x.get("arquivo") or "")   # sem o limite de 1024 px
+    return r
+def foto(q, n=6):
+    r = ov(q, n, ["stocksnap"], "StockSnap (via Openverse)")
+    for x in r: x["direitos"] += "; o arquivo é a prévia de 960 px: a resolução cheia se baixa na página do link"
+    return r
+pd = lambda q, n=6: ov(q, n, ["rawpixel"], "rawpixel domínio público (via Openverse)")
+mus = lambda q, n=6: ov(q, n, MUSEUS, "Museus (via Openverse)")
 
 def nasa(q, n=6):
     d = gj("https://images-api.nasa.gov/search?" + urllib.parse.urlencode({"q": q, "media_type": "image"}))
@@ -254,8 +281,12 @@ def dpla(q, n=6):
     return out
 
 FUNC = {"ia": ia, "wm": wm, "mix": mix, "met": met, "aic": aic, "cle": cle, "rijks": rijks, "loc": loc, "wel": wel, "eu": eu, "ov": ov, "nasa": nasa,
-        "si": si, "pex": pex, "pix": pix, "uns": uns, "dpla": dpla}
-IMAGENS = ["met", "aic", "cle", "rijks", "loc", "wel", "eu", "ov", "nasa", "wm", "si", "pex", "pix", "uns", "dpla"]
+        "si": si, "pex": pex, "pix": pix, "uns": uns, "dpla": dpla,
+        "smith": smith, "foto": foto, "pd": pd, "mus": mus}
+IMAGENS = ["met", "aic", "cle", "rijks", "loc", "wel", "eu", "smith", "mus", "pd", "foto", "ov", "nasa", "wm"]
+# os acervos com chave só entram no atalho "img" quando a chave existe
+IMAGENS += [k for k, v in (("si", None), ("pex", "PEXELS_API_KEY"), ("pix", "PIXABAY_API_KEY"), ("uns", "UNSPLASH_ACCESS_KEY"),
+            ("dpla", "DPLA_API_KEY")) if v and os.environ.get(v)]
 
 def buscar(c):
     r = []

@@ -32,7 +32,8 @@
 | Pintura, gravura, desenho e mapa antigo (o visual "dark academy" da referência 03) | Metropolitan, Art Institute of Chicago, Cleveland, Rijksmuseum, Europeana | Script (`met`, `aic`, `cle`, `rijks`, `eu`). Met, Art Institute e Cleveland só devolvem obra em domínio público; no Rijksmuseum, confira a página. Busque em inglês, pelo tema ("court jester", "plague", "execution") ou pelo nome do pintor |
 | Medicina, ciência, doença, laboratório antigo | Wellcome Collection | Script (`wel`). Gravuras e fotos de história da medicina; licença por imagem |
 | Espaço, foguete, Terra vista de cima | NASA Image Library | Script (`nasa`) |
-| Foto atual com licença aberta | Openverse (junta Flickr, museus e outros) | Script (`ov`), só licenças que permitem uso comercial |
+| Foto atual com licença aberta | StockSnap (CC0) e Openverse (junta Flickr, museus e outros) | Script (`foto` para StockSnap; `ov` para tudo), só licenças que permitem uso comercial |
+| Smithsonian, pinturas restauradas e outros museus | Smithsonian, rawpixel, Brooklyn, Biblioteca Pública de Nova York, Galeria Nacional da Dinamarca | Script (`smith`, `pd`, `mus`), pelo Openverse e sem chave |
 | Documento e investigação | CIA Reading Room (`cia.gov/readingroom`), FBI Vault, Senado e Congresso dos EUA | Busca na web com `site:cia.gov/readingroom`. O FBI Vault bloqueia acesso automático daqui |
 | Foto oficial de pessoa pública dos EUA | Wikimedia Commons (retratos da CIA, Marinha, Casa Branca), bibliotecas presidenciais (ex.: Ford Library) | Script, depois a página do arquivo |
 | Reportagem profissional | AP Archive, British Pathé, Getty | Só com licença paga. Nunca baixar e usar sem comprar |
@@ -72,7 +73,7 @@ python3 scripts/video/buscar_acervos.py --rapido "subway crowd" loc,ov      # s�
 
 O `consultas.json` lista os trechos com as buscas de cada acervo:
 - filmes: `ia` (Internet Archive) e `mix` (Mixkit);
-- imagens: `wm`, `met`, `aic`, `cle`, `rijks`, `loc`, `wel`, `eu`, `ov`, `nasa`;
+- imagens: `wm`, `met`, `aic`, `cle`, `rijks`, `loc`, `wel`, `eu`, `smith`, `mus`, `pd`, `foto`, `ov`, `nasa` (e, se houver chave, `si`, `pex`, `pix`, `uns`, `dpla`: ver `02-ferramentas/acervos-de-imagem.md`);
 - `img` roda todos os acervos de imagem de uma vez. Ex.: `[{"id":"t01","ia":["subway 1960s"],"img":["plague doctor"]}]`.
 
 O resultado traz título, data, link da página, link direto do arquivo e licença de cada achado. Depois:

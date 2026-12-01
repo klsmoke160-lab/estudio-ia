@@ -2,7 +2,22 @@
 
 > Data: 2026-12-01 · Tipo: guia · Status: vigente
 
-**Resumo:** cinco acervos que o `scripts/video/buscar_acervos.py` só consulta com uma chave gratuita de cada serviço: Smithsonian, Pexels, Pixabay, Unsplash e a Biblioteca Digital Pública dos EUA (DPLA). Sem a chave, o acervo é pulado e o resto da busca funciona normalmente. Os outros doze acervos do buscador não precisam de chave (ver `06-metodo/pesquisa-de-imagens.md`).
+**Resumo:** cinco acervos que o `scripts/video/buscar_acervos.py` só consulta com uma chave gratuita de cada serviço: Smithsonian, Pexels, Pixabay, Unsplash e a Biblioteca Digital Pública dos EUA (DPLA). **Eles são opcionais:** desde 01/12 o buscador tem substitutos sem chave, pelo Openverse (tabela abaixo). Sem a chave, o acervo é pulado e fica fora do atalho `img`.
+
+## Substitutos sem chave (já funcionam)
+
+O Openverse é uma API oficial e aberta que reúne acervos com licença livre. O buscador consulta fontes dele em separado:
+
+| No lugar de | Use | O que traz | Licença |
+|---|---|---|---|
+| Smithsonian | `smith` | 12 museus e o arquivo do Smithsonian (laboratórios antigos, retratos, aviação, história americana) | CC0 |
+| Pexels, Pixabay e Unsplash | `foto` (StockSnap) | Fotos atuais em alta resolução: cidade, metrô, objetos, ambientes | CC0. O arquivo do resultado é uma prévia de 960 px; a resolução cheia se baixa na página do link |
+| Pexels, Pixabay e Unsplash (fotos e pinturas antigas) | `pd` (rawpixel) | Pinturas, gravuras e fotos antigas restauradas | CC0 |
+| DPLA | `mus` e `loc` | `mus`: Brooklyn Museum, Biblioteca Pública de Nova York, Galeria Nacional da Dinamarca e museus nórdicos. `loc`: Biblioteca do Congresso | Varia por item; o resultado diz qual |
+
+**O que não fazer:** buscar direto nas páginas do Pexels, do Pixabay ou do Unsplash, ou usar os endereços internos dos sites deles, para fugir da chave. Isso contorna o controle de acesso dos serviços; o ambiente bloqueia, e com razão.
+
+## Acervos com chave (opcionais)
 
 - **Como acessar:** `python3 scripts/video/buscar_acervos.py --rapido "tema em inglês"` ou o campo `img` no `consultas.json`. Códigos: `si`, `pex`, `pix`, `uns`, `dpla`.
 - **Credenciais:** nenhuma chave fica nesta pasta. Onde cada uma é guardada está na tabela abaixo.
