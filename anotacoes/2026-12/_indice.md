@@ -1,0 +1,1 @@
+- 01/12 — [Acervos de imagem sem chave e títulos que estouraram no nicho](2026-12-01-acervos-e-titulos.md)
