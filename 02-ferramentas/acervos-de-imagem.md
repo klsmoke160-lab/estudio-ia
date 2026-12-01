@@ -1,4 +1,4 @@
-# Acervos de imagem com chave
+# Acervos de imagem: substitutos sem chave e acervos com chave
 
 > Data: 2026-12-01 · Tipo: guia · Status: vigente
 
