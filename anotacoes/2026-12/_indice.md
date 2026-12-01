@@ -1,1 +1,2 @@
+- 01/12 — [Vídeo novo: os segredos sombrios da Bíblia do Diabo](2026-12-01-biblia-do-diabo.md)
 - 01/12 — [Acervos de imagem sem chave e títulos que estouraram no nicho](2026-12-01-acervos-e-titulos.md)
