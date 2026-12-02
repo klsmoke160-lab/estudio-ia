@@ -1,0 +1,114 @@
+{
+ "reconhecido_pct": 89.7,
+ "fracas": [
+  {
+   "i": 0,
+   "ok": "4/7",
+   "texto": "Este livro pesa setenta e cinco quilos.",
+   "ouvido": "Este livro pesa 75 quilos."
+  },
+  {
+   "i": 12,
+   "ok": "5/11",
+   "texto": "Cada folha mede oitenta e nove centímetros por quarenta e nove.",
+   "ouvido": "Cada folha mede 89 centímetros por 49."
+  },
+  {
+   "i": 16,
+   "ok": "6/10",
+   "texto": "As letras têm entre dois e meio e três milímetros.",
+   "ouvido": "As letras têm entre 2 ,5 e 3 milímetros."
+  },
+  {
+   "i": 26,
+   "ok": "1/2",
+   "texto": "Talvez trinta.",
+   "ouvido": "talvez 30."
+  },
+  {
+   "i": 35,
+   "ok": "2/3",
+   "texto": "São nomes tchecos.",
+   "ouvido": "São nomes Checos."
+  },
+  {
+   "i": 38,
+   "ok": "9/13",
+   "texto": "Ele traz são Procópio, que só virou santo em mil duzentos e quatro.",
+   "ouvido": "Ele traz São Procópio, que só virou santo em 1204."
+  },
+  {
+   "i": 39,
+   "ok": "9/15",
+   "texto": "Traz o bispo André de Praga, que morreu em mil duzentos e vinte e três.",
+   "ouvido": "Traz o bispo André de Praga, que morreu em 1223."
+  },
+  {
+   "i": 41,
+   "ok": "7/17",
+   "texto": "Então o livro foi terminado entre mil duzentos e vinte e quatro e mil duzentos e trinta.",
+   "ouvido": "Então o livro foi terminado entre 1224 e 1230."
+  },
+  {
+   "i": 44,
+   "ok": "0/1",
+   "texto": "Inclusus.",
+   "ouvido": ""
+  },
+  {
+   "i": 91,
+   "ok": "14/24",
+   "texto": "Em mil duzentos e noventa e cinco, os monges de Podlažice deram o livro como garantia de um empréstimo a outro mosteiro, em Sedlec.",
+   "ouvido": "Em 1295, os monjes de Podladitse deram o livro como garantia de um pré -estimo a outro mosteiro, em Sedlitz."
+  },
+  {
+   "i": 95,
+   "ok": "10/16",
+   "texto": "Até que, em mil quinhentos e noventa e quatro, chegou às mãos de um colecionador obsessivo.",
+   "ouvido": "Até que, em 1594, chegou as mãos de um colecionador obsessivo."
+  },
+  {
+   "i": 98,
+   "ok": "3/5",
+   "texto": "E se interessava por ocultismo.",
+   "ouvido": "Isso interessava por ocultismo. Pegou"
+  },
+  {
+   "i": 104,
+   "ok": "3/10",
+   "texto": "Dezesseis de julho de mil seiscentos e quarenta e oito.",
+   "ouvido": "de julho de 1648"
+  },
+  {
+   "i": 114,
+   "ok": "11/18",
+   "texto": "Em mil seiscentos e quarenta e nove, o livro do diabo chega a Estocolmo como despojo de guerra.",
+   "ouvido": "Em 1649, o livro do diabo chega a estocolmo como o Dispojo de Guerra,"
+  },
+  {
+   "i": 118,
+   "ok": "3/10",
+   "texto": "Sete de maio de mil seiscentos e noventa e sete.",
+   "ouvido": "de maio de 1697."
+  },
+  {
+   "i": 120,
+   "ok": "8/17",
+   "texto": "A biblioteca do castelo tinha vinte e quatro mil e quinhentos livros e mil e quatrocentos manuscritos.",
+   "ouvido": "A biblioteca do castelo tinha 24 .500 livros e 1 .400 manuscritos."
+  },
+  {
+   "i": 121,
+   "ok": "4/7",
+   "texto": "Sobraram seis mil livros e trezentos manuscritos.",
+   "ouvido": "Sobraram 6 .000 livros e 300 manuscritos."
+  },
+  {
+   "i": 135,
+   "ok": "15/22",
+   "texto": "E em mil oitocentos e setenta e oito, quando a biblioteca mudou de prédio, o bibliotecário-chefe fez questão de uma entrada teatral:",
+   "ouvido": "E em 1878, quando a biblioteca mudou de prédio, o bibliotecario -chefe fez questão de uma entrada teatral."
+  }
+ ],
+ "pausa_mediana": 0.53
+}
