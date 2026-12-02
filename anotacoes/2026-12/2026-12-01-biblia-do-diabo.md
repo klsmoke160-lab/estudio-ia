@@ -19,4 +19,5 @@
   - **Wikimedia:** recusa downloads em série com erro 429 e manda usar as miniaturas de tamanho padrão (`/thumb/.../1920px-nome`). Mesmo assim, recusou alguns pedidos; o Museu Nacional da Suécia, pela Europeana, tinha as mesmas obras.
   - **Servidor IIIF do Museu Nacional:** entrega no máximo 1000 px por pedido. A imagem maior sai pedindo regiões e juntando (`scripts/video/iiif_mosaico.py`).
   - **Disco:** o modelo grande de transcrição (Whisper large-v3-turbo, 1,6 GB) era só cache e foi apagado; se algum script precisar dele, baixa de novo.
-- **Próximo:** narração. São 9.460 caracteres, e a conta do ElevenLabs tem só 620. Depende do dono: outra conta, plano pago ou a voz dele.
+- **Narração (02/12):** o dono trocou de conta; voz Davi gerada e o vídeo final montado: `render/biblia-do-diabo-v1.mp4`, 10:53. Capa refeita no padrão das capas que estouraram no tema (foto de 1929 da biblioteca).
+- **Próximo:** publicar com a capa A e testar a B no "Testar e comparar". A narração é de conta gratuita: regerar num plano pago antes de monetizar.

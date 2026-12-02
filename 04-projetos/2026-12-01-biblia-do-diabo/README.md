@@ -1,6 +1,6 @@
 # Os segredos sombrios da Bíblia do Diabo
 
-> Data: 2026-12-01 · Tipo: projeto · Status: roteiro, imagens, montagem de ensaio e capa prontos; narração parada por falta de crédito de voz
+> Data: 2026-12-01 · Tipo: projeto · Status: v1 montada e conferida; narração de conta gratuita do ElevenLabs (sem licença comercial)
 
 **Resumo:** documentário longo do Rasura (cerca de 11 min, 1.644 palavras, 10 capítulos) sobre o Codex Gigas, o maior manuscrito medieval que sobreviveu, conhecido como Bíblia do Diabo. O tema saiu da pesquisa de títulos de 01/12: "The Dark Secrets of the Devil's Bible" fez 740 vezes a média do próprio canal. O próprio livro é o documento: as 310 folhas estão digitalizadas e liberadas pela Biblioteca Nacional da Suécia.
 
@@ -60,6 +60,10 @@ Refeita em 02/12 a partir da pesquisa das capas do tema: as que mais passaram da
 - `render/capa-A.jpg` (principal): "ESCRITA EM UMA NOITE?" e a etiqueta "75 KG". A pergunta é respondida no vídeo (não).
 - `render/capa-B.jpg`: sem texto, com um círculo vermelho no diabo. Boa para o "Testar e comparar".
 - `render/capa.jpg`: a primeira versão (rosto do diabo recortado e título grande).
+
+## Versão final (02/12)
+
+`render/biblia-do-diabo-v1.mp4`: **10:53, 171 planos, -16 LUFS**, voz Davi (`eleven_v4`), 9.257 caracteres em duas partes juntadas com 1,2 s de silêncio. Alinhamento com 89,7% das palavras reconhecidas; a diferença é quase toda número escrito em algarismo pelo transcritor. O alinhador perdeu o fim de "16 de julho de 1648" e "7 de maio de 1697"; ouvido no áudio que foram faladas inteiras, e os tempos corrigidos na timeline. Conferido: voz batendo com a legenda no começo e no meio, rótulos das datas no lugar.
 
 ## Montagem de ensaio
 

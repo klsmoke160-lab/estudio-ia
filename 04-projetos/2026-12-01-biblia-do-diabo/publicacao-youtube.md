@@ -1,6 +1,6 @@
 # Publicação — Os segredos sombrios da Bíblia do Diabo
 
-> Data: 2026-12-01 · Tipo: publicação · Status: pronto para subir quando o vídeo for montado com a voz
+> Data: 2026-12-01 · Tipo: publicação · Status: pronto para subir
 
 **Resumo:** título, descrição, capítulos e etiquetas do vídeo sobre o Codex Gigas. Capa principal: `render/capa-A.jpg`; para testar contra ela: `render/capa-B.jpg`.
 
@@ -39,19 +39,17 @@ Pinturas e gravuras em domínio público: Metropolitan Museum of Art, Nationalmu
 
 ## Capítulos
 
-(preencher com os tempos reais depois da narração)
-
 ```
 0:00 O livro de 75 quilos
-0:00 O livro de verdade
-0:00 Quem escreveu
-0:00 O que tem dentro
-0:00 A página do diabo
-0:00 O dono que não devolveu
-0:00 O saque de Praga
-0:00 O fogo
-0:00 A lenda se espalha
-0:00 O que o documento prova
+0:41 O livro de verdade
+2:04 Quem escreveu
+3:12 O que tem dentro
+4:25 A página do diabo
+5:45 O dono que não devolveu
+6:48 O saque de Praga
+7:46 O fogo
+8:33 A lenda se espalha
+9:27 O que o documento prova
 ```
 
 ## Etiquetas
