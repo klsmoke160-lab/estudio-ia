@@ -50,7 +50,16 @@ O 1 ganhou porque segue a fórmula que mais estourou na pesquisa de títulos (co
 
 - **Codex Gigas:** digitalização da Biblioteca Nacional da Suécia (HS A 148), publicada na World Digital Library / Biblioteca do Congresso dos EUA. Uso livre com o crédito "foto Per B. Adolphson, The National Library of Sweden, HS A 148". Arquivos em `/home/user/mk/codex/pag/`.
 - **Pinturas e gravuras (domínio público):** Rudolfo II por Hans von Aachen e círculo (Wikimedia); Salão Vladislav (1607) e Praga de Hollar (1649) (Wikimedia); Callot, "Misérias da guerra" (1633 e 1636, Metropolitan); rainha Cristina e o incêndio de 1697 de Höckert (Nationalmuseum de Estocolmo, via Europeana); ruínas do castelo (Wikimedia); gravura de monge no scriptorium (Wikimedia); monge escriba em bronze, tentação de Cristo, Dürer e Fausto (Metropolitan); dois diabos (Art Institute of Chicago); lenda de Teófilo (Koninklijke Bibliotheek, via Europeana). Lista com links em `/home/user/mk/codex/img/creditos.json` e `creditos_nm.txt`.
+- **Fotos antigas da Biblioteca Nacional da Suécia** (publicadas no site dela): funcionário com o códice aberto (1929), foto estereoscópica (1906), gravura do incêndio (1697) e autorretrato de Strindberg (1886). Arquivos em `/home/user/mk/codex/kb/`.
 - **Clima:** Mixkit e Pexels (licença gratuita), já usados no vídeo do MKUltra.
+
+## Capa
+
+Refeita em 02/12 a partir da pesquisa das capas do tema: as que mais passaram da média do canal (741x, 659x, 160x) mostram o livro real como objeto, aberto na página do diabo, com uma pessoa dando a escala e pouco texto. A capa nova usa a foto de 1929 da Biblioteca Nacional da Suécia, em sépia, com o traço do diabo em vermelho.
+
+- `render/capa-A.jpg` (principal): "ESCRITA EM UMA NOITE?" e a etiqueta "75 KG". A pergunta é respondida no vídeo (não).
+- `render/capa-B.jpg`: sem texto, com um círculo vermelho no diabo. Boa para o "Testar e comparar".
+- `render/capa.jpg`: a primeira versão (rosto do diabo recortado e título grande).
 
 ## Montagem de ensaio
 

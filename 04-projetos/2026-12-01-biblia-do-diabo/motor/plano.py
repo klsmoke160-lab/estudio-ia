@@ -74,6 +74,10 @@ FOTOS = {
     "durer":      (I("diabo_1.jpg"), 0.45, "Albrecht Dürer, O cavaleiro, a morte e o diabo (1513) · Metropolitan Museum, domínio público"),
     "fausto":     (I("diabo_3.jpg"), 0.50, "Fausto e Margarida (c. 1826–27) · Metropolitan Museum, domínio público"),
     "diabos":     (I("diabo_4.jpg"), 0.45, "Dois diabos, desenho · Art Institute of Chicago, domínio público"),
+    "kb1929":     ("/home/user/mk/codex/kb/homem1929a.jpg", 0.45, "Funcionário com o Codex Gigas, Biblioteca Nacional da Suécia, 1929"),
+    "kb1906":     ("/home/user/mk/codex/kb/estereo1906.jpg", 0.40, "Codex Gigas em foto estereoscópica de 1906 · Biblioteca Nacional da Suécia"),
+    "fogo1697":   ("/home/user/mk/codex/kb/incendio1697.jpg", 0.50, "O incêndio do castelo de Estocolmo, gravura de 1697 · Biblioteca Nacional da Suécia"),
+    "strindberg": ("/home/user/mk/codex/kb/strindberg.jpg", 0.30, "August Strindberg, autorretrato fotográfico (1886) · Biblioteca Nacional da Suécia"),
     "teofilo":    (I("teofilo.jpg"), 0.55, "A lenda de Teófilo, manuscrito do século XIV · Koninklijke Bibliotheek, domínio público"),
 }
 
@@ -96,7 +100,7 @@ AVISO = "PÁGINAS ORIGINAIS DO CODEX GIGAS · PINTURAS E GRAVURAS DE DOMÍNIO P�
 
 R = [
 # ABERTURA — gancho: o objeto. Primeiro quadro: o diabo na página inteira, aproximando devagar (abertura segurada)
-("Este livro pesa setenta e cinco quilos", Dc("lombada")), ("Cada página tem quase um metro de", Dc("lado")),
+("Este livro pesa setenta e cinco quilos", Dc("lombada")), ("Cada página tem quase um metro de", Fo("kb1929")),
 ("E perto do fim, numa página inteira", Dc("diabo")),
 ("Diz a lenda que um monge foi", Fo("escriba") + NEVOA), ("Quando percebeu que não ia conseguir, chamou", Fo("diabos")),
 ("O diabo terminou o livro.", Dc("diabo_rosto")), ("E cobrou o preço.", PAPELFOGO),
@@ -166,7 +170,7 @@ R = [
 ("Em mil seiscentos e quarenta e nove", Fo("praga1649")), ("Vai para a coleção da rainha Cristina", Fo("cristina")),
 ("Quando Cristina abdicou do trono e se", Fo("cristina2")), ("O Codex Gigas ela deixou para trás.", Dc("capa")),
 # O FOGO
-("Sete de maio de mil seiscentos e", LAREIRA), ("O castelo real de Estocolmo, chamado Três", Fo("fogo")),
+("Sete de maio de mil seiscentos e", Fo("fogo1697")), ("O castelo real de Estocolmo, chamado Três", Fo("fogo")),
 ("A biblioteca do castelo tinha vinte e", ESTANTE), ("Sobraram seis mil livros e trezentos manuscritos.", PAPELFOGO),
 ("O Codex Gigas está entre os que", Dc("lado")), ("Porque alguém, no meio das chamas, jogou", Fo("fogo") + LAREIRA),
 ("Conta-se que o livro caiu em cima", Fo("fogo")), ("A própria biblioteca diz que essa parte", Fo("ruinas")),
@@ -175,8 +179,8 @@ R = [
 # A LENDA SE ESPALHA
 ("Em mil oitocentos e cinquenta e oito", ESTANTE), ("Viu os livros descendo das estantes e", ESTANTE),
 ("De manhã, encontraram o zelador encolhido debaixo", NEVOA), ("Segundo a anedota, ele nunca mais foi", Dc("diabo")),
-("Nos anos de mil oitocentos e setenta", ESTANTE), ("Tirou o livro da prateleira, acendeu fósforos", FOSFORO),
-("E em mil oitocentos e setenta e", NEVOA), ("no dia de Ano-Novo, o zelador puxou", Dc("lombada")),
+("Nos anos de mil oitocentos e setenta", Fo("strindberg")), ("Tirou o livro da prateleira, acendeu fósforos", FOSFORO),
+("E em mil oitocentos e setenta e", Fo("kb1906")), ("no dia de Ano-Novo, o zelador puxou", Dc("lombada")),
 # O QUE O DOCUMENTO PROVA
 ("A biblioteca que guarda o Codex Gigas", Dc("texto")), ("Ela tem até uma origem conhecida.", Fo("teofilo")),
 ("É uma variação da lenda de Teófilo", Fo("teofilo")), ("A mesma história que, séculos depois, viraria", Fo("fausto")),

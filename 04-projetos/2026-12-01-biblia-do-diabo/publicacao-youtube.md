@@ -2,7 +2,7 @@
 
 > Data: 2026-12-01 · Tipo: publicação · Status: pronto para subir quando o vídeo for montado com a voz
 
-**Resumo:** título, descrição, capítulos e etiquetas do vídeo sobre o Codex Gigas. Capa: `render/capa.jpg`.
+**Resumo:** título, descrição, capítulos e etiquetas do vídeo sobre o Codex Gigas. Capa principal: `render/capa-A.jpg`; para testar contra ela: `render/capa-B.jpg`.
 
 ## Título
 
@@ -32,7 +32,7 @@ FONTES
 • Codex Gigas, HS A 148, Biblioteca Nacional da Suécia, foto Per B. Adolphson (digitalização completa na World Digital Library / Biblioteca do Congresso dos EUA).
 
 IMAGENS
-Páginas: Codex Gigas, The National Library of Sweden, HS A 148, foto Per B. Adolphson.
+Páginas: Codex Gigas, The National Library of Sweden, HS A 148, foto Per B. Adolphson. Fotos antigas (1906, 1929) e gravura do incêndio de 1697: Biblioteca Nacional da Suécia.
 Pinturas e gravuras em domínio público: Metropolitan Museum of Art, Nationalmuseum (Estocolmo), Art Institute of Chicago, Koninklijke Bibliotheek, Wikimedia Commons. Nenhuma imagem gerada por inteligência artificial.
 
 #codexgigas #bibliadodiabo #historia #misterio #documentario
