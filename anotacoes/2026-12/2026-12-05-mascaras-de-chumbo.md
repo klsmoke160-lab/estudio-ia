@@ -33,3 +33,4 @@ Gerar a voz (voz Davi, `eleven_v4`, uma geração por parte), rodar o `tratar_na
 - Pesquisadas as 20 capas mais vistas do caso no YouTube. Análise em `03-referencias/analises/2026-12-05-capas-mascaras-de-chumbo.md`.
 - Capa H (`render/capa-H.jpg`, script `capa/capa_h.py`): dois rostos grandes com chapas de chumbo nos olhos (o recurso mais repetido) e a figura encapuzada no meio (a nossa diferença). Sem letreiro.
 - Título trocado: o antigo era quase igual ao do Mistere (368 mil). Novo: "Máscaras de Chumbo: a palavra "seita" não aparece em nenhum jornal de 1966".
+- O dono achou que a capa H "não combinou": misturava três linguagens (foto gráfica, chapa desenhada e filmagem colorida). Feitas I (tudo em retícula de jornal sobre papel velho, chapas pretas, um traço vermelho) e J (tudo no escuro, luz de vela de baixo), script `capa/capa_ij.py`. Lição: numa capa, todos os elementos passam pelo mesmo tratamento.

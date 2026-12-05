@@ -2,7 +2,7 @@
 
 > Data: 2026-12-05 · Tipo: publicação · Status: pronto; narração enviada pelo dono (voz clonada no KikiVoice)
 
-**Resumo:** título, descrição, capítulos e etiquetas do vídeo sobre o grupo de Campos no caso das máscaras de chumbo. Capa principal: `render/capa-H.jpg` (modelada nas 20 capas mais vistas do caso, análise em `03-referencias/analises/2026-12-05-capas-mascaras-de-chumbo.md`; feita por `capa/capa_h.py`). Outras capas minimalistas sem letreiro: `render/capa-C.jpg` (faixa de chumbo nos olhos), `capa-D.jpg` (Manoel e o trecho "colocar as máscaras de chumbo") e `capa-E.jpg` (os dois rostos e um traço vermelho), `capa-F.jpg` (velas) e `capa-G.jpg` (figura encapuzada), feitas por `capa/capa_minimal.py`. Com letreiro: `render/capa-A.jpg` e `capa-B.jpg`.
+**Resumo:** título, descrição, capítulos e etiquetas do vídeo sobre o grupo de Campos no caso das máscaras de chumbo. Capas para escolher: `render/capa-I.jpg` (jornal) e `capa-J.jpg` (luz de vela), feitas por `capa/capa_ij.py`. Recusada pelo dono: `render/capa-H.jpg` (modelada nas 20 capas mais vistas do caso, análise em `03-referencias/analises/2026-12-05-capas-mascaras-de-chumbo.md`; feita por `capa/capa_h.py`). Outras capas minimalistas sem letreiro: `render/capa-C.jpg` (faixa de chumbo nos olhos), `capa-D.jpg` (Manoel e o trecho "colocar as máscaras de chumbo") e `capa-E.jpg` (os dois rostos e um traço vermelho), `capa-F.jpg` (velas) e `capa-G.jpg` (figura encapuzada), feitas por `capa/capa_minimal.py`. Com letreiro: `render/capa-A.jpg` e `capa-B.jpg`.
 
 ## Título
 
