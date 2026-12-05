@@ -41,19 +41,21 @@ TERMOS = {
 }
 # títulos que denunciam canal fora do nicho (drama de ficção, filme completo, jogo, esporte)
 FORA = re.compile(r"full movie|【|drama|novela|\bCEO\b|millionaire|millonario|milionário|billionaire|ex-wife|\bGTA\b|recap|"
-                  r"\blore\b|minecraft|fortnite|roblox|tennis|futebol|fútbol|bitcoin", re.I)
+                  r"\blore\b|minecraft|fortnite|roblox|resident evil|tennis|futebol|fútbol|bitcoin|revenge|steven seagal|denzel", re.I)
 # palavras do nicho: pelo menos NICHO_MIN dos títulos longos do canal precisam ter uma
 NICHO = re.compile(r"myst|mist[eé]r|segred|secret|geheim|ocult|hidden|verborg|cach[eé]|verdad|truth|wahrheit|v[ée]rit|"
                    r"histor|geschicht|\bcaso|\bcase\b|\bfall\b|affaire|desapare|disappear|vanish|verschwund|disparu|"
                    r"document|doku|archiv|\bfiles\b|akte|dossier|declass|desclas|enigm|r[äa]tsel|[ée]nigme|\bdark|oscur|sombri|"
                    r"sombre|dunkl|proibid|prohib|forbidden|verboten|interdit|crim|verbrechen|assassin|murder|\bmord|lenda|leyenda|"
                    r"legend|l[ée]gende|\bufo|ovni|ancient|antig|antik|ancien|guerra|\bwar\b|krieg|guerre|nazi|\bcia\b|\bfbi\b|"
-                   r"maldi|cursed|verflucht|maudit|inexplic|unexplain|unerkl|real(ly|mente)|wirklich|vraiment|realmente", re.I)
+                   r"maldi|cursed|verflucht|maudit|inexplic|unexplain|unerkl|real(ly|mente)|wirklich|vraiment|realmente|fatal|trag[eé]d|"
+                   r"queda|crash|absturz|cat[áa]strof|katastroph|desastre|disaster|catastroph|ungl[üu]ck|naufr|shipwreck|"
+                   r"untergang|expedi|sobreviv|surviv|[üu]berleb|survi|acident|accident|unfall|morre|morto|muert|death|\btod\b|\bmorts?\b", re.I)
 NICHO_MIN = 0.4
 STOP = {
     "pt": "o os as do da dos das não um uma com por para que é foi ele ela isso como quando você seu sua".split(),
     "es": "el los las del una por para que es fue él ella esto como cuando qué su sus lo porque".split(),
-    "en": "the of and to in is was what why how that this he she they his her when who".split(),
+    "en": "the of and to is what why how that this he she they his her who you are were".split(),
     "de": "der die das und ist nicht ein eine was wie mit den dem im zu auf er sie warum wer".split(),
     "fr": "le les des et est une du qui pas ce cette il elle pourquoi comment dans sur au aux".split(),
 }
@@ -137,9 +139,17 @@ def main():
     ap.add_argument("saida"); ap.add_argument("--dias", type=int, default=21); ap.add_argument("--min-views", type=int, default=10000)
     ap.add_argument("--idiomas", default="pt,es,en,de,fr"); ap.add_argument("--termos", help="arquivo com linhas 'idioma:termo'")
     ap.add_argument("--por-busca", type=int, default=40); ap.add_argument("--max-shorts", type=float, default=0.25)
+    ap.add_argument("--reusar", action="store_true", help="não busca de novo: refiltra o brutos.json da pasta")
     a = ap.parse_args()
     O = pathlib.Path(a.saida); (O / "capas").mkdir(parents=True, exist_ok=True)
     langs = a.idiomas.split(",")
+    if a.reusar:
+        B = json.load(open(O / "brutos.json")); achados, C = B["achados"], B["canais"]
+    else:
+        achados, C = buscar_tudo(a, langs, O)
+    filtrar(a, langs, O, achados, C)
+
+def buscar_tudo(a, langs, O):
     termos = [(l, t) for l in langs for t in TERMOS[l]]
     if a.termos:
         termos = [tuple(x.split(":", 1)) for x in pathlib.Path(a.termos).read_text().splitlines() if ":" in x]
@@ -155,6 +165,9 @@ def main():
     with cf.ThreadPoolExecutor(8) as ex:
         C = [c for c in ex.map(canal, achados) if c]
     json.dump(dict(achados=achados, canais=C), open(O / "brutos.json", "w"), ensure_ascii=False)
+    return achados, C
+
+def filtrar(a, langs, O, achados, C):
     ok = []
     for c in C:
         c["idioma"] = achados[c["canal_id"]]
