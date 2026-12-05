@@ -6,14 +6,19 @@
 
 ## Título
 
-**Máscaras de Chumbo: a palavra "seita" não aparece em nenhum jornal de 1966**
+**"Ingerir cápsula. Aguardar sinal." O bilhete das Máscaras de Chumbo**
 
-O título antigo ("A Seita das Máscaras de Chumbo: …") saiu porque é quase igual ao do vídeo do Mistere, "A Seita do Caso Máscaras de Chumbo" (368 mil visualizações).
+Gancho do título: as palavras do bilhete achado com os corpos, que é a mesma abertura do vídeo (regra de `06-metodo/ganchos.md`: título, capa e abertura prometem a mesma coisa). Tudo verdadeiro: o Correio da Manhã de 24/08/1966 cita as cápsulas e "o sinal"; o texto completo vem da Revista UFO.
 
-Alternativas para o "Testar e comparar":
-- O que os jornais de 1966 dizem sobre a "seita" das Máscaras de Chumbo
+Para o "Testar e comparar" (até 3):
 - Máscaras de Chumbo: o terceiro homem que não subiu o morro
-- 60 anos depois: o bilhete das máscaras de chumbo e a "seita" que os jornais nunca citaram
+- Máscaras de Chumbo: nenhum jornal de 1966 fala em "seita"
+
+Outras, que ficaram de fora:
+- Ele disse ao irmão que ia fazer "sua última viagem" (Máscaras de Chumbo)
+- "Só o além resolve": o que a polícia escreveu sobre as Máscaras de Chumbo
+
+O título "A Seita das Máscaras de Chumbo: …" saiu porque é quase igual ao do vídeo do Mistere, "A Seita do Caso Máscaras de Chumbo" (368 mil visualizações).
 
 ## Descrição
 
