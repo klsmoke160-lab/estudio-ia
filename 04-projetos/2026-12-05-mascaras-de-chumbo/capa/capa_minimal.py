@@ -57,3 +57,40 @@ for arq, x in (("miguel.jpg", 110), ("manoel.jpg", 690)):
 ImageDraw.Draw(tela).rectangle((636, 150, 643, 570), fill=RED)
 E_ = grao(vinheta(tela, 0.8)); E_.save(OUT + "capa-E.jpg", quality=94)
 print("ok")
+
+# ---- F: rostos menores no alto e uma fileira de chamas reais embaixo (Mixkit, quadro em 8 s), luz misturada por "clarear"
+from PIL import ImageChops
+import subprocess, tempfile
+tela = Image.new("RGB", (W, H), (8, 8, 9))
+for arq, x in (("miguel.jpg", 200), ("manoel.jpg", 660)):
+    f = rosto(arq, 600)
+    tela.paste(ImageOps.colorize(f, (8, 8, 9), (232, 228, 220)), (x, -30), fundir(f, 60))
+escurece = Image.new("L", (W, H), 0); de = ImageDraw.Draw(escurece)
+for y in range(H): de.line((0, y, W, y), fill=int(255 * max(0, (y - 380) / 300)) if y > 380 else 0)
+tela = Image.composite(Image.new("RGB", (W, H), (8, 8, 9)), tela, escurece)
+q = tempfile.mktemp(suffix=".png")
+subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", "8", "-i", "/home/user/mk/raw2/mx17426.mp4", "-frames:v", "1", q], check=True)
+v = Image.open(q).convert("RGB").resize((W, H)).crop((0, 20, W, 250))     # só as chamas
+r, g, b = v.split(); v = Image.merge("RGB", (r, g.point(lambda p: int(p * 0.62)), b.point(lambda p: int(p * 0.3))))
+m = Image.new("L", v.size, 0); dm = ImageDraw.Draw(m)
+for y in range(v.height): dm.line((0, y, v.width, y), fill=int(255 * min(1, y / (v.height * 0.45))))
+base = Image.new("RGB", (W, H), (0, 0, 0)); base.paste(v, (0, H - v.height), m)
+tela = ImageChops.lighter(tela, base)
+F_ = grao(vinheta(tela, 0.6)); F_.save(OUT + "capa-F.jpg", quality=94)
+print("F ok")
+
+
+# ---- G: figura de manto com capuz arredondado (filmagem real do Mixkit 33858, "young woman and hooded man around an altar
+#         with candles", licença gratuita) à direita, no escuro, com o altar de velas; os dois rostos à esquerda
+fundo = Image.open(IMG + "encapuzado_0.92.png").convert("RGB").resize((W, H), Image.LANCZOS)
+fundo = ImageEnhance.Brightness(fundo).enhance(0.9); fundo = ImageEnhance.Color(fundo).enhance(0.6)
+r, g, b = fundo.split(); fundo = Image.merge("RGB", (r, g.point(lambda p: int(p * 0.7)), b.point(lambda p: int(p * 0.5))))
+tela = Image.new("RGB", (W, H), (8, 8, 9))
+rampa = Image.new("L", (W, H), 0); dr = ImageDraw.Draw(rampa)
+for x in range(W): dr.line((x, 0, x, H), fill=int(255 * min(1, max(0, (x - 560) / 380))))
+tela = Image.composite(fundo, tela, rampa)
+for arq, x in (("miguel.jpg", 20), ("manoel.jpg", 380)):
+    f = rosto(arq, 640)
+    tela.paste(ImageOps.colorize(f, (8, 8, 9), (232, 228, 220)), (x, 20), fundir(f, 60))
+G_ = grao(vinheta(tela, 0.55)); G_.save(OUT + "capa-G.jpg", quality=94)
+print("G ok")
