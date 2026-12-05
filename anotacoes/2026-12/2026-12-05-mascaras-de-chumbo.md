@@ -36,3 +36,4 @@ Gerar a voz (voz Davi, `eleven_v4`, uma geração por parte), rodar o `tratar_na
 - O dono achou que a capa H "não combinou": misturava três linguagens (foto gráfica, chapa desenhada e filmagem colorida). Feitas I (tudo em retícula de jornal sobre papel velho, chapas pretas, um traço vermelho) e J (tudo no escuro, luz de vela de baixo), script `capa/capa_ij.py`. Lição: numa capa, todos os elementos passam pelo mesmo tratamento.
 - Título com gancho: "Ingerir cápsula. Aguardar sinal." O bilhete das Máscaras de Chumbo (bate com a abertura do vídeo); testar contra "o terceiro homem que não subiu o morro" e "nenhum jornal de 1966 fala em seita".
 - Dono pediu outro título. Novo: "Eles tinham passagem de volta: o mistério das Máscaras de Chumbo".
+- Descrição reescrita para o título da passagem de volta, com capítulos dentro e "Correio da Manhã" no lugar de "nenhum jornal" (a busca foi só nele).
