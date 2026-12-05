@@ -27,6 +27,8 @@ FILTRO = {(False, None): None, (True, None): "EgIIBQ%3D%3D", (True, "longos"): "
           (False, "longos"): "EgIYAg%3D%3D", (False, "curtos"): "EgIYAQ%3D%3D",
           ("mes", None): "EgIIBA%3D%3D", ("mes", "longos"): "EgQIBBgC", ("mes", "curtos"): "EgQIBBgB"}
 
+PAIS = {"pt": "BR", "en": "US", "es": "MX", "de": "DE", "fr": "FR", "it": "IT"}  # país da busca por idioma
+
 def idades(cid, curtos=False):
     """Idade em dias de cada vídeo recente do canal, lida da página de vídeos (texto "há 2 sem.")."""
     url = f"https://www.youtube.com/channel/{cid}/{'shorts' if curtos else 'videos'}?hl=pt&gl=BR"
@@ -78,6 +80,7 @@ def main():
     for b in a.busca:
         lang, q = b.split(":", 1) if ":" in b[:4] else ("en", b)
         par = {"search_query": q}
+        par.update(hl=lang, gl=PAIS.get(lang, "US"))
         url = "https://www.youtube.com/results?" + urllib.parse.urlencode(par) + (f"&sp={sp}" if sp else "")
         for x in run(url, a.por_busca, lang):
             if x.get("id") and x.get("view_count"): V.setdefault(x["id"], item(x, lang, "busca: " + q))

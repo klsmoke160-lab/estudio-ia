@@ -1,0 +1,32 @@
+| # | Múltiplo | Views | Mediana do canal | Duração | Idade | Canal | Título |
+|---|---|---|---|---|---|---|---|
+| 1 | 1576.2x | 4,728,666 | 3,000 | 48:09 | 14 d | Chris Orr | [I Traveled to Jonestown. Here’s What’s Left.](https://www.youtube.com/watch?v=0RQ-0lxY94U) |
+| 2 | 1136.6x | 1,932,232 | 1,700 | 20:59 | 4 d | True Survival Stories | [They Left Her Behind on an Island for 18 YEARS and When She Was Found Nobody Could Understand Her](https://www.youtube.com/watch?v=TM4LteCLS_I) |
+| 3 | 450.7x | 215,418 | 478 | 22:42 | 9 d | Fame Chronicle | [He Found a Baby on His Bus on Christmas Eve… 7 Years Later, a Millionaire Recognized Her Quilt](https://www.youtube.com/watch?v=et6LOli4xaM) |
+| 4 | 319.8x | 94,327 | 295 | 22:34 | 6 d | Encontrados Años Después | [Un submarino desapareció en 1942. Lo encontraron 65 años después los tres hijos de su capitán](https://www.youtube.com/watch?v=c4izUNgCCag) |
+| 5 | 265.5x | 1,579,974 | 5,950 | 30:18 | 21 d | Born History | [TRUMP Lost Congress. History Says This Happens Next (in 30 Minutes)](https://www.youtube.com/watch?v=EUPMCj2Lfy4) |
+| 6 | 254.1x | 40,397 | 159 | 65:54 | 14 d | Mundo Registrado | [A Segunda Guerra Mundial Inteira em 1 Hora \| Documentário Completo (1939–1945)](https://www.youtube.com/watch?v=ExBXQNeY5MM) |
+| 7 | 165.0x | 89,280 | 541 | 21:19 | 12 d | Vintage de la Historia | [La Navidad Estuvo Prohibida: (Christmas) La Verdadera Historia que Nadie te Contó](https://www.youtube.com/watch?v=w6u9Kg5qxGY) |
+| 8 | 135.0x | 1,687,857 | 12,500 | 50:00 | 21 d | History & Civilizations | [How Egypt Built the Great Pyramid: The Lost Evidence](https://www.youtube.com/watch?v=f7t13W1jOMU) |
+| 9 | 114.1x | 40,548 | 355 | 28:38 | 0 d | The Deep Archives | [An Unexpected Find at California's Bodie Is Changing Everything We Know](https://www.youtube.com/watch?v=tU4-czLG7p0) |
+| 10 | 106.3x | 191,287 | 1,800 | 25:00 | 21 d | Diego Motta \| Fora do Normal | [O Brasil inteiro condenou seis inocentes](https://www.youtube.com/watch?v=uaEYqjY0mF4) |
+| 11 | 97.8x | 32,181 | 329 | 25:40 | 12 d | Fuentes y Sombras | [Braveheart: casi TODO es FALSO. La verdadera historia de WILLIAM WALLACE](https://www.youtube.com/watch?v=qtQpcERg6tY) |
+| 12 | 91.0x | 186,588 | 2,050 | 25:56 | 14 d | Shamounian Clips | [A Protestant Met a Monk… Then Found Out He Died 1,600 Years Ago \| Sam Shamoun](https://www.youtube.com/watch?v=I96IC4Ul_lw) |
+| 13 | 83.8x | 92,213 | 1,100 | 109:38 | 21 d | Sugar Drama 100% | [She Raised 6 Kids Alone—6 Years Later, Their CEO Dad Found Them and Showered Them with Love!](https://www.youtube.com/watch?v=b6eiGLMuWvU) |
+| 14 | 79.2x | 65,286 | 824 | 62:54 | 10 d | WUFO Portugal | [Homo naledi: O Mistério de uma Espécie Humana Extinta \| Documentário Completo](https://www.youtube.com/watch?v=8kDPOUP1tls) |
+| 15 | 58.7x | 938,572 | 16,000 | 24:33 | 21 d | Raíces Prohibidas  | [Conecte Estes 2 Metais: Adeus Aos Insetos? O Segredo Da Bateria De Terra!](https://www.youtube.com/watch?v=9Uqzz2-AnP4) |
+| 16 | 51.5x | 463,469 | 9,000 | 36:11 | 14 d | Fragmentos da História | [Os Filmes Secretos de Eva Braun: O Que a Câmera Dela Mostrou (e Escondeu)](https://www.youtube.com/watch?v=hV79LQ-ND3U) |
+| 17 | 46.2x | 5,892,929 | 127,500 | 24:49 | 2 d | Kin Drama | [He Dropped His Wallet to Test the Boy Who Shined His Shoes \| He Was Testing the Wrong Person](https://www.youtube.com/watch?v=D-M6JVbM0HI) |
+| 18 | 42.5x | 4,081,664 | 96,000 | 118:12 | 14 d | Man's Best Friend | [Years of Silent Pain Ended the Day We Found Him](https://www.youtube.com/watch?v=MxgGYoTlTcw) |
+| 19 | 41.6x | 174,543 | 4,200 | 91:05 | 3 d | 甜剧君 | [【Full Movie】Years After Their Split, He Found His Ex-Wife with a Child Who Was His!](https://www.youtube.com/watch?v=JxZTmZHav5I) |
+| 20 | 36.2x | 65,188 | 1,800 | 83:31 | 14 d | Alpha Cine | [🏚️ O Mistério da Mansão Campton – Um Segredo Sombrio Escondido Entre Estas Paredes! 😱🔎](https://www.youtube.com/watch?v=Ok38V2gdvAc) |
+| 21 | 35.3x | 352,753 | 10,000 | 26:38 | 9 d | Historia y Mitología | [El Oscuro Origen del Día de Acción de Gracias \| Historia Real](https://www.youtube.com/watch?v=HHI6qvawmmI) |
+| 22 | 34.7x | 590,169 | 17,000 | 27:24 | 21 d | Rastros de la Humanidad | [Olvídese de las Películas: Así Era el Verdadero Alejandro Magno](https://www.youtube.com/watch?v=DILAs0m-EYU) |
+| 23 | 33.5x | 55,200 | 1,650 | 98:11 | 21 d | Historias de los Desaparecidos | [Su hija DESAPARECIÓ en un baño de la plaza, 4 años después la mamá camina en la playa y VE...](https://www.youtube.com/watch?v=Fxil8yZBNAk) |
+| 24 | 28.5x | 1,013,505 | 35,500 | 32:31 | 21 d | Bruno Felix | [SUZANE RICHTHOFEN - O que o DOCUMENTÁRIO NÃO te CONTOU](https://www.youtube.com/watch?v=HOGyu33DH-M) |
+| 25 | 25.9x | 387,795 | 15,000 | 22:17 | 14 d | Immersive Past | [A Submarine Vanished in 1942. It Was Found 65 Years Later by Her Captain's Three Sons.](https://www.youtube.com/watch?v=CMEDyPnb7EA) |
+| 26 | 25.0x | 22,104 | 884 | 24:35 | 21 d | Last Known Position | [He Told Headquarters He Was Coming Home. 74 Years Later, They Found His U-Boat Sealed Shut](https://www.youtube.com/watch?v=ZrZeKHR-W7I) |
+| 27 | 24.9x | 112,256 | 4,500 | 62:59 | 21 d | BattleHUB | [A QUEDA DO III REICH (1945): Os 115 Dias Que Destruíram um Regime ditatorial](https://www.youtube.com/watch?v=ngZlmHSDYmI) |
+| 28 | 23.8x | 85,744 | 3,600 | 60:59 | 10 d | Expedientes del Crimen | [Los cordones que podrían resolver el caso de West Memphis, 33 años después](https://www.youtube.com/watch?v=bnfv_QyJW-A) |
+| 29 | 19.4x | 388,944 | 20,000 | 65:17 | 6 d | WUFO Español | [La Tierra Sin Humanos: Un Millón de Años Después de Nuestra Desaparición \| Documental Completo](https://www.youtube.com/watch?v=_Z58a_oh6q0) |
+| 30 | 18.1x | 32,584 | 1,800 | 41:52 | 12 d | Relatório da Noite | [O Homem Que Derreteu? O Mistério Brasileiro de João Prestes Filho](https://www.youtube.com/watch?v=Mvf4noW0gDY) |
