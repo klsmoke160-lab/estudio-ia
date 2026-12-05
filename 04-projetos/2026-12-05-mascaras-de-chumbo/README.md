@@ -1,6 +1,6 @@
 # A seita das máscaras de chumbo
 
-> Data: 2026-12-05 · Tipo: projeto · Status: ensaio mudo montado e conferido (9:32); falta a narração (créditos do ElevenLabs)
+> Data: 2026-12-05 · Tipo: projeto · Status: v1 montada e conferida (9:58) com voz provisória local (Supertonic M1); trocar pela Davi quando houver crédito no ElevenLabs
 
 **Resumo:** documentário longo do Rasura (cerca de 8 min, 1.234 palavras, 9 capítulos) sobre o caso das máscaras de chumbo (Niterói, 1966), com foco no grupo de Campos que a internet chama de "seita". Os documentos são as páginas do Correio da Manhã de 1966 e 1967. Achado central: os jornais da época nunca usam a palavra "seita". Eles falam de "experiências" e, em outubro de 1966, de um "ritual" contado pelo terceiro integrante do grupo.
 
@@ -76,3 +76,11 @@ rm -f $P/render/doc/base.mp4 $P/audio/mix.wav
 ```
 
 O disco tem cerca de 550 MB livres: apagar o `mascaras-ensaio.mp4` antes de renderizar a versão com voz.
+
+## Versão 1 (05/12)
+
+`render/mascaras-v1.mp4`: **9:58, 162 planos, -16,1 LUFS**. Voz provisória **Supertonic M1** (local, licença OpenRAIL-M, uso comercial permitido), porque o ElevenLabs tinha só 743 caracteres. Alinhamento: 91,6% das palavras (o resto são números escritos em algarismo pelo transcritor). Conferido: voz batendo com a legenda em 0:20, 5:00 e 9:44; volume; os quadros da folha de conferência.
+
+**Incidente:** a etapa `som` rodou duas vezes ao mesmo tempo (um render em segundo plano e outro à mão) e o `final` pegou o `final.wav` pela metade (áudio de 9:37 e imagem cortada em 9:47). Corrigido renderizando só os planos 157 a 161 e emendando no vídeo, com `setsar=1` para igualar a proporção dos pixels. Lição: nunca rodar uma etapa do motor enquanto outra cadeia do mesmo projeto está viva.
+
+**A ouvir pelo dono:** o nome "Élcio" (o transcritor ouviu "o Correia Gomes").

@@ -1,6 +1,6 @@
 # Vídeo novo: a seita das máscaras de chumbo
 
-> Data: 2026-12-05 · Tipo: anotação · Status: ensaio montado; falta a narração (créditos do ElevenLabs acabaram)
+> Data: 2026-12-05 · Tipo: anotação · Status: v1 pronta com voz provisória local
 
 **Resumo:** o dono pediu um vídeo sobre a "seita" do caso das máscaras de chumbo (Niterói, 1966). A pesquisa foi feita nas edições originais do Correio da Manhã de 1966 e 1967. O achado que guia o roteiro: a palavra "seita" não aparece nos jornais da época; o grupo aparece como "experiências" e, em outubro de 1966, como um "ritual" contado pelo terceiro integrante. Projeto em `04-projetos/2026-12-05-mascaras-de-chumbo/`.
 
@@ -21,3 +21,9 @@
 ## Próximo passo
 
 Gerar a voz (voz Davi, `eleven_v4`, uma geração por parte), rodar o `tratar_narracao.py` e o motor como no README do projeto, conferir e acertar os tempos dos capítulos no pacote de publicação.
+
+## Continuação (mesmo dia)
+
+- O dono pediu para seguir assim mesmo. Como o ElevenLabs não tinha crédito, a narração saiu da voz local **Supertonic M1** (provisória, uso comercial permitido) e o vídeo foi montado: `render/mascaras-v1.mp4`, 9:58.
+- O pedido para apagar versões antigas de outros projetos foi bloqueado de novo pela regra de segurança, porque a autorização não citava os arquivos. O espaço veio do ensaio mudo deste projeto e de arquivos temporários do rascunho.
+- Erro corrigido: duas cadeias do motor rodaram juntas e o áudio do vídeo saiu cortado. Os 5 últimos planos foram refeitos e emendados (detalhe no README do projeto).
