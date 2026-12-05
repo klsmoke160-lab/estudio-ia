@@ -79,6 +79,7 @@ def pagina(arq, boxes):
 def render_doc(n, s):
     out = SEG / f"s{n:04d}.mp4"; nf = s["fb"] - s["fa"]; arq, boxes, foco, fonte = PL.D[s["f"][1]]; can, hl, M, (pw, ph) = pagina(arq, boxes)
     if boxes: ux0 = min(b[0] for b in boxes); uy0 = min(b[1] for b in boxes); ux1 = max(b[2] for b in boxes); uy1 = max(b[3] for b in boxes)
+    elif foco: ux0, ux1 = pw * (foco[0] - foco[2] / 2), pw * (foco[0] + foco[2] / 2); uy0 = uy1 = ph * foco[1]   # sem marca-texto: enquadra pelo foco (x, y, largura)
     else: ux0, uy0, ux1, uy1 = pw * .1, ph * .3, pw * .9, ph * .5
     cx1 = (ux0 + ux1) / 2 + M; cy1 = (uy0 + uy1) / 2 + M; w1 = min(max((ux1 - ux0) * 0.85, 760), 980); w0 = min(w1 * 1.7, pw * 1.1)
     cx0 = pw / 2 + M; cy0 = cy1 - 300
