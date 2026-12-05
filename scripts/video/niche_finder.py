@@ -21,6 +21,7 @@ Limites:
   - A data de criação do canal não aparece na página pública. "Primeiro vídeo" = o vídeo longo mais antigo ainda
     público. Canal antigo que apagou ou escondeu os vídeos velhos passa como novo: conferir o canal antes de modelar.
   - A idade vem arredondada pelo YouTube ("3 weeks ago" vale de 21 a 27 dias).
+  - A busca lê os números em inglês ("youtube:lang=en"): com lang=fr ou de o yt-dlp lê "68 k vues" como 68.
   - Não detecta imagem de IA: olhar a folha capas.jpg e marcar na análise (regra do dono: Rasura não usa IA).
 """
 import argparse, base64, concurrent.futures as cf, json, pathlib, re, statistics as st, subprocess, urllib.parse, urllib.request
@@ -29,15 +30,15 @@ YT = str(pathlib.Path.home() / ".local/bin/yt-dlp")
 PAIS = {"pt": "BR", "en": "US", "es": "MX", "de": "DE", "fr": "FR"}
 TERMOS = {
     "pt": ["documentário mistério", "segredos ocultos", "história sombria", "documentos secretos", "mistério não resolvido",
-           "o que realmente aconteceu", "desapareceu sem deixar rastro", "arquivos secretos", "a verdade escondida"],
+           "o que realmente aconteceu", "desapareceu sem deixar rastro", "arquivos secretos", "a verdade escondida", "acidente aéreo documentário", "segunda guerra documentário", "caso não resolvido", "lenda amaldiçoada"],
     "es": ["documental misterio", "secretos ocultos", "historia oscura", "documentos secretos", "misterio sin resolver",
-           "lo que realmente pasó", "desapareció sin dejar rastro", "archivos desclasificados", "la verdad oculta"],
+           "lo que realmente pasó", "desapareció sin dejar rastro", "archivos desclasificados", "la verdad oculta", "accidente aéreo documental", "segunda guerra documental", "caso sin resolver", "leyenda maldita"],
     "en": ["mystery documentary", "hidden secrets", "dark history", "declassified documents", "unsolved mystery",
-           "what really happened", "vanished without a trace", "secret files", "the hidden truth"],
+           "what really happened", "vanished without a trace", "secret files", "the hidden truth", "air crash documentary", "ww2 documentary", "cold case documentary", "cursed legend"],
     "de": ["Mystery Doku", "verborgene Geheimnisse", "dunkle Geschichte", "geheime Akten", "ungelöstes Rätsel",
-           "was wirklich geschah", "spurlos verschwunden", "Geheimakte", "die verborgene Wahrheit"],
+           "was wirklich geschah", "spurlos verschwunden", "Geheimakte", "die verborgene Wahrheit", "Flugzeugabsturz Doku", "Zweiter Weltkrieg Doku", "ungelöster Kriminalfall", "Katastrophe Doku", "wahre Geschichte Doku"],
     "fr": ["documentaire mystère", "secrets cachés", "histoire sombre", "documents secrets", "mystère non résolu",
-           "ce qui s'est vraiment passé", "disparu sans laisser de trace", "archives secrètes", "la vérité cachée"],
+           "ce qui s'est vraiment passé", "disparu sans laisser de trace", "archives secrètes", "la vérité cachée", "crash avion documentaire", "seconde guerre mondiale documentaire", "affaire non élucidée", "catastrophe documentaire", "enquête documentaire", "légende maudite"],
 }
 # títulos que denunciam canal fora do nicho (drama de ficção, filme completo, jogo, esporte)
 FORA = re.compile(r"full movie|【|drama|novela|\bCEO\b|millionaire|millonario|milionário|billionaire|ex-wife|\bGTA\b|recap|"
@@ -78,7 +79,7 @@ def busca(lang, q, n):
     out = []
     for dur in (3, 2):
         r = subprocess.run([YT, "--flat-playlist", "--dump-json", "--playlist-end", str(n), "--no-warnings",
-                            "--extractor-args", f"youtube:lang={lang}", url + "&sp=" + urllib.parse.quote(sp(dur))],
+                            "--extractor-args", "youtube:lang=en", url + "&sp=" + urllib.parse.quote(sp(dur))],
                            capture_output=True, text=True, timeout=240)
         for l in r.stdout.splitlines():
             try: out.append(json.loads(l))
