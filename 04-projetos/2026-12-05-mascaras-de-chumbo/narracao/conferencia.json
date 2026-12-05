@@ -1,5 +1,5 @@
 {
- "reconhecido_pct": 91.6,
+ "reconhecido_pct": 90.8,
  "fracas": [
   {
    "i": 0,
@@ -14,29 +14,53 @@
    "ouvido": ""
   },
   {
-   "i": 28,
-   "ok": "7/11",
-   "texto": "cápsulas, estar no local às dezesseis e trinta, máscaras, o sinal.",
-   "ouvido": "Cápsulas está no local às 16h30, máscaras, o sinal."
-  },
-  {
-   "i": 30,
+   "i": 29,
    "ok": "2/7",
    "texto": "cento e cinquenta e sete mil cruzeiros.",
-   "ouvido": "mil cruzeiros."
+   "ouvido": "mil cruzeiros com"
   },
   {
-   "i": 45,
+   "i": 44,
    "ok": "2/3",
    "texto": "Élcio Correia Gomes.",
-   "ouvido": "o Correia Gomes."
+   "ouvido": "Elsie Correia -Gomes."
   },
   {
-   "i": 114,
+   "i": 69,
+   "ok": "12/18",
+   "texto": "O que hoje chamam de seita, os jornais de mil novecentos e sessenta e seis chamaram de experiências.",
+   "ouvido": "O que hoje chamam de Seita, os jornais de 1966 chamaram de experiências."
+  },
+  {
+   "i": 83,
+   "ok": "20/30",
+   "texto": "E então, em vinte e sete de outubro de mil novecentos e sessenta e seis, a página onze do Correio da Manhã trouxe a manchete que eu mostrei no começo.",
+   "ouvido": "dois. E então, em 27 de outubro de 1966, a página 11 do Correio da Manhã trouxe a manchete que eu mostrei no começo,"
+  },
+  {
+   "i": 93,
+   "ok": "1/2",
+   "texto": "Ingerir cápsula.",
+   "ouvido": "gerir cápsula."
+  },
+  {
+   "i": 95,
+   "ok": "1/2",
+   "texto": "Aguardar sinal.",
+   "ouvido": "aguardar máscara"
+  },
+  {
+   "i": 113,
    "ok": "9/14",
    "texto": "O que os documentos de mil novecentos e sessenta e seis mostram é isto.",
-   "ouvido": "O que os documentos de 1960 e 6 mostram é isto."
+   "ouvido": "o que os documentos de 1900 e 66 mostram é isto."
+  },
+  {
+   "i": 122,
+   "ok": "3/9",
+   "texto": "Se era uma seita, ela tinha três membros conhecidos.",
+   "ouvido": "Se membros conhecidos,"
   }
  ],
- "pausa_mediana": 0.78
+ "pausa_mediana": 0.56
 }
