@@ -1,0 +1,32 @@
+| # | Múltiplo | Views | Mediana do canal | Duração | Idade | Canal | Título |
+|---|---|---|---|---|---|---|---|
+| 1 | 1715.9x | 33,460 | 19 | 44:07 | 14 d | RewindFiles | [Area 51: The Real Declassified Story (Full Documentary)](https://www.youtube.com/watch?v=oWUZukVZyH4) |
+| 2 | 316.9x | 53,237 | 168 | 33:34 | 7 d | Forgotten Ohio | [What Really Happened Inside Ohio's Salt Mine Under Lake Erie](https://www.youtube.com/watch?v=TBcXjE2yvfM) |
+| 3 | 224.8x | 224,794 | 1,000 | 43:39 | 21 d | World's Most | [Inside The Dark History of The Illuminati](https://www.youtube.com/watch?v=fo2GwXMIsJc) |
+| 4 | 172.9x | 21,445 | 124 | 58:28 | 8 d | TioMid | [O ICEBERG DEFINITIVO DAS TEORIAS DA CONSPIRAÇÃO \| PARTE 1](https://www.youtube.com/watch?v=eAEKhsBEeDM) |
+| 5 | 114.8x | 1,722,483 | 15,000 | 22:05 | 14 d | Immersive Past | [A U-Boat Vanished in 1945. It Was Found 46 Years Later Off New Jersey.](https://www.youtube.com/watch?v=EdKJmd_SoRs) |
+| 6 | 111.6x | 63,273 | 567 | 20:44 | 21 d | Canal Verdade Enterrada | [Amityville: O que Realmente Aconteceu Naquela Casa?](https://www.youtube.com/watch?v=x8CHJlipx3Q) |
+| 7 | 90.8x | 78,397 | 863 | 123:38 | 6 d | German Shepherd Stories | [Two Girls Missing for 4 Years... Found When a Veteran’s Dog Refused to Leave the Canyon](https://www.youtube.com/watch?v=fIqw-xm9FEY) |
+| 8 | 76.2x | 25,151 | 330 | 41:20 | 21 d | Caso Arquivado | [CASO MARCO AURÉLIO - O escoteiro que desapareceu no Pico dos Marins (1985)](https://www.youtube.com/watch?v=hvTJsACe8k4) |
+| 9 | 59.3x | 210,423 | 3,550 | 117:40 | 11 d | Lua & Drama | [Ela pulou para não ser vendida e caiu sobre um caminhão—o soldado se apaixonou à primeira vista!](https://www.youtube.com/watch?v=LRo027ERQN0) |
+| 10 | 42.1x | 45,862 | 1,089 | 143:00 | 7 d | The Seamstress of June | [She Vanished After a Family Secret—Five Years Later, the CEO Found Her](https://www.youtube.com/watch?v=3EyxVd98ppE) |
+| 11 | 38.5x | 161,571 | 4,200 | 95:35 | 2 d | 甜剧君 | [【Full Movie】He Found His Missing Ex-Wife in an Elevator and Turned the Whole Company Upside Down!](https://www.youtube.com/watch?v=TGcGQyoLf8s) |
+| 12 | 36.3x | 61,719 | 1,700 | 20:36 | 21 d | Im Inneren des Stahls | [Was wirklich geschah, wenn eine 8,8-cm-Granate einen Sherman traf](https://www.youtube.com/watch?v=8hqiqIq4xts) |
+| 13 | 35.1x | 82,505 | 2,350 | 20:29 | 5 d | Fita Final | [Mistério do Learjet da Brasileira Resolvido? Já Aconteceu Antes](https://www.youtube.com/watch?v=9G5PXcsOQX4) |
+| 14 | 33.4x | 27,383 | 819 | 20:18 | 14 d | Subtile Mysterien TV | [Verbrannt, vermessen, untersucht: Falcon Lake, Socorro und drei weitere UFO-Akten](https://www.youtube.com/watch?v=EhTn5hQvKIE) |
+| 15 | 31.6x | 584,282 | 18,500 | 35:09 | 6 d | Comportamento Criminal | [Igor Miranda: O caso que não fecha e as novas pistas do crime](https://www.youtube.com/watch?v=OXWQOXAunFs) |
+| 16 | 30.1x | 105,300 | 3,500 | 22:54 | 5 d | Voz dos Contos | [Como Era REALMENTE Viver em uma Senzala em 1870?](https://www.youtube.com/watch?v=azEmNcRSAgk) |
+| 17 | 29.3x | 118,695 | 4,050 | 21:09 | 14 d | Deutsche Chroniken | [Dort Faschisten, hier Russen – Die ganze Geschichte der Russlanddeutschen nach 1955 (Doku)](https://www.youtube.com/watch?v=4AI3RPPcA9g) |
+| 18 | 26.5x | 178,986 | 6,750 | 48:16 | 13 d | Pure Declassified | [Mauritania: Inside the fight against slavery \| FULL DOC \| PURE DECLASSIFIED](https://www.youtube.com/watch?v=deku66o3YcI) |
+| 19 | 25.9x | 387,795 | 15,000 | 22:17 | 14 d | Immersive Past | [A Submarine Vanished in 1942. It Was Found 65 Years Later by Her Captain's Three Sons.](https://www.youtube.com/watch?v=CMEDyPnb7EA) |
+| 20 | 24.8x | 322,014 | 13,000 | 20:54 | 6 d | The Color Line Files | [Tulsa Wasn't the Only One: The Other Black Wall Streets They Burned](https://www.youtube.com/watch?v=umfMwYwlxZk) |
+| 21 | 23.8x | 33,283 | 1,400 | 160:09 | 21 d | Alltag von Damals | [*OHNE WERBUNG* Was Nachts im Mittelalter Wirklich Geschah \| Geschichte zum Einschlafen](https://www.youtube.com/watch?v=yLYXyY01fOE) |
+| 22 | 22.1x | 2,863,294 | 129,500 | 88:52 | 13 d | DW Documentary | [AI out of control? - Why Artificial Intelligence experts are sounding the alarm \| DW Documentary](https://www.youtube.com/watch?v=2I4qMBiK6hg) |
+| 23 | 18.9x | 58,490 | 3,100 | 21:01 | 3 d | History Express | [The Dark History of Dhanushkodi - The Horrifying Night of 1964 and the City That Sank into the Se...](https://www.youtube.com/watch?v=bkUbWGCNa8A) |
+| 24 | 18.7x | 87,678 | 4,700 | 71:24 | 21 d | Wild Nature Science PT | [O Que Encontraram na Casa do Piloto do MH370 é ATERRORIZANTE!](https://www.youtube.com/watch?v=xmY4UyH8roI) |
+| 25 | 18.1x | 32,584 | 1,800 | 41:52 | 12 d | Relatório da Noite | [O Homem Que Derreteu? O Mistério Brasileiro de João Prestes Filho](https://www.youtube.com/watch?v=Mvf4noW0gDY) |
+| 26 | 18.0x | 25,193 | 1,400 | 43:58 | 21 d | Maschinen überall | [Die dunkle Geschichte hinter Deutschlands unglücklichstem Supersportwagen](https://www.youtube.com/watch?v=xdBHiDwfFPU) |
+| 27 | 15.3x | 81,684 | 5,350 | 68:41 | 14 d | STAR BY STAR | [MISSISSIPPI: Cotton Kings, the Devil's Crossroads and the Deadliest Fight for Freedom](https://www.youtube.com/watch?v=JPtfBdOMcB0) |
+| 28 | 15.1x | 26,490 | 1,750 | 76:26 | 7 d | mengmeng drama | [【COMPLETO】💔 Eles Escolheram Outra… Ela Escolheu 30 Anos no Gelo para Salvá-los!](https://www.youtube.com/watch?v=ry3VtEVTX-M) |
+| 29 | 14.0x | 94,225 | 6,750 | 95:40 | 21 d | Pure Declassified | [What The News Doesn’t Show You About War \| FULL DOC \| PURE DECLASSIFIED](https://www.youtube.com/watch?v=y7vhRv9pED0) |
+| 30 | 13.1x | 418,206 | 32,000 | 46:17 | 21 d | Memórias Western | [A História Sombria de Reinhard Heydrich — O Único Nazista que Até Hitler Temia](https://www.youtube.com/watch?v=n7HEDb4RGek) |

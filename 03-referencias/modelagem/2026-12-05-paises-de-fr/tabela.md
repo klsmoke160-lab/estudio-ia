@@ -1,0 +1,32 @@
+| # | Múltiplo | Views | Mediana do canal | Duração | Idade | Canal | Título |
+|---|---|---|---|---|---|---|---|
+| 1 | 834.5x | 17,942 | 21 | 40:56 | 14 d | TheJuuuuJuuuu | [MIZZURNA FALLS #001 \| Verschollen in den Rocky Mountains [GER\|PS1] 🎮](https://www.youtube.com/watch?v=pa4Ht8D9hRk) |
+| 2 | 135.0x | 1,687,954 | 12,500 | 50:00 | 21 d | History & Civilizations | [Wie Ägypten die Große Pyramide baute: Die verlorenen Beweise](https://www.youtube.com/watch?v=f7t13W1jOMU) |
+| 3 | 98.8x | 33,785 | 342 | 93:12 | 14 d | Mystik der Vergangenheit | [Der Code der Pyramiden: Genialer Bauplan oder Zufall?](https://www.youtube.com/watch?v=rHmflWPUBoc) |
+| 4 | 96.0x | 16,326 | 170 | 21:56 | 1 d | The Staff Ride | [Die gefrorenen belgischen Wälder geben 80 Jahre später immer noch vermisste US-Soldaten preis (1944)](https://www.youtube.com/watch?v=CYMXsPVMcjU) |
+| 5 | 63.5x | 32,752 | 516 | 31:11 | 6 d | Wahre Ikonen Doku | [Erzherzog Ludwig Viktor — Der vergessene Habsburger zwischen Mythen, Skandalen und Exil](https://www.youtube.com/watch?v=HnCal5Rd2yE) |
+| 6 | 41.2x | 22,739 | 552 | 52:06 | 21 d | Darüber wird geschwiegen! | [Fast 60 Jahre verborgen, nach seinem Tod enthüllt: Das Sachsenhausen-GEHEIMNIS von Eberhard Cohrs](https://www.youtube.com/watch?v=HdDAni_MBRY) |
+| 7 | 33.7x | 153,511 | 4,550 | 22:03 | 21 d | Tiefe Spuren | [Graham Hancock: „Ich weiß, wer die Pyramiden WIRKLICH baute – und habe BEWEISE!“](https://www.youtube.com/watch?v=x98BXAQsLNM) |
+| 8 | 29.3x | 118,695 | 4,050 | 21:09 | 14 d | Deutsche Chroniken | [Dort Faschisten, hier Russen – Die ganze Geschichte der Russlanddeutschen nach 1955 (Doku)](https://www.youtube.com/watch?v=4AI3RPPcA9g) |
+| 9 | 17.1x | 30,007 | 1,750 | 23:44 | 2 d | Moconomy - Wirtschaft & Finanzen | [Warren Buffett Das Geheimnis des Omaha-Orakels \| Warum er den Kauf von Berkshire bereute \| 4K](https://www.youtube.com/watch?v=qWPqFYulVXU) |
+| 10 | 16.8x | 36,035 | 2,150 | 94:33 | 7 d | Universum Mysterien | [Was Passiert Mit Einem Raumschiff Nach 1000 Jahren Im Tiefen Weltraum \| 4K \| Doku zum Einschlafen](https://www.youtube.com/watch?v=Gwe6p8n2i08) |
+| 11 | 14.6x | 2,360,673 | 162,000 | 50:35 | 4 d | RTL Doku | [Erstochen und Verbrannt: So starb der 8-jährige Fabian \| RTL DOKU](https://www.youtube.com/watch?v=krTPv3txYj0) |
+| 12 | 14.2x | 29,760 | 2,100 | 117:27 | 21 d | TRUE CRIME IN DEUTSCHLAND | [ARD Crime Time 2026, Staffel 1 Folge 20, Markante Spuren \| Wahre Verbrechen Doku](https://www.youtube.com/watch?v=qmMxRDus_hQ) |
+| 13 | 11.3x | 120,621 | 10,650 | 78:18 | 11 d | Stille Tafeln | [Die Frau im sumerischen Baum – Wurde Lilith schon vor der Bibel erwähnt?](https://www.youtube.com/watch?v=UxBfleXii5c) |
+| 14 | 8.2x | 73,614 | 8,950 | 34:40 | 3 d | KRIMI WEG | [Der widerlichste Fall 2026! Sie war 17, er war 47… \| True crime deutsch \| Krimifälle \| crime doku](https://www.youtube.com/watch?v=Cz77bG5dGa8) |
+| 15 | 6.6x | 1,561,802 | 236,500 | 28:18 | 21 d | Die Spur | [Vermisst an deutscher Berufsschule: Das Geheimnis der vietnamesischen Azubis \| Die Spur](https://www.youtube.com/watch?v=X7fiDeOWCV8) |
+| 16 | 6.4x | 18,622 | 2,900 | 47:19 | 14 d | Duty Life | [Die wahre Geschichte von Fromm – Der General, der Stauffenberg erschießen ließ](https://www.youtube.com/watch?v=GqUx4ba6CuI) |
+| 17 | 5.9x | 29,361 | 4,950 | 145:24 | 9 d | Trịnh Ngọc Bích Lâm | [Medical Detectives Deutsch 2026💋 Eiskalter Mörder 💀 Dokumentation Doku True Crime](https://www.youtube.com/watch?v=gp4nZFAdHMo) |
+| 18 | 5.7x | 25,842 | 4,500 | 63:08 | 21 d | Jenseits der Zeit | [Die Hunnen — das Reich, das alle „Barbaren" vereinte. Hördoku.](https://www.youtube.com/watch?v=3axw9r96nk8) |
+| 19 | 5.5x | 15,524 | 2,800 | 52:42 | 8 d | Geheimakten der Geschichte | [Rätselhafter Fund in Oklahoma: Die Maschine, die 500 Millionen Jahre im Granit lag](https://www.youtube.com/watch?v=_BR5jTKCTiI) |
+| 20 | 5.3x | 118,625 | 22,500 | 27:57 | 14 d | Verborgene Geheimnisse TV | [Rätselhafte TUNNELSYSTEME Auf Der Ganzen Welt](https://www.youtube.com/watch?v=FhSrA2sYS64) |
+| 21 | 5.2x | 87,990 | 17,000 | 56:43 | 14 d | TrueWahrheit | [Das Ende der Zeit: Mahdi, Dajjal & Jesus \| Die islamische Endzeit komplett](https://www.youtube.com/watch?v=sWgd4-yO27A) |
+| 22 | 5.1x | 17,989 | 3,500 | 38:40 | 21 d | Neugierig Wissen | [Die erschreckenden Geheimnisse der 4. Dimension](https://www.youtube.com/watch?v=1bivqLuT2uU) |
+| 23 | 5.0x | 10,578 | 2,100 | 118:23 | 14 d | TRUE CRIME IN DEUTSCHLAND | [ARD Crime Time 2026, Staffel 1 Folge 31, Fatale Verbindungen \| Wahre Verbrechen Doku](https://www.youtube.com/watch?v=3NRE9nnzBLI) |
+| 24 | 5.0x | 121,778 | 24,500 | 36:47 | 14 d | Wunderwelt | [Türkei: 15 Geheimnisse, die Urlauber niemals sehen \| 4K Doku ](https://www.youtube.com/watch?v=tpkmDvG6XEc) |
+| 25 | 4.7x | 30,667 | 6,500 | 23:02 | 21 d | Schatten der Oberschicht | [Susanne Klatten — Die Geschichte der Erpressung von Deutschlands reichster Frau](https://www.youtube.com/watch?v=JVQXUh7Eg30) |
+| 26 | 4.3x | 31,931 | 7,400 | 93:10 | 14 d | Späte Wissenschaft | [Wie sieht eine Alien-Zivilisation, die der Menschheit 1 Milliarde Jahre voraus ist, jetzt wohl aus?](https://www.youtube.com/watch?v=ZF0nKTpF54A) |
+| 27 | 3.9x | 8,144 | 2,100 | 146:59 | 21 d | TRUE CRIME IN DEUTSCHLAND | [ARD Crime Time 2026, Staffel 1 Folge 18, Verräterische Details \| Wahre Verbrechen Doku](https://www.youtube.com/watch?v=ENBjrV9eUeU) |
+| 28 | 3.9x | 10,565 | 2,700 | 74:52 | 14 d | 高手对局 | [Die Spur des Mörders \| Blut am Steuer \| True Crime Dokumentation](https://www.youtube.com/watch?v=XuoO79r6pc8) |
+| 29 | 3.8x | 10,296 | 2,700 | 70:32 | 21 d | 高手对局 | [Die Spur des Mörders \| Keine DNA, keine Zeugen \| True Crime Dokumentation](https://www.youtube.com/watch?v=GnYmSGRnwns) |
+| 30 | 3.8x | 34,970 | 9,300 | 33:13 | 21 d | Schleier der Geschichte  | [Margaret Beaufort — Die skrupellose Mutter, die aus dem Schatten die Tudor-Dynastie erschuf](https://www.youtube.com/watch?v=g-St8VQCVBg) |
