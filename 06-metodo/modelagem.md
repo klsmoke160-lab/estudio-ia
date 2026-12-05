@@ -108,6 +108,7 @@ A edição depois do primeiro minuto (capítulos, ritmo, cortes, som) **não** e
 
 - Títulos do nicho em três idiomas: `03-referencias/analises/2026-12-01-titulos-que-estouraram-en-es-pt.md`.
 - Capas do tema Codex Gigas → capa nova da Bíblia do Diabo: `04-projetos/2026-12-01-biblia-do-diabo/README.md` (seção Capa).
+- Niche finder, 32 canais novos em 5 idiomas: `03-referencias/analises/2026-12-05-niche-finder-canais-novos.md`.
 - O nicho nas últimas 3 semanas (3 fórmulas de título, padrão de capa): `03-referencias/analises/2026-12-05-modelagem-nicho-3-semanas.md`.
 - Ganchos de sete referências → cinco tipos de gancho e um modelo de abertura: `03-referencias/analises/2026-12-05-ganchos-referencias.md`.
 - Edição de quatro referências → falhas do motor: `03-referencias/analises/2026-11-30-comparacao-edicao-referencias-x-rasura.md`.
