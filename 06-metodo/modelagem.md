@@ -1,8 +1,8 @@
 # Modelagem de canais que estão performando bem
 
-> Data: 2026-12-05 · Tipo: método · Status: vigente (só título e capa, desde 05/12)
+> Data: 2026-12-05 · Tipo: método · Status: vigente (título, capa e gancho, desde 05/12)
 
-**Resumo:** regra permanente do dono. Toda vez que aparecer um canal ou um vídeo performando bem, analisar **o título e a capa** dele e transformar o que funciona em modelo aplicado ao Rasura. A estrutura do vídeo e do canal fica de fora (decisão do dono em 05/12); a edição só é analisada quando ele mandar um vídeo pedindo isso. O que se copia é a estrutura do título e da capa; o conteúdo, a marca e o material com dono, nunca.
+**Resumo:** regra permanente do dono. Toda vez que aparecer um canal ou um vídeo performando bem, analisar **o título, a capa e o gancho** (o primeiro minuto) dele e transformar o que funciona em modelo aplicado ao Rasura. O resto do vídeo e a estrutura do canal ficam de fora (decisão do dono em 05/12); a edição completa só é analisada quando ele mandar um vídeo pedindo isso. O que se copia é a estrutura; o conteúdo, a marca e o material com dono, nunca.
 
 ## Quando vale
 
@@ -28,7 +28,7 @@ python3 scripts/video/modelar_canais.py 03-referencias/modelagem/AAAA-MM-DD-cana
 
 Sai a tabela dos 30 maiores múltiplos, a capa de cada um e uma folha com as capas numeradas. Todo idioma vai com o prefixo (`pt:`, `es:`, `en:`): sem ele, o YouTube traduz os títulos estrangeiros para o inglês e a análise sai errada.
 
-## As duas camadas
+## As três camadas
 
 ### 1. Título
 
@@ -61,14 +61,32 @@ Olhar a folha `capas.jpg` inteira antes de escrever, e anotar para as 5 a 10 mai
 - só imagem real, nunca imagem de IA nem desenho com cara de IA (regra do dono);
 - a fonte e a licença de cada imagem usada.
 
-### Fora da regra: o vídeo
+### 3. Gancho (o primeiro minuto)
 
-A edição do vídeo (gancho, capítulos, ritmo, cortes, som) **não** entra na modelagem de rotina. Só quando o dono mandar um vídeo pedindo análise de edição, com o método de `03-referencias/analises/2026-11-15-referencia-05-edicao-claude.md`.
+**De onde vem o vídeo:** o YouTube bloqueia baixar vídeo e legenda deste servidor. O gancho só é analisado com o arquivo: o dono manda o vídeo (ou o primeiro minuto gravado da tela), ou liga um computador dele pelo Remote Control. Sem o arquivo, registrar na análise que a camada 3 ficou pendente e seguir com título e capa.
+
+```bash
+uv run python scripts/video/gancho.py 03-referencias/modelagem/AAAA-MM-DD-tema/ganchos video1.mp4 video2.mp4
+```
+
+Sai o segundo em que a voz entra, o texto do primeiro minuto em blocos de 10 s e uma folha de quadros dos primeiros 30 s. Ver a folha e ouvir o começo antes de escrever. Para cada vídeo, anotar:
+
+- **Primeira frase e o tipo:** prova primeiro (documento, objeto, gravação), contradição dentro do documento, convite a conferir ("se você abrir X hoje…"), cena com detalhe fora do lugar, cadeia de "mas", pergunta, memória do narrador.
+- **Quando a voz entra** e quanto tempo passa sem nada que diga do que é o vídeo.
+- **Primeiro quadro** e o texto na tela (cartela de título, aviso, número).
+- **O que está em jogo e a pergunta aberta:** em que segundo aparecem.
+- **A promessa bate com o título e a capa?**
+
+**Saída:** o tipo de gancho que se repete nos que mais passaram da média, e a abertura do próximo vídeo do Rasura nesse tipo, dentro das regras de `ganchos.md` (três opções quando o dono pede roteiro, nada inventado). Modelo de abertura e tipos já levantados: `03-referencias/analises/2026-12-05-ganchos-referencias.md`.
+
+### Fora da regra: o resto do vídeo
+
+A edição depois do primeiro minuto (capítulos, ritmo, cortes, som) **não** entra na modelagem de rotina. Só quando o dono mandar um vídeo pedindo análise de edição, com o método de `03-referencias/analises/2026-11-15-referencia-05-edicao-claude.md`.
 
 ## Onde registrar
 
 - Pasta da coleta: `03-referencias/modelagem/AAAA-MM-DD-tema/` (a mídia fica fora do git; vão os `.md`).
-- Análise: `03-referencias/analises/AAAA-MM-DD-modelagem-<tema>.md`, com título e capa, o que levar e o que não copiar.
+- Análise: `03-referencias/analises/AAAA-MM-DD-modelagem-<tema>.md`, com título, capa e gancho, o que levar e o que não copiar.
 - Quando a modelagem virar regra de fato (testada em vídeo do Rasura e com resultado), passar para `06-metodo/regras.md` ou `aprendizados.md`.
 
 ## O que não copiar
@@ -82,4 +100,5 @@ A edição do vídeo (gancho, capítulos, ritmo, cortes, som) **não** entra na 
 
 - Títulos do nicho em três idiomas: `03-referencias/analises/2026-12-01-titulos-que-estouraram-en-es-pt.md`.
 - Capas do tema Codex Gigas → capa nova da Bíblia do Diabo: `04-projetos/2026-12-01-biblia-do-diabo/README.md` (seção Capa).
+- Ganchos de sete referências → cinco tipos de gancho e um modelo de abertura: `03-referencias/analises/2026-12-05-ganchos-referencias.md`.
 - Edição de quatro referências → falhas do motor: `03-referencias/analises/2026-11-30-comparacao-edicao-referencias-x-rasura.md`.

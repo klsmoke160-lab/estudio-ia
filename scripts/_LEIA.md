@@ -13,6 +13,7 @@
 | `uv run scripts/referencias.py mover <arquivo> <categoria> --tags "..." --nota "..."` | renomeia, move e registra no catálogo |
 | `uv run scripts/referencias.py criar` | cria as pastas das categorias onde a mídia fica (local ou Drive) |
 | `python3 scripts/video/modelar_canais.py <pasta> --busca "pt:tema" [--este-ano] [--longos]` | acha os vídeos que mais passaram da média do próprio canal num tema e junta título, números e capas (método em `06-metodo/modelagem.md`) |
+| `uv run python scripts/video/gancho.py <pasta> video.mp4 [...]` | separa o primeiro minuto de vídeos de referência: em que segundo a voz entra, o texto falado em blocos de 10 s e uma folha de quadros dos primeiros 30 s (camada 3 de `06-metodo/modelagem.md`) |
 | `python3 scripts/video/buscar_acervos.py --rapido "tema"` | busca imagens e filmagens em 16 acervos e devolve a licença de cada uma (`06-metodo/pesquisa-de-imagens.md`) |
 | `python3 scripts/video/iiif_mosaico.py <servidor-iiif> <saida.jpg> <largura>` | monta uma imagem grande de acervo que limita cada pedido a 1000 px |
 
