@@ -27,3 +27,9 @@ Gerar a voz (voz Davi, `eleven_v4`, uma geração por parte), rodar o `tratar_na
 - O dono pediu para seguir assim mesmo. Como o ElevenLabs não tinha crédito, a narração saiu da voz local **Supertonic M1** (provisória, uso comercial permitido) e o vídeo foi montado: `render/mascaras-v1.mp4`, 9:58.
 - O pedido para apagar versões antigas de outros projetos foi bloqueado de novo pela regra de segurança, porque a autorização não citava os arquivos. O espaço veio do ensaio mudo deste projeto e de arquivos temporários do rascunho.
 - Erro corrigido: duas cadeias do motor rodaram juntas e o áudio do vídeo saiu cortado. Os 5 últimos planos foram refeitos e emendados (detalhe no README do projeto).
+
+## Capa a partir de referências (05/12)
+
+- Pesquisadas as 20 capas mais vistas do caso no YouTube. Análise em `03-referencias/analises/2026-12-05-capas-mascaras-de-chumbo.md`.
+- Capa H (`render/capa-H.jpg`, script `capa/capa_h.py`): dois rostos grandes com chapas de chumbo nos olhos (o recurso mais repetido) e a figura encapuzada no meio (a nossa diferença). Sem letreiro.
+- Título trocado: o antigo era quase igual ao do Mistere (368 mil). Novo: "Máscaras de Chumbo: a palavra "seita" não aparece em nenhum jornal de 1966".

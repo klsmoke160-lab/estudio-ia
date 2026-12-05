@@ -2,13 +2,16 @@
 
 > Data: 2026-12-05 · Tipo: publicação · Status: pronto; narração enviada pelo dono (voz clonada no KikiVoice)
 
-**Resumo:** título, descrição, capítulos e etiquetas do vídeo sobre o grupo de Campos no caso das máscaras de chumbo. Capas minimalistas sem letreiro (pedido do dono): `render/capa-C.jpg` (faixa de chumbo nos olhos), `capa-D.jpg` (Manoel e o trecho "colocar as máscaras de chumbo") e `capa-E.jpg` (os dois rostos e um traço vermelho), feitas por `capa/capa_minimal.py`. Capa principal: `render/capa-A.jpg`. Para testar contra ela: `render/capa-B.jpg` ("O terceiro homem").
+**Resumo:** título, descrição, capítulos e etiquetas do vídeo sobre o grupo de Campos no caso das máscaras de chumbo. Capa principal: `render/capa-H.jpg` (modelada nas 20 capas mais vistas do caso, análise em `03-referencias/analises/2026-12-05-capas-mascaras-de-chumbo.md`; feita por `capa/capa_h.py`). Outras capas minimalistas sem letreiro: `render/capa-C.jpg` (faixa de chumbo nos olhos), `capa-D.jpg` (Manoel e o trecho "colocar as máscaras de chumbo") e `capa-E.jpg` (os dois rostos e um traço vermelho), `capa-F.jpg` (velas) e `capa-G.jpg` (figura encapuzada), feitas por `capa/capa_minimal.py`. Com letreiro: `render/capa-A.jpg` e `capa-B.jpg`.
 
 ## Título
 
-**A Seita das Máscaras de Chumbo: o que os jornais de 1966 contam**
+**Máscaras de Chumbo: a palavra "seita" não aparece em nenhum jornal de 1966**
+
+O título antigo ("A Seita das Máscaras de Chumbo: …") saiu porque é quase igual ao do vídeo do Mistere, "A Seita do Caso Máscaras de Chumbo" (368 mil visualizações).
 
 Alternativas para o "Testar e comparar":
+- O que os jornais de 1966 dizem sobre a "seita" das Máscaras de Chumbo
 - Máscaras de Chumbo: o terceiro homem que não subiu o morro
 - 60 anos depois: o bilhete das máscaras de chumbo e a "seita" que os jornais nunca citaram
 
