@@ -1,6 +1,6 @@
 # A seita das máscaras de chumbo
 
-> Data: 2026-12-05 · Tipo: projeto · Status: v1 montada e conferida (9:58) com voz provisória local (Supertonic M1); trocar pela Davi quando houver crédito no ElevenLabs
+> Data: 2026-12-05 · Tipo: projeto · Status: v2 montada e conferida (9:32) com a narração do dono (KikiVoice)
 
 **Resumo:** documentário longo do Rasura (cerca de 8 min, 1.234 palavras, 9 capítulos) sobre o caso das máscaras de chumbo (Niterói, 1966), com foco no grupo de Campos que a internet chama de "seita". Os documentos são as páginas do Correio da Manhã de 1966 e 1967. Achado central: os jornais da época nunca usam a palavra "seita". Eles falam de "experiências" e, em outubro de 1966, de um "ritual" contado pelo terceiro integrante do grupo.
 
@@ -84,3 +84,9 @@ O disco tem cerca de 550 MB livres: apagar o `mascaras-ensaio.mp4` antes de rend
 **Incidente:** a etapa `som` rodou duas vezes ao mesmo tempo (um render em segundo plano e outro à mão) e o `final` pegou o `final.wav` pela metade (áudio de 9:37 e imagem cortada em 9:47). Corrigido renderizando só os planos 157 a 161 e emendando no vídeo, com `setsar=1` para igualar a proporção dos pixels. Lição: nunca rodar uma etapa do motor enquanto outra cadeia do mesmo projeto está viva.
 
 **A ouvir pelo dono:** o nome "Élcio" (o transcritor ouviu "o Correia Gomes").
+
+## Versão 2 (05/12)
+
+`render/mascaras-v2.mp4`: **9:32, 157 planos, -16,0 LUFS**, com a narração gravada pelo dono no KikiVoice (8 partes de até 1.000 caracteres, juntadas com 0,6 s de silêncio). A v1 com voz provisória foi apagada para dar espaço. Alinhamento: 90,8%. A voz pulou "Não havia sinal de briga.", que saiu do roteiro do vídeo. A frase "Se era uma seita…" teve o tempo corrigido à mão (557,44 s). Conferido: voz batendo com a legenda em 0:01, 0:18, 3:08, 4:58 e 9:17; volume; quadros.
+
+**A ouvir pelo dono:** "Élcio" (o transcritor ouve "Elsie").
