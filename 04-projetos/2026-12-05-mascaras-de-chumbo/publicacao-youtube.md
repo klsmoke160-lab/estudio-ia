@@ -6,13 +6,15 @@
 
 ## Título
 
-**"Ingerir cápsula. Aguardar sinal." O bilhete das Máscaras de Chumbo**
+**Eles tinham passagem de volta: o mistério das Máscaras de Chumbo**
 
-Gancho do título: as palavras do bilhete achado com os corpos, que é a mesma abertura do vídeo (regra de `06-metodo/ganchos.md`: título, capa e abertura prometem a mesma coisa). Tudo verdadeiro: o Correio da Manhã de 24/08/1966 cita as cápsulas e "o sinal"; o texto completo vem da Revista UFO.
+Gancho do título: quem compra passagem de volta pretende voltar, então o que aconteceu no morro? Verdadeiro: o Correio da Manhã de 24/08/1966 (p. 5) cita as duas passagens Niterói–Campos sem uso, e o vídeo mostra isso no capítulo "O dinheiro que sumiu".
+
+Recusado pelo dono: "Ingerir cápsula. Aguardar sinal." O bilhete das Máscaras de Chumbo.
 
 Para o "Testar e comparar" (até 3):
+- Máscaras de Chumbo: o dinheiro estava amarrado na roupa e ninguém levou
 - Máscaras de Chumbo: o terceiro homem que não subiu o morro
-- Máscaras de Chumbo: nenhum jornal de 1966 fala em "seita"
 
 Outras, que ficaram de fora:
 - Ele disse ao irmão que ia fazer "sua última viagem" (Máscaras de Chumbo)
