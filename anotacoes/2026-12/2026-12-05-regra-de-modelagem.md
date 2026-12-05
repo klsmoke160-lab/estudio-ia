@@ -10,3 +10,4 @@
 - **Decisões:** a regra vale sem pedido, como a dos ganchos. Copia-se a estrutura, nunca o conteúdo, a marca ou material com dono.
 - **Verificação:** daqui o YouTube libera título, visualizações, duração e capa, mas pede login para baixar o vídeo. A camada do vídeo depende de o dono mandar o arquivo.
 - **Próximo:** aplicar na próxima pesquisa ou no próximo vídeo.
+- **Ajuste do dono (05/12):** a regra cobre só título e capa. A estrutura do vídeo e do canal fica de fora; a edição só é analisada quando ele mandar um vídeo pedindo isso.

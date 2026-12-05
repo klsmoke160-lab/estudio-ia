@@ -1,8 +1,8 @@
 # Modelagem de canais que estão performando bem
 
-> Data: 2026-12-05 · Tipo: método · Status: vigente
+> Data: 2026-12-05 · Tipo: método · Status: vigente (só título e capa, desde 05/12)
 
-**Resumo:** regra permanente do dono. Toda vez que aparecer um canal ou um vídeo performando bem, analisar a estrutura inteira dele, em três camadas (título, capa e vídeo), e transformar o que funciona em modelo aplicado ao Rasura. O que se copia é a estrutura; o conteúdo, a marca e o material com dono, nunca.
+**Resumo:** regra permanente do dono. Toda vez que aparecer um canal ou um vídeo performando bem, analisar **o título e a capa** dele e transformar o que funciona em modelo aplicado ao Rasura. A estrutura do vídeo e do canal fica de fora (decisão do dono em 05/12); a edição só é analisada quando ele mandar um vídeo pedindo isso. O que se copia é a estrutura do título e da capa; o conteúdo, a marca e o material com dono, nunca.
 
 ## Quando vale
 
@@ -28,9 +28,7 @@ python3 scripts/video/modelar_canais.py 03-referencias/modelagem/AAAA-MM-DD-cana
 
 Sai a tabela dos 30 maiores múltiplos, a capa de cada um e uma folha com as capas numeradas. Todo idioma vai com o prefixo (`pt:`, `es:`, `en:`): sem ele, o YouTube traduz os títulos estrangeiros para o inglês e a análise sai errada.
 
-**Limite:** daqui, o YouTube libera título, visualizações, duração e capa, mas pede login para baixar o vídeo. A camada 3 depende de o dono mandar o arquivo (ou trechos dele), como já fez com as referências 01 a 08.
-
-## As três camadas
+## As duas camadas
 
 ### 1. Título
 
@@ -63,23 +61,14 @@ Olhar a folha `capas.jpg` inteira antes de escrever, e anotar para as 5 a 10 mai
 - só imagem real, nunca imagem de IA nem desenho com cara de IA (regra do dono);
 - a fonte e a licença de cada imagem usada.
 
-### 3. Vídeo
+### Fora da regra: o vídeo
 
-Com o arquivo em mãos, seguir o método das referências (`03-referencias/analises/2026-11-15-referencia-05-edicao-claude.md` e `2026-11-30-comparacao-edicao-referencias-x-rasura.md`):
-
-- `measure_reference.py` do editonny, `scripts/video/analisar_edicao.py` e `scripts/video/cruzar_edicao.py`, com a transcrição palavra por palavra;
-- folha de contato a cada 3 s e tiras de 10 quadros por segundo nas transições;
-- **gancho:** os primeiros 30 s quadro a quadro. Quando entra a voz, quando entra o título, qual é a primeira imagem;
-- **estrutura:** capítulos, onde acelera e onde desacelera, onde fica o clímax, como fecha;
-- **sincronia:** o corte segue a frase, a ideia ou o som (sempre contra a base aleatória);
-- **som:** volume, trilha, golpes e silêncios.
-
-**Saída:** o que muda no `doc_motor.py` ou no plano do próximo vídeo, em ordem de importância.
+A edição do vídeo (gancho, capítulos, ritmo, cortes, som) **não** entra na modelagem de rotina. Só quando o dono mandar um vídeo pedindo análise de edição, com o método de `03-referencias/analises/2026-11-15-referencia-05-edicao-claude.md`.
 
 ## Onde registrar
 
 - Pasta da coleta: `03-referencias/modelagem/AAAA-MM-DD-tema/` (a mídia fica fora do git; vão os `.md`).
-- Análise: `03-referencias/analises/AAAA-MM-DD-modelagem-<tema>.md`, com as três camadas, o que levar e o que não copiar.
+- Análise: `03-referencias/analises/AAAA-MM-DD-modelagem-<tema>.md`, com título e capa, o que levar e o que não copiar.
 - Quando a modelagem virar regra de fato (testada em vídeo do Rasura e com resultado), passar para `06-metodo/regras.md` ou `aprendizados.md`.
 
 ## O que não copiar

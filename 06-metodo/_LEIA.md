@@ -11,5 +11,5 @@
 | [aprendizados.md](aprendizados.md) | O que deu certo e errado em cada vídeo, com data |
 | [escolhas.md](escolhas.md) | As direções em quadros que você escolheu ou recusou, e por quê: o teste A contra B de cada vídeo |
 | [ganchos.md](ganchos.md) | Regra permanente: todo roteiro e todo vídeo abre com gancho forte; 3 opções quando o dono pede roteiro |
-| [modelagem.md](modelagem.md) | Regra permanente: canal ou vídeo performando bem vira modelo de título, capa e vídeo para o Rasura |
+| [modelagem.md](modelagem.md) | Regra permanente: canal ou vídeo performando bem vira modelo de título e capa para o Rasura |
 | [pesquisa-de-imagens.md](pesquisa-de-imagens.md) | Onde e como achar imagens de documentário: três opções por trecho, acervos especializados e conferência de direitos para monetizar |
