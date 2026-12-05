@@ -1,6 +1,6 @@
 # A seita das máscaras de chumbo
 
-> Data: 2026-12-05 · Tipo: projeto · Status: roteiro e documentos prontos; narração e montagem em andamento
+> Data: 2026-12-05 · Tipo: projeto · Status: ensaio mudo montado e conferido (9:32); falta a narração (créditos do ElevenLabs)
 
 **Resumo:** documentário longo do Rasura (cerca de 8 min, 1.234 palavras, 9 capítulos) sobre o caso das máscaras de chumbo (Niterói, 1966), com foco no grupo de Campos que a internet chama de "seita". Os documentos são as páginas do Correio da Manhã de 1966 e 1967. Achado central: os jornais da época nunca usam a palavra "seita". Eles falam de "experiências" e, em outubro de 1966, de um "ritual" contado pelo terceiro integrante do grupo.
 
@@ -56,7 +56,23 @@ Divergências registradas: o valor do dinheiro (2,3, 3 ou 4 milhões conforme a 
 - [x] 1. Ideia e critério de pronto
 - [x] 2. Roteiro (`roteiro-completo.txt`)
 - [ ] 3. Narração
-- [ ] 5. Documentos recortados
-- [ ] 8. Montagem
-- [ ] 9. Capa, título, descrição e conferência
+- [x] 5. Documentos recortados (13 páginas, marca-texto na frase lida)
+- [x] 8. Montagem de ensaio (`render/mascaras-ensaio.mp4`, 156 planos)
+- [x] 9. Capas A e B, título e descrição em rascunho (`publicacao-youtube.md`)
 - [ ] 10. Aprendizados registrados
+
+## Quando a voz chegar
+
+A conta gratuita do ElevenLabs tem 743 caracteres; as partes têm 3.911 e 3.154. Gerar cada parte com a voz Davi (`ZxeM4498ujGNHYhQXtLS`, `eleven_v4`, uma geração), juntar com 1,2 s de silêncio e rodar:
+
+```bash
+cd /home/user/estudio-ia
+P=04-projetos/2026-12-05-mascaras-de-chumbo
+uv run python scripts/som/tratar_narracao.py $P <audio.mp3> --linha 0 --curta 0.9
+python3 scripts/video/doc_motor.py $P edl && python3 scripts/video/doc_motor.py $P render
+python3 scripts/video/doc_motor.py $P juntar && rm -rf $P/render/doc/segs
+python3 scripts/video/doc_motor.py $P som && python3 scripts/video/doc_motor.py $P final mascaras-v1.mp4
+rm -f $P/render/doc/base.mp4 $P/audio/mix.wav
+```
+
+O disco tem cerca de 550 MB livres: apagar o `mascaras-ensaio.mp4` antes de renderizar a versão com voz.
