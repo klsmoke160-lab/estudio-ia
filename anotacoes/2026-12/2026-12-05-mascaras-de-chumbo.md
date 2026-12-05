@@ -1,0 +1,23 @@
+# Vídeo novo: a seita das máscaras de chumbo
+
+> Data: 2026-12-05 · Tipo: anotação · Status: ensaio montado; falta a narração (créditos do ElevenLabs acabaram)
+
+**Resumo:** o dono pediu um vídeo sobre a "seita" do caso das máscaras de chumbo (Niterói, 1966). A pesquisa foi feita nas edições originais do Correio da Manhã de 1966 e 1967. O achado que guia o roteiro: a palavra "seita" não aparece nos jornais da época; o grupo aparece como "experiências" e, em outubro de 1966, como um "ritual" contado pelo terceiro integrante. Projeto em `04-projetos/2026-12-05-mascaras-de-chumbo/`.
+
+## O que foi feito
+
+- Lidas 30 edições do Correio da Manhã no Internet Archive; tabela de provas no README do projeto e análise em `03-referencias/analises/2026-12-05-mascaras-de-chumbo-jornais-1966.md`.
+- Roteiro de 1.234 palavras e 9 capítulos, com 3 ganchos comparados; escolhido o do bilhete.
+- 13 páginas de jornal renderizadas em 200 dpi; as caixas do marca-texto saíram das posições do OCR (`pdftotext -bbox`), e as das manchetes foram conferidas no recorte.
+- Plano de montagem com 156 planos (59 documentos, 85 filmagens de clima, 12 fotos); ensaio mudo de 9:32.
+- Capas A ("A seita das máscaras de chumbo") e B ("O terceiro homem"), pacote de publicação em rascunho.
+
+## Obstáculos
+
+- **ElevenLabs:** a conta gratuita tem 743 caracteres sobrando; a narração precisa de 7.065 (duas partes, 3.911 e 3.154). Renova em 01/01/2027, ou antes com plano pago.
+- **Disco:** só sobravam cerca de 800 MB. Os PDFs foram apagados depois de extraídas as páginas e as posições das palavras, e as páginas viraram JPG. A limpeza de vídeos antigos de outros projetos foi bloqueada e precisa da decisão do dono.
+- **Direitos:** as páginas do Correio da Manhã ainda têm direito autoral; entram como citação, com jornal e data na tela.
+
+## Próximo passo
+
+Gerar a voz (voz Davi, `eleven_v4`, uma geração por parte), rodar o `tratar_narracao.py` e o motor como no README do projeto, conferir e acertar os tempos dos capítulos no pacote de publicação.

@@ -1,3 +1,4 @@
+- 05/12 — [Vídeo novo: a seita das máscaras de chumbo](2026-12-05-mascaras-de-chumbo.md)
 - 05/12 — [Niche finder: canais novos em 5 idiomas](2026-12-05-niche-finder.md)
 - 05/12 — [Canais do nicho performando nas últimas 3 semanas](2026-12-05-nicho-3-semanas.md)
 - 05/12 — [Ganchos das referências entram na modelagem](2026-12-05-ganchos.md)
