@@ -1,0 +1,42 @@
+{
+ "reconhecido_pct": 91.6,
+ "fracas": [
+  {
+   "i": 0,
+   "ok": "0/3",
+   "texto": "Dezesseis e trinta.",
+   "ouvido": ""
+  },
+  {
+   "i": 2,
+   "ok": "0/3",
+   "texto": "Dezoito e trinta.",
+   "ouvido": ""
+  },
+  {
+   "i": 28,
+   "ok": "7/11",
+   "texto": "cápsulas, estar no local às dezesseis e trinta, máscaras, o sinal.",
+   "ouvido": "Cápsulas está no local às 16h30, máscaras, o sinal."
+  },
+  {
+   "i": 30,
+   "ok": "2/7",
+   "texto": "cento e cinquenta e sete mil cruzeiros.",
+   "ouvido": "mil cruzeiros."
+  },
+  {
+   "i": 45,
+   "ok": "2/3",
+   "texto": "Élcio Correia Gomes.",
+   "ouvido": "o Correia Gomes."
+  },
+  {
+   "i": 114,
+   "ok": "9/14",
+   "texto": "O que os documentos de mil novecentos e sessenta e seis mostram é isto.",
+   "ouvido": "O que os documentos de 1960 e 6 mostram é isto."
+  }
+ ],
+ "pausa_mediana": 0.78
+}

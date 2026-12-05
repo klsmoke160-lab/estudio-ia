@@ -1,6 +1,6 @@
 # Publicação: A seita das máscaras de chumbo
 
-> Data: 2026-12-05 · Tipo: publicação · Status: rascunho; os tempos dos capítulos são do ensaio e mudam quando a narração chegar
+> Data: 2026-12-05 · Tipo: publicação · Status: pronto; narração provisória com voz local (Supertonic M1)
 
 **Resumo:** título, descrição, capítulos e etiquetas do vídeo sobre o grupo de Campos no caso das máscaras de chumbo. Capa principal: `render/capa-A.jpg`. Para testar contra ela: `render/capa-B.jpg` ("O terceiro homem").
 
@@ -36,18 +36,18 @@ Páginas do Correio da Manhã (Biblioteca Nacional / Internet Archive), usadas c
 
 #mascarasdechumbo #misterio #niteroi #documentario #casoreal
 
-## Capítulos (do ensaio; refazer com a voz)
+## Capítulos
 
 ```
 0:00 O bilhete
-1:05 O Morro do Vintém
-2:17 O dinheiro que sumiu
-3:06 O homem que falou de Marte
-3:56 O grupo de Campos
-5:18 A polícia desiste
-6:14 O ritual
-7:31 A última viagem
-8:14 O que sobrou
+1:06 O Morro do Vintém
+2:21 O dinheiro que sumiu
+3:13 O homem que falou de Marte
+4:06 O grupo de Campos
+5:32 A polícia desiste
+6:29 O ritual
+7:52 A última viagem
+8:36 O que sobrou
 ```
 
 ## Etiquetas
