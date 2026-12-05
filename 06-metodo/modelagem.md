@@ -26,7 +26,15 @@ python3 scripts/video/modelar_canais.py 03-referencias/modelagem/AAAA-MM-DD-tema
 python3 scripts/video/modelar_canais.py 03-referencias/modelagem/AAAA-MM-DD-canal --canal https://www.youtube.com/@canal
 ```
 
-Sai a tabela dos 30 maiores múltiplos, a capa de cada um e uma folha com as capas numeradas. Todo idioma vai com o prefixo (`pt:`, `es:`, `en:`): sem ele, o YouTube traduz os títulos estrangeiros para o inglês e a análise sai errada.
+Para achar **canais novos** que já estão performando (primeiro vídeo há até 3 semanas, só vídeos longos, 5 idiomas):
+
+```bash
+python3 scripts/video/niche_finder.py 03-referencias/modelagem/AAAA-MM-DD-niche-finder [--dias 21] [--min-views 10000]
+```
+
+Canal novo que estoura é o sinal mais forte de nicho com espaço: o público quer o tema e ainda não tem dono. Conferir cada canal antes de modelar (canal antigo que escondeu vídeos velhos passa como novo).
+
+Do `modelar_canais.py` sai a tabela dos 30 maiores múltiplos, a capa de cada um e uma folha com as capas numeradas. Todo idioma vai com o prefixo (`pt:`, `es:`, `en:`): sem ele, o YouTube traduz os títulos estrangeiros para o inglês e a análise sai errada.
 
 ## As três camadas
 
