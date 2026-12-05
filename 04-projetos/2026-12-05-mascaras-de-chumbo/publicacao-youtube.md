@@ -2,7 +2,7 @@
 
 > Data: 2026-12-05 · Tipo: publicação · Status: pronto; narração enviada pelo dono (voz clonada no KikiVoice)
 
-**Resumo:** título, descrição, capítulos e etiquetas do vídeo sobre o grupo de Campos no caso das máscaras de chumbo. Capa principal: `render/capa-A.jpg`. Para testar contra ela: `render/capa-B.jpg` ("O terceiro homem").
+**Resumo:** título, descrição, capítulos e etiquetas do vídeo sobre o grupo de Campos no caso das máscaras de chumbo. Capas minimalistas sem letreiro (pedido do dono): `render/capa-C.jpg` (faixa de chumbo nos olhos), `capa-D.jpg` (Manoel e o trecho "colocar as máscaras de chumbo") e `capa-E.jpg` (os dois rostos e um traço vermelho), feitas por `capa/capa_minimal.py`. Capa principal: `render/capa-A.jpg`. Para testar contra ela: `render/capa-B.jpg` ("O terceiro homem").
 
 ## Título
 
