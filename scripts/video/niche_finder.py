@@ -39,8 +39,34 @@ TERMOS = {
     "fr": ["documentaire mystère", "secrets cachés", "histoire sombre", "documents secrets", "mystère non résolu",
            "ce qui s'est vraiment passé", "disparu sans laisser de trace", "archives secrètes", "la vérité cachée"],
 }
-# títulos que denunciam canal fora do nicho (drama de ficção, filme completo)
-FORA = re.compile(r"full movie|【|drama|novela|\bCEO\b|millionaire|millonario|milionário|billionaire|ex-wife", re.I)
+# títulos que denunciam canal fora do nicho (drama de ficção, filme completo, jogo, esporte)
+FORA = re.compile(r"full movie|【|drama|novela|\bCEO\b|millionaire|millonario|milionário|billionaire|ex-wife|\bGTA\b|recap|"
+                  r"\blore\b|minecraft|fortnite|roblox|tennis|futebol|fútbol|bitcoin", re.I)
+# palavras do nicho: pelo menos NICHO_MIN dos títulos longos do canal precisam ter uma
+NICHO = re.compile(r"myst|mist[eé]r|segred|secret|geheim|ocult|hidden|verborg|cach[eé]|verdad|truth|wahrheit|v[ée]rit|"
+                   r"histor|geschicht|\bcaso|\bcase\b|\bfall\b|affaire|desapare|disappear|vanish|verschwund|disparu|"
+                   r"document|doku|archiv|\bfiles\b|akte|dossier|declass|desclas|enigm|r[äa]tsel|[ée]nigme|\bdark|oscur|sombri|"
+                   r"sombre|dunkl|proibid|prohib|forbidden|verboten|interdit|crim|verbrechen|assassin|murder|\bmord|lenda|leyenda|"
+                   r"legend|l[ée]gende|\bufo|ovni|ancient|antig|antik|ancien|guerra|\bwar\b|krieg|guerre|nazi|\bcia\b|\bfbi\b|"
+                   r"maldi|cursed|verflucht|maudit|inexplic|unexplain|unerkl|real(ly|mente)|wirklich|vraiment|realmente", re.I)
+NICHO_MIN = 0.4
+STOP = {
+    "pt": "o os as do da dos das não um uma com por para que é foi ele ela isso como quando você seu sua".split(),
+    "es": "el los las del una por para que es fue él ella esto como cuando qué su sus lo porque".split(),
+    "en": "the of and to in is was what why how that this he she they his her when who".split(),
+    "de": "der die das und ist nicht ein eine was wie mit den dem im zu auf er sie warum wer".split(),
+    "fr": "le les des et est une du qui pas ce cette il elle pourquoi comment dans sur au aux".split(),
+}
+
+def lingua(titulos):
+    """Idioma dominante dos títulos do canal pelas palavras curtas mais comuns; None se não for latino."""
+    txt = " ".join(titulos).lower()
+    letras = [c for c in txt if c.isalpha()]
+    if not letras or sum(c.isascii() or c in "áàâãéêíóôõúçñäöüßèëïîûœ" for c in letras) / len(letras) < 0.9:
+        return None
+    pal = re.findall(r"[a-zà-ÿß]+", txt)
+    pts = {l: sum(p in set(w) for p in pal) for l, w in STOP.items()}
+    return max(pts, key=pts.get) if max(pts.values()) else None
 
 def sp(dur):  # ordenar por visualizações; este mês; só vídeo; duração 3 = 4-20 min, 2 = mais de 20 min
     return base64.b64encode(bytes([0x08, 0x03, 0x12, 0x06, 0x08, 0x04, 0x10, 0x01, 0x18, dur])).decode()
@@ -128,11 +154,14 @@ def main():
             print(f"{l}: {t} -> {len(achados)} canais", flush=True)
     with cf.ThreadPoolExecutor(8) as ex:
         C = [c for c in ex.map(canal, achados) if c]
+    json.dump(dict(achados=achados, canais=C), open(O / "brutos.json", "w"), ensure_ascii=False)
     ok = []
     for c in C:
         c["idioma"] = achados[c["canal_id"]]
         L = [v for v in c["longos"] if v["dias"] is not None]
-        if not L or len(c["longos"]) >= 30: continue
+        if not L or len(c["longos"]) >= 30 or not c["envios"] or c["envios"] > 45: continue
+        c["lingua"] = lingua([v["titulo"] for v in L])
+        c["nicho"] = round(sum(bool(NICHO.search(v["titulo"])) for v in L) / len(L), 2)
         c["primeiro_dias"] = max(v["dias"] for v in L)
         c["shorts"] = max(0, (c["envios"] or len(L)) - len(c["longos"]))
         tot = c["shorts"] + len(c["longos"])
@@ -141,7 +170,8 @@ def main():
         c["acima"] = sum(v["views"] >= a.min_views for v in L)
         c["views_por_inscrito"] = round(c["mediana"] / c["inscritos"], 2) if c["inscritos"] else None
         if (c["primeiro_dias"] <= a.dias and c["melhor"]["views"] >= a.min_views and c["shorts"] <= a.max_shorts * tot
-                and not FORA.search(" ".join(v["titulo"] for v in L))):
+                and not FORA.search(" ".join(v["titulo"] for v in L)) and c["lingua"] in langs and c["nicho"] >= NICHO_MIN):
+            c["idioma"] = c["lingua"]
             ok.append(c)
     ok.sort(key=lambda c: -c["melhor"]["views"])
     json.dump(ok, open(O / "canais.json", "w"), ensure_ascii=False, indent=1)
