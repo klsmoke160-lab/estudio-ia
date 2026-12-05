@@ -101,7 +101,7 @@ R = [
 # O MORRO DO VINTÉM
 ("Em vinte de agosto de mil", MATA), ("Os dois eram de Campos", Fo("miguel", "manoel")), ("Técnicos em eletrônica.", RADIO),
 ("Casados, com a vida financeira", Fo("dupla")), ("A polícia achou que tinham morrido", Dc("e10_capa")),
-("Não havia sinal de briga.", NEVOA), ("Não havia ferimento.", MATA), ("Ao lado deles, as máscaras", Dc("e30_mascaras")),
+("Não havia ferimento.", NEVOA + MATA), ("Ao lado deles, as máscaras", Dc("e30_mascaras")),
 ("E papéis com anotações.", PAPEL), ("O Correio da Manhã, de vinte", Dc("e24_titulo", "e24_capsulas")),
 ("Dentro da roupa de Miguel", Dc("e24_dinheiro")), ("Com eles, duas passagens", Dc("e24_dinheiro")), ("Nenhuma usada.", PAPEL),
 # O DINHEIRO QUE SUMIU
