@@ -22,7 +22,7 @@
 ```bash
 python3 scripts/video/modelar_canais.py 03-referencias/modelagem/AAAA-MM-DD-tema \
   --busca "en:tema em inglês" --busca "es:tema em espanhol" --busca "pt:tema em português" \
-  [--este-ano] [--longos | --curtos]
+  [--este-ano | --dias 21] [--longos | --curtos]
 python3 scripts/video/modelar_canais.py 03-referencias/modelagem/AAAA-MM-DD-canal --canal https://www.youtube.com/@canal
 ```
 
@@ -100,5 +100,6 @@ A edição depois do primeiro minuto (capítulos, ritmo, cortes, som) **não** e
 
 - Títulos do nicho em três idiomas: `03-referencias/analises/2026-12-01-titulos-que-estouraram-en-es-pt.md`.
 - Capas do tema Codex Gigas → capa nova da Bíblia do Diabo: `04-projetos/2026-12-01-biblia-do-diabo/README.md` (seção Capa).
+- O nicho nas últimas 3 semanas (3 fórmulas de título, padrão de capa): `03-referencias/analises/2026-12-05-modelagem-nicho-3-semanas.md`.
 - Ganchos de sete referências → cinco tipos de gancho e um modelo de abertura: `03-referencias/analises/2026-12-05-ganchos-referencias.md`.
 - Edição de quatro referências → falhas do motor: `03-referencias/analises/2026-11-30-comparacao-edicao-referencias-x-rasura.md`.

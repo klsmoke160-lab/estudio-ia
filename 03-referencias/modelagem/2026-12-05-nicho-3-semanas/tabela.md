@@ -1,0 +1,32 @@
+| # | Múltiplo | Views | Mediana do canal | Duração | Idade | Canal | Título |
+|---|---|---|---|---|---|---|---|
+| 1 | 499.6x | 47,713 | 95 | 34:19 | 8 d | Beyond the Crime Scene | [Groom Vanished on His Wedding Day in 1988 – 30 Years Later, His Bride Got a Call From His Old Number](https://www.youtube.com/watch?v=InqR-qzNoYo) |
+| 2 | 316.9x | 53,237 | 168 | 33:34 | 7 d | Forgotten Ohio | [What Really Happened Inside Ohio's Salt Mine Under Lake Erie](https://www.youtube.com/watch?v=TBcXjE2yvfM) |
+| 3 | 224.8x | 224,778 | 1,000 | 43:39 | 21 d | World's Most | [Inside The Dark History of The Illuminati](https://www.youtube.com/watch?v=fo2GwXMIsJc) |
+| 4 | 172.9x | 21,445 | 124 | 58:28 | 8 d | TioMid | [O ICEBERG DEFINITIVO DAS TEORIAS DA CONSPIRAÇÃO \| PARTE 1](https://www.youtube.com/watch?v=eAEKhsBEeDM) |
+| 5 | 164.1x | 93,557 | 570 | 193:28 | 14 d | MISTERIOS ENTRE SUEÑOS | [El Mundo Secreto De La CIA \| Duerme Escuchando Misterios](https://www.youtube.com/watch?v=rKF3HWFArxI) |
+| 6 | 106.7x | 83,204 | 780 | 31:14 | 14 d | Archivo Estelar | [La verdad oculta de Marcelo Tinelli: de rey de la TV a la ruina total](https://www.youtube.com/watch?v=4x2zuONVlrA) |
+| 7 | 96.3x | 22,397 | 232 | 43:53 | 14 d | El Rincón del Chisme Historico | [¿El Primer Thanksgiving Fue en el Río Bravo? La Historia Oculta](https://www.youtube.com/watch?v=25pPqgEeKOo) |
+| 8 | 93.6x | 89,976 | 961 | 24:45 | 8 d | Arquivos Proibidos | [7 Regras Absurdas que os Agentes do Mossad Precisam Seguir](https://www.youtube.com/watch?v=XD9JwSUuO04) |
+| 9 | 62.8x | 59,497 | 948 | 54:02 | 21 d | Unsolved Mysteries | [11 misterios de la Antigüedad que la ciencia no puede explicar](https://www.youtube.com/watch?v=EvMfo1pXR60) |
+| 10 | 52.6x | 123,637 | 2,350 | 27:56 | 13 d | Memória Das Cidades | [Como a Milícia Nasceu no Rio de Janeiro - Documentário Completo](https://www.youtube.com/watch?v=ktmrRWmSlJM) |
+| 11 | 49.3x | 50,842 | 1,031 | 21:37 | 11 d | Ecos del Genoma | [La Historia Oculta del ADN de Costa Rica — El Descubrimiento que lo Cambió Todo](https://www.youtube.com/watch?v=DivW0t-YTh8) |
+| 12 | 34.7x | 48,620 | 1,400 | 28:52 | 2 d | Vida Oculta ES | [Lo Que Descubrieron en el Lago de Chapala Podría Cambiar México Para Siempre…](https://www.youtube.com/watch?v=v_zkAUHbWbY) |
+| 13 | 32.3x | 4,129,410 | 128,000 | 41:52 | 14 d | 48 Hours | [Murder at Mount Hood \| Full Episode](https://www.youtube.com/watch?v=KICazMV7L3w) |
+| 14 | 30.1x | 105,175 | 3,500 | 22:54 | 5 d | Voz dos Contos | [Como Era REALMENTE Viver em uma Senzala em 1870?](https://www.youtube.com/watch?v=azEmNcRSAgk) |
+| 15 | 28.3x | 637,342 | 22,500 | 50:09 | 21 d | Dustmind | [Josef Mengele: los 30 años que se escondió en Sudamérica \| Documental](https://www.youtube.com/watch?v=sVQ9XJQRgWo) |
+| 16 | 18.3x | 56,758 | 3,100 | 21:01 | 3 d | History Express | [The Dark History of Dhanushkodi - The Horrifying Night of 1964 and the City That Sank into the Se...](https://www.youtube.com/watch?v=bkUbWGCNa8A) |
+| 17 | 18.1x | 32,584 | 1,800 | 41:52 | 12 d | Relatório da Noite | [O Homem Que Derreteu? O Mistério Brasileiro de João Prestes Filho](https://www.youtube.com/watch?v=Mvf4noW0gDY) |
+| 18 | 17.2x | 30,992 | 1,800 | 60:52 | 14 d | Relatório da Noite | [O Escoteiro Que Foi Buscar Ajuda e Nunca Mais Voltou \| Marco Aurélio](https://www.youtube.com/watch?v=MnqEqb6pqqI) |
+| 19 | 16.7x | 25,918 | 1,550 | 44:04 | 4 d | Forbidden Mysteries | [HistóriaProibidaTemporada06_EP604 \| Mistérios Proibidos](https://www.youtube.com/watch?v=6MZ5eGwEyOs) |
+| 20 | 16.7x | 49,245 | 2,950 | 96:54 | 14 d | Sobering Stories  | [The Jim Jonestown Files: What The CIA Left Behind](https://www.youtube.com/watch?v=nlLFJCAvlBc) |
+| 21 | 14.5x | 297,524 | 20,500 | 61:53 | 14 d | Historia Pasada | [25 Lendas da história que a Ciência CONFIRMOU serem Reais](https://www.youtube.com/watch?v=kWU9u4C-Drw) |
+| 22 | 13.1x | 418,071 | 32,000 | 46:17 | 21 d | Memórias Western | [A História Sombria de Reinhard Heydrich — O Único Nazista que Até Hitler Temia](https://www.youtube.com/watch?v=n7HEDb4RGek) |
+| 23 | 13.1x | 130,574 | 10,000 | 22:03 | 5 d | DisruptivoTV | [O QUE ACONTECEU COM A BILLABONG?](https://www.youtube.com/watch?v=XB0gYzvxFsg) |
+| 24 | 12.9x | 27,128 | 2,100 | 20:10 | 8 d | Último Registro | [3 Homens Desapareceram no Ártico. 33 Anos Depois, Encontraram Suas Fotografias](https://www.youtube.com/watch?v=ZOB4sH2ErCQ) |
+| 25 | 12.0x | 38,919 | 3,250 | 30:38 | 21 d | Secretos y Traiciones | [InShot 20261108 184500200](https://www.youtube.com/watch?v=tNFZOhltlbg) |
+| 26 | 11.2x | 167,857 | 15,000 | 20:55 | 21 d | Mauro Beting & PVC | [OS TAPETÕES DO FLUMINENSE:  PVC EXPLICA TODA A VERDADE sobre os REBAIXAMENTOS](https://www.youtube.com/watch?v=6hOzl0MQXHI) |
+| 27 | 10.6x | 21,204 | 2,000 | 20:26 | 1 d | O Mercado do Amor | [Saiu de casa sem brigar depois de 33 anos. Por quê?](https://www.youtube.com/watch?v=lscsCWHVY3Q) |
+| 28 | 10.6x | 52,789 | 5,000 | 134:38 | 6 d | Frozen Crime Files | [Ice Cold Killers 2026 ❄️💀The Darkest of Nights❄️☠️ Documentary True Crime Podcast](https://www.youtube.com/watch?v=34hGyrlH5Ng) |
+| 29 | 10.0x | 484,208 | 48,500 | 22:16 | 14 d | Ambiente de Conhecimento | [OS BASTIDORES do caso MIZAEL E MÉRCIA NAKASHIMA que NÃO FICARAM PÚBLICOS [com ULISSES CAMPBELL]](https://www.youtube.com/watch?v=rSyPEWP5rdw) |
+| 30 | 8.6x | 129,358 | 15,000 | 26:33 | 14 d | Elton Davel | [Os 5 Casos MAIS BIZARROS dos Warren que Ninguém Explica Até Hoje](https://www.youtube.com/watch?v=ynGxsz7HW8g) |

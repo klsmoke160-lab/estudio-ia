@@ -1,3 +1,4 @@
+- 05/12 — [Canais do nicho performando nas últimas 3 semanas](2026-12-05-nicho-3-semanas.md)
 - 05/12 — [Ganchos das referências entram na modelagem](2026-12-05-ganchos.md)
 - 05/12 — [Regra permanente de modelagem de canais](2026-12-05-regra-de-modelagem.md)
 - 01/12 — [Vídeo novo: os segredos sombrios da Bíblia do Diabo](2026-12-01-biblia-do-diabo.md)
