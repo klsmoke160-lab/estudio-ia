@@ -60,3 +60,18 @@ Recomendados:
 1. **Ilha da Trindade (1958).** Fotos de um objeto no céu feitas a bordo de um navio da Marinha, num caso que chegou à Presidência. Jornais de 1958 (Correio da Manhã no Internet Archive, o mesmo caminho do vídeo das máscaras) e documentos da Marinha. Fatos, datas e quem liberou as fotos: **a conferir nos jornais antes do roteiro**. As fotos do caso têm autor; entram na tela como página de jornal, como citação.
 2. **Mengele em Embu (1985).** Como peritos brasileiros, alemães e americanos provaram que a ossada era de Mengele. Documento central: o relatório do Departamento de Justiça dos EUA sobre o caso (domínio público). Fatos a conferir no relatório.
 3. **Jules Rimet (1983)**, se o dono quiser um caso policial: a taça nunca foi achada. Documentos mais difíceis (o Correio da Manhã fechou em 1974).
+
+## Rodada 3: os três temas sugeridos pelo dono
+
+| Tema (busca) | Maiores vídeos | Leitura |
+|---|---|---|
+| george washington maçom (PT) | 1,3 mi (Pawn Stars, moeda); depois 62 mil e 60 mil, nenhum sobre a maçonaria com documento | **Brecha em português** |
+| george washington freemason (EN) | 7,5 mi (maçom do grau 33); 497 mil (History: segredo maçônico na pedra fundamental) | Procura grande pelo assunto |
+| arquivos jfk cia oswald (PT) | 663 mil e 125 mil (Fatos Desconhecidos) | Concorrência média em PT |
+| jfk files cia documents (EN) | 4,7 mi (Wendigoon); 4,4 mi | Procura enorme, concorrência grande |
+| iceberg dos estados unidos | 2,6 mi (Hollywood, ES); 954 mil (estados dos EUA, ES) | Formato forte em espanhol; o iceberg do canal fez 15 views |
+
+Leitura:
+1. **George Washington maçom:** fato documentado (iniciação na loja de Fredericksburg em 1752, mestre da loja de Alexandria, pedra fundamental do Capitólio em cerimônia maçônica em 1793). Os papéis e as pinturas são anteriores a 1929, ou seja, domínio público. Ângulo do Rasura: o que os documentos provam e o que é mito (ex.: os símbolos da nota de dólar). Datas e documentos **a conferir** antes do roteiro.
+2. **JFK e a CIA:** dá vídeo forte se ficar no que os arquivos liberados (2017 a 2025) mostram sobre o que a CIA sabia de Oswald. "Estrela Azul": perguntar ao dono o que é. Se for a teoria de que Israel ou o Mossad mataram Kennedy, não há documento que a sustente, e ela fica fora (regra: só o que o documento prova).
+3. **Iceberg dos EUA:** bom formato, mas amplo e parecido com o iceberg que o canal já fez. Se entrar, cada camada precisa ser um documento liberado.
