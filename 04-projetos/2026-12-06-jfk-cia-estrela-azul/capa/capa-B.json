@@ -1,0 +1,4 @@
+{"imagem": "/home/user/mk/jfk/img/Lee_Harvey_Oswald_1963.jpg", "foco": [0.55, 0.2], "zoom": 1.5, "cor": "pb",
+ "linhas": [["6 SEMANAS", "creme"], ["ANTES", "vermelho"]],
+ "recorte": {"arq": "/home/user/mk/jfk/pag/p-30.jpg", "caixa": [240, 244, 1450, 306], "marcas": [[995, 254, 1295, 296]], "largura": 580, "giro": -2.5},
+ "carimbo": "CIA, OUT. 1963"}

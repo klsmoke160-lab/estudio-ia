@@ -1,0 +1,4 @@
+{"imagem": "/home/user/mk/jfk/img/Lee_Harvey_Oswald_1963.jpg", "foco": [0.55, 0.2], "zoom": 1.5, "cor": "pb",
+ "linhas": [["DISSERAM", "creme"], ["QUE NÃO", "vermelho"]],
+ "recorte": {"arq": "/home/user/mk/jfk/pag/p-31.jpg", "caixa": [365, 478, 1760, 636], "marcas": [[985, 487, 1740, 529], [370, 535, 455, 577], [620, 583, 686, 625]], "largura": 580, "giro": -2.5},
+ "carimbo": "CÂMARA, 1978"}
