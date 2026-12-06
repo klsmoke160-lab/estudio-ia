@@ -1,6 +1,6 @@
 # Capa de vídeo novo: referência primeiro, estilo do canal sempre
 
-> Data: 2026-12-06 · Tipo: método · Status: vigente (regra do dono desde 06/12)
+> Data: 2026-12-06 · Tipo: método · Status: vigente (regra do dono desde 06/12; estilo do Mistère desde 06/12, noite)
 
 **Resumo:** regra permanente do dono. Toda vez que ele mandar o tema de um vídeo, a capa nasce de uma pesquisa de referências daquele tema e sai no estilo do canal Rasura. Nunca fazer capa sem antes olhar as capas que já funcionam no tema.
 
@@ -12,10 +12,13 @@
    - anotar o que se repete (método da camada "Capa" em `modelagem.md`): o que ocupa a capa, quanto texto, cor, círculo ou seta, leitura em 336×189;
    - registrar em `03-referencias/analises/AAAA-MM-DD-capas-<tema>.md` (exemplo: `2026-12-05-capas-mascaras-de-chumbo.md`).
 2. **Levar a estrutura, nunca o conteúdo:** o elemento que mais se repete nas capas que estouraram (ex.: chumbo nos olhos, o livro aberto na página do diabo) entra na capa do Rasura, feito com imagem própria e real.
-3. **Montar no estilo do canal** (`scripts/video/capa_doc.py`, padrão tirado da capa do Rockefeller; análise em `03-referencias/analises/2026-12-06-capas-do-canal.md`):
-   - 2 linhas em Anton, a 1.ª em creme e a 2.ª em vermelho, de 2 a 4 palavras que completam o título sem repetir;
-   - rosto ou objeto real em preto e branco à direita;
-   - trecho do documento do caso com marca-texto amarelo e carimbo com fonte e ano;
+3. **Montar no padrão do Mistère**, que o dono escolheu como referência das capas dele em 06/12 (análise em `03-referencias/analises/2026-12-06-capas-mistere-canal.md`). Usar `scripts/video/capa_mistere.py`:
+   - foto real do caso em duotom vermelho e preto, com o rosto em close à direita;
+   - de 1 a 4 palavras em serifa reta (`serif-reta.ttf`), com a 1.ª linha branca e a 2.ª vermelha, completando o título sem repetir;
+   - seta vermelha desenhada à mão apontando a prova;
+   - trecho do documento do caso com marca-texto amarelo (no lugar dos selos de agência, que o Rasura não usa);
+   - tarja nos olhos só de vilão ou anônimo, nunca da vítima;
    - nada de imagem de IA; fonte e licença de cada imagem anotadas no projeto.
+   - O estilo anterior (Anton creme e vermelho, `capa_doc.py`) fica só para comparar no "Testar e comparar".
 4. **Conferir em 336×189** e entregar duas: a principal e uma para o "Testar e comparar".
 5. **Texto da capa só com o que o documento prova** (regra de `ganchos.md`).

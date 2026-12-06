@@ -17,6 +17,7 @@
 | `uv run python scripts/video/gancho.py <pasta> video.mp4 [...]` | separa o primeiro minuto de vídeos de referência: em que segundo a voz entra, o texto falado em blocos de 10 s e uma folha de quadros dos primeiros 30 s (camada 3 de `06-metodo/modelagem.md`) |
 | `python3 scripts/video/buscar_acervos.py --rapido "tema"` | busca imagens e filmagens em 16 acervos e devolve a licença de cada uma (`06-metodo/pesquisa-de-imagens.md`) |
 | `python3 scripts/video/iiif_mosaico.py <servidor-iiif> <saida.jpg> <largura>` | monta uma imagem grande de acervo que limita cada pedido a 1000 px |
+| `python3 scripts/video/capa_mistere.py capa.json saida.jpg` | capa no padrão do Mistère (foto real em duotom vermelho, serifa reta branca e vermelha, seta vermelha e documento com marca-texto); gera também a prévia em 336×189. Padrão em `03-referencias/analises/2026-12-06-capas-mistere-canal.md` |
 
 ## Vídeo
 

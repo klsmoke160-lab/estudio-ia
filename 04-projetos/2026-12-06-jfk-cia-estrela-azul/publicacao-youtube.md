@@ -14,8 +14,10 @@ Para "Testar e comparar":
 
 ## Capas
 
-- Principal: `render/capa-A.jpg` ("DISSERAM / QUE NÃO").
-- Teste: `render/capa-B.jpg` ("6 SEMANAS / ANTES").
+Padrão Mistère (referência escolhida pelo dono em 06/12):
+- Principal: `render/capa-M1.jpg` ("A CIA / MENTIU": Oswald em vermelho, seta para o "No." de Angleton). Combina com o título principal.
+- Teste: `render/capa-M2.jpg` ("ELE / EXISTIA": Kennedy, seta para o nome falso "Howard Mark GEBLER"). Combina com o título 2.
+- Versões antigas, no estilo Anton: `render/capa-A.jpg` ("DISSERAM / QUE NÃO") e `render/capa-B.jpg` ("6 SEMANAS / ANTES").
 
 ## Descrição
 

@@ -1,0 +1,4 @@
+{"imagem": "/home/user/mk/jfk/img/oswald_v.jpg", "foco": [0.5, 0.33], "zoom": 1.0, "cor": "vermelho", "lado": 0.70,
+ "linhas": [["A CIA", "branco"], ["MENTIU", "vermelho"]], "tam": 165, "texto_y": 60,
+ "documento": {"arq": "/home/user/mk/jfk/rel/p31.jpg", "caixa": [280, 375, 1470, 504], "marcas": [[300, 389, 1440, 426], [300, 428, 380, 465], [470, 465, 547, 502]], "largura": 560, "pos": [30, 455], "giro": -3},
+ "seta": [[470, 330], [560, 500], -50]}
