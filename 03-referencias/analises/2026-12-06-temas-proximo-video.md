@@ -1,0 +1,43 @@
+# Temas para o próximo vídeo
+
+> Data: 2026-12-06 · Tipo: análise · Status: aguardando a escolha do dono
+
+**Resumo:** oito temas medidos no YouTube (busca de 06/12, 25 resultados cada, só vídeos longos), cruzados com o niche finder de 06/12 e com o formato do Rasura (documento real, imagem real, nada de IA). Os três melhores são o Challenger, a Operação Prato e o acidente do Learjet com a copiloto brasileira.
+
+## Procura e concorrência (as maiores views de cada busca)
+
+| Tema (busca) | Maior vídeo | Leitura |
+|---|---|---|
+| challenger acidente documentário | 2,8 mi (Challenger: A Rush To Launch); os maiores em PT são sobre o **Columbia** | Procura enorme e **pouco vídeo em português sobre o Challenger** |
+| operação prato | 2,1 mi (entrevista do Hollanda); 1,1 mi; 578 mil (Ciência Sem Fim) | Brasileiro, procurado, documentos oficiais liberados |
+| learjet copiloto brasileira | 3,7 mi (Band, áudio); 475 mil (Fita Final, canal novo) | Assunto quente agora; canal novo cresceu com ele |
+| caso varginha documentos | 2,9 mi (RedeTV); 1 mi (Você Sabia?) | Procura alta, muita concorrência grande |
+| air france 447 | 18 mi; 9,4 mi (Mentour Pilot) | Concorrência fortíssima |
+| voo 254 varig | 6,1 mi (Aviões e Músicas) | Domínio de canal grande de aviação |
+| arquivos ovni pentágono | 3,9 mi (antigo); depois 198 mil | Brecha em PT, mas o lote novo precisa ser conferido |
+| gagarin último voo | 353 mil | Pouca procura em PT |
+
+## Os três recomendados
+
+### 1. Challenger (1986)
+- **Documento central:** o memorando de Roger Boisjoly (31/07/1985), engenheiro da Morton Thiokol, avisando que a falha dos anéis de vedação poderia ser "uma catástrofe da mais alta ordem". Está no relatório da Comissão Rogers (1986).
+- **Imagens:** fotos e filmagens da NASA, domínio público (governo dos EUA). Sem risco de direito autoral.
+- **Por que agora:** o vídeo do canal novo Hadalogy passou de 2,2 milhões; em português, a busca devolve vídeos do Columbia.
+- **Título (fórmula "avisaram e ninguém ouviu"):** "Ele avisou 6 meses antes: o memorando que poderia ter salvado o Challenger".
+- **Capa:** "ELE AVISOU" / "6 MESES ANTES"; rosto de Boisjoly ou o ônibus espacial; trecho do memorando com marca-texto; carimbo "THIOKOL, 1985".
+
+### 2. Operação Prato (Pará, 1977)
+- **Documentos:** os relatórios da Força Aérea sobre as luzes em Colares, liberados pelo governo (Arquivo Nacional). Fatos e datas a conferir antes do roteiro.
+- **Por que:** caso brasileiro de mistério com documento oficial, exatamente o Rasura; o público brasileiro já procura (mais de 2 milhões no maior vídeo).
+- **Título:** "Operação Prato: o que a Aeronáutica escreveu nos relatórios de 1977".
+- **Risco:** muita gente já contou o caso; o diferencial tem que ser ler os relatórios na tela.
+
+### 3. Learjet na Flórida (copiloto brasileira)
+- **Documentos:** relatório preliminar da NTSB e áudio da torre (governo dos EUA, domínio público). **Conferir se o relatório já saiu** antes de escolher.
+- **Por que:** é o assunto mais quente do nicho agora (niche finder de 05 e 06/12, em PT, EN e FR).
+- **Título (fórmula "últimos minutos"):** "Learjet: o que o relatório diz dos últimos minutos do voo".
+- **Cuidado:** tragédia recente, com família viva. Sem sensacionalismo; só o que o documento diz.
+
+## Descartados por agora
+
+Air France 447 e Varig 254 (dominados por canais grandes de aviação); Gagarin (pouca procura em PT); arquivos de OVNI do Pentágono (bom, mas o conteúdo do lote novo precisa ser conferido primeiro; fica para a próxima lista); Varginha (concorrência grande, documentos mais fracos que os da Operação Prato).
