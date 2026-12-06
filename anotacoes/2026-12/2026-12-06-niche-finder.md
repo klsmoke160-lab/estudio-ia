@@ -1,0 +1,15 @@
+# Niche finder: segunda rodada
+
+> Data: 2026-12-06 · Tipo: anotação · Status: concluída
+
+**Resumo:** o dono pediu para usar o niche finder. A rodada achou 39 canais (12 novos desde 05/12). Análise em `03-referencias/analises/2026-12-06-niche-finder-canais-novos.md`, tabela em `03-referencias/modelagem/2026-12-06-niche-finder/tabela.md`.
+
+## O que foi feito
+
+- `python3 scripts/video/niche_finder.py 03-referencias/modelagem/2026-12-06-niche-finder`: cerca de 30 min, 1.777 canais.
+- Comparado com 05/12 pelo `canais.json`, e as capas dos 12 novos conferidas na folha.
+- Achados: a fórmula "últimos minutos" (DE e FR) e o canal The Archivist Files, que lê arquivos oficiais do Pentágono, igual à proposta do Rasura.
+
+## Para a próxima vez
+
+- Duas rodadas seguidas repetem a maior parte dos canais: esperar 2 a 3 semanas.
