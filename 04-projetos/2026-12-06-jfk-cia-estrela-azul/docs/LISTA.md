@@ -19,11 +19,26 @@
 
 ## Fotos
 
-- `/home/user/mk/jfk/img/Lee_Harvey_Oswald_1963.jpg`: Oswald preso, 23/11/1963, Polícia de Dallas / Comissão Warren, domínio público (Wikimedia Commons).
-- `/home/user/mk/jfk/img/John_F._Kennedy,_White_House_color_photo_portrait.jpg`: retrato oficial da Casa Branca, domínio público (obra do governo dos EUA).
-- `/home/user/mk/jfk/img/James_Jesus_Angleton.jpg`: baixa resolução (238×305); a licença ainda não foi conferida, porque o Wikimedia bloqueou as consultas (erro 429).
+Pasta: `/home/user/mk/jfk/img/` (fora do git).
+
+| Arquivo | O que é | Capítulo | Fonte e licença |
+|---|---|---|---|
+| `CE697-limusine.jpg` | Kennedy, Jacqueline e o casal Connally no carro aberto, em Dallas, cor (6202×5050) | Dallas | Arquivo Nacional, naId 488845519, "CE 697-698 Photographs of the Presidential limousine": prova oficial da Comissão Warren, marcada pelo Arquivo como sem restrição de uso. O autor da foto não está identificado no registro |
+| `CE698-desfile-main-street.jpg` | O carro visto de cima, no meio da multidão, cor | Dallas | Mesmo registro (Commission Exhibit No. 698) |
+| `CE698-pb-com-legenda.jpg` | A mesma foto em P&B, com a legenda "Presidential limousine in Dallas motorcade" | Dallas (mostrar como prova) | Mesmo registro |
+| `lovefield-ST-C420-51-63.jpg` | O casal Kennedy desce do Air Force One em Love Field, na manhã de 22/11/1963, cor (3095×3150) | Dallas (primeira imagem) | Cecil Stoughton, fotógrafo da Casa Branca; Biblioteca Kennedy pelo Arquivo Nacional (naId 6816409), sem restrição. Obra do governo dos EUA: domínio público |
+| `Lee_Harvey_Oswald_1963.jpg` | Oswald preso, 23/11/1963 | Vários | Polícia de Dallas / Comissão Warren, domínio público (Wikimedia Commons) |
+| `John_F._Kennedy,_White_House_color_photo_portrait.jpg` | Retrato oficial de Kennedy | Vários | Casa Branca, domínio público |
+| `dulles.jpg` | Allen Dulles (1280×1613) | O público precisa se convencer | Wikimedia Commons, "Allen w dulles.jpg", governo dos EUA, domínio público |
+| `Jack_Ruby_1963_Mugshot.jpg` | Ficha policial de Jack Ruby, 1963 | Dallas; O psiquiatra de Ruby | Wikimedia Commons, fotógrafo da polícia sem crédito, domínio público |
+| `Richard_M_Helms.jpg` | Richard Helms (321×450, pequena) | As respostas dos chefes | Wikimedia Commons, foto da CIA, domínio público |
+| `Aerial_view_of_Dealey_Plaza,_CE876.jpg` | Vista aérea da praça Dealey (514×614, pequena) | Dallas; A cabeça | Comissão Warren, prova CE 876, domínio público |
+| `James_Jesus_Angleton.jpg` | Angleton (238×305, muito pequena) | As respostas dos chefes | Wikimedia Commons; licença ainda não conferida |
+
+Também no Arquivo Nacional, no registro "[Kennedy, John F.] 2-Motorcade" (naId 7460630, 235 páginas, sem restrição), estão os depoimentos ao FBI de testemunhas da praça: Jean Hill, Arnold Rowland (que viu um homem com rifle na janela), Victoria Adams e outras. Bom material para o capítulo "A cabeça".
 
 ## Faltando
 
 - Telegrama original da CIA de outubro de 1963 ("maturing effect"): não foi achado no Internet Archive. Enquanto isso, usar a página 30 do relatório.
-- Fotos de Dulles, Ruby, Helms e da praça Dealey em domínio público. O Wikimedia está limitando as consultas; tentar de novo mais tarde, uma por vez.
+- Foto de Angleton em resolução boa, com licença conferida.
+- O Wikimedia limita downloads em série (erro 429). O catálogo do Arquivo Nacional funciona: `catalog.archives.gov/proxy/records/search?q=...&limit=20` (com limite acima de 20, a busca falha).
