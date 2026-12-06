@@ -1,8 +1,8 @@
 # VoiceStudio (OmniVoice)
 
-> Data: 2026-12-06 · Tipo: guia · Status: vigente
+> Data: 2026-12-06 · Tipo: guia · Status: removido
 
-**Resumo:** estúdio de voz local, de código aberto (fork do dono em `klsmoke160-lab/VoiceStudio`, original `debpalash/VoiceStudio`). Aqui foi instalado só o **motor OmniVoice**, que clona uma voz a partir de 10 a 15 s de referência e gera fala em português no próprio servidor, sem custo.
+**Resumo:** **removido em 06/12/2026 a pedido do dono** (ele prefere o KikiVoice). Este doc fica como registro. Era um estúdio de voz local, de código aberto (fork do dono em `klsmoke160-lab/VoiceStudio`, original `debpalash/VoiceStudio`). Aqui foi instalado só o **motor OmniVoice**, que clona uma voz a partir de 10 a 15 s de referência e gera fala em português no próprio servidor, sem custo.
 
 - **Como acessar:** linha de comando `omnivoice-infer`, rodando no servidor do Claude Code na nuvem, só na CPU.
 - **Instalação:**
@@ -30,3 +30,4 @@ HF_HOME=/dev/shm/hf HF_HUB_OFFLINE=1 /home/user/clone/.venv/bin/omnivoice-infer 
   - "CIA" sai certo escrito "CIA", sem grafia especial.
 - **Log:**
   - 2026-12-06: instalado o motor, e o teste com o começo do roteiro do JFK saiu com o texto 100% correto na transcrição (`jfk-cia-estrela-azul/audio/teste-voicestudio-omnivoice.mp3`).
+  - 2026-12-06: **removido a pedido do dono.** Foram apagados o código (`/home/user/klsmoke160-lab/voicestudio`), o modelo em `/dev/shm/hf` e o ambiente `/home/user/clone/.venv`, que tinha o PyTorch e era o antigo ambiente do Chatterbox. Para reinstalar, siga os passos acima. O ambiente precisa ser recriado com o PyTorch só para CPU (comando em `voz.md`).
