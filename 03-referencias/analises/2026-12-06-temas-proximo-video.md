@@ -41,3 +41,22 @@
 ## Descartados por agora
 
 Air France 447 e Varig 254 (dominados por canais grandes de aviação); Gagarin (pouca procura em PT); arquivos de OVNI do Pentágono (bom, mas o conteúdo do lote novo precisa ser conferido primeiro; fica para a próxima lista); Varginha (concorrência grande, documentos mais fracos que os da Operação Prato).
+
+## Rodada 2: temas pouco contados (o dono recusou os três acima por serem genéricos)
+
+Medidos na mesma busca (25 resultados, só longos):
+
+| Tema | Maior vídeo | Leitura |
+|---|---|---|
+| **Ilha da Trindade, foto de OVNI pela Marinha (1958)** | **14 mil** (OpenMindsTV); em PT, abaixo de 2 mil | Quase ninguém contou |
+| **Exumação de Mengele em Embu (1985)** | 794 mil (Fantástico, 2016); depois 70 mil | Pouco contado do ponto de vista da perícia |
+| Roubo da Jules Rimet (1983) | 649 mil (Manual do Mundo) e Linha Direta | Médio |
+| Projeto Jari (Daniel Ludwig) | 159 mil | Pouco contado, mas sem mistério |
+| Fordlândia | 2,4 mi (Business Insider, Wendigoon) | Já muito contado |
+| Varig 967 (1979) | 9,3 mi (Você Sabia?) | Já muito contado |
+| Varig 820 (Orly, 1973) | 1 mi (Aviões e Músicas) | Já muito contado |
+
+Recomendados:
+1. **Ilha da Trindade (1958).** Fotos de um objeto no céu feitas a bordo de um navio da Marinha, num caso que chegou à Presidência. Jornais de 1958 (Correio da Manhã no Internet Archive, o mesmo caminho do vídeo das máscaras) e documentos da Marinha. Fatos, datas e quem liberou as fotos: **a conferir nos jornais antes do roteiro**. As fotos do caso têm autor; entram na tela como página de jornal, como citação.
+2. **Mengele em Embu (1985).** Como peritos brasileiros, alemães e americanos provaram que a ossada era de Mengele. Documento central: o relatório do Departamento de Justiça dos EUA sobre o caso (domínio público). Fatos a conferir no relatório.
+3. **Jules Rimet (1983)**, se o dono quiser um caso policial: a taça nunca foi achada. Documentos mais difíceis (o Correio da Manhã fechou em 1974).
