@@ -16,7 +16,7 @@
 ## O que eu crio
 
 - Tipos de vídeo (tutorial, anúncio, Reel musical, explicativo, produto):
-- Formato mais comum (9:16, 16:9, 1:1) e duração:
+- Formato mais comum (9:16, 16:9, 1:1) e duração: vídeo longo 16:9 com **mais de 20 minutos** (decisão do dono em 06/12/2026; o próximo, sobre JFK, com cerca de 30 min) e Shorts 9:16 que levam ao vídeo longo
 - Programas que uso ou quero usar (After Effects, EffectCraft, HyperFrames, Remotion):
 
 ## Estilo e referências
