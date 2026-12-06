@@ -21,7 +21,7 @@ Para "Testar e comparar":
 
 Em novembro de 2026, uma força-tarefa da Câmara dos Estados Unidos publicou um relatório sobre os arquivos do caso Kennedy abertos desde 2017. Ele mostra que a CIA acompanhava Lee Harvey Oswald desde 1959, que três chefes da agência deram versões falsas ou enganosas a quem investigava, e que um oficial que a CIA disse não existir tinha carteira de motorista em nome falso.
 
-Neste vídeo, eu mostro o que esses documentos provam, de onde veio a teoria de que Israel estaria por trás do crime (a crise do reator de Dimona em 1963 e o livro que lançou a acusação), e o ponto em que a prova acaba.
+Neste vídeo, eu mostro o que esses documentos provam, o que dizem das teorias mais famosas (o segundo atirador, a máfia, Cuba, o homem do guarda-chuva), de onde veio a teoria de que Israel estaria por trás do crime (a crise do reator de Dimona em 1963 e o livro que lançou a acusação), e o ponto em que a prova acaba.
 
 Capítulos (os horários entram depois da montagem):
 00:00 Seis semanas antes
@@ -34,6 +34,7 @@ O psiquiatra de Ruby
 O prefeito de Dallas
 A cabeça
 A guerra da narrativa
+As outras teorias: máfia, Cuba, o guarda-chuva
 A estrela azul
 Por que só agora
 O que dá para afirmar

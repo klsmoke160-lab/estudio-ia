@@ -78,3 +78,16 @@ As páginas abaixo são as do PDF (não a numeração impressa).
 - **Joannides / "Howard Gebler"** (CIA Reading Room C07176723 e C07172801, de 17/01/1963): o memorando pede ao escritório de Washington uma carteira de motorista do Distrito de Columbia com nome falso ("alias backstopped District of Columbia Driver's Permit"). Alias: "Howard Mark GEBLER", branco, nascido em 05/07/1922 em Alexandria (Virgínia), 1,73 m, endereço na 2110 R Street NW, profissão "Attorney". O pedido veio de um telegrama da JM/WAVE. Em C07172804, de 23/01/1963, a carteira n.º 2385261 segue anexa para ser enviada a Joannides na JM/WAVE. Os dois foram liberados em 27/05/2025.
 - **Despacho 1035-960** (CIA Reading Room C00352448): datado de 01/04/1967 e enviado a "Chiefs, Certain Stations and Bases". O texto diz que as teorias de conspiração lançaram suspeita sobre a CIA, "for example by falsely alleging that Lee Harvey Oswald worked for us". Objetivo: "countering and discrediting the claims of the conspiracy theorists". Os meios propostos são contatos de elite ("especially politicians and editors") e "propaganda assets". O documento traz o carimbo "CIA Historical Review Program, Release in full 1998".
 - **Memorando Katzenbach**: a cópia datilografada traz a data de 25/11/1963 e o carimbo do Departamento de Justiça de 21/05/1965.
+
+## 8. As outras teorias (capítulo pedido pelo dono em 06/12)
+
+| Teoria | O que sustenta | O que derruba ou limita | Situação |
+|---|---|---|---|
+| Segundo atirador no gramado | Testemunhas de Parkland e da praça; HSCA 1979 (acústica) | NAS 1982 contestou a acústica; nenhum atirador identificado | Em aberto |
+| Homem do guarda-chuva | Guarda-chuva aberto num dia de sol, na hora dos tiros | Louie Steven Witt depôs ao HSCA em 1978: era um protesto contra Joseph Kennedy e a política de apaziguamento (o guarda-chuva lembrava Chamberlain) | Desmontada |
+| Três vagabundos | Fotos de três homens detidos perto da praça | Fichas da polícia de Dallas abertas em 1992: Gus Abrams, Harold Doyle e John Gedney, andarilhos tirados de um vagão de carga | Desmontada |
+| Máfia | Planos CIA–máfia contra Castro (Comitê Church); Robert Kennedy contra o crime organizado; contatos de Ruby; Giancana morto em junho de 1975, dias antes de depor; corpo de Roselli num tambor perto de Miami em agosto de 1976 | HSCA 1979: a máfia como organização não participou, mas as provas não excluem membros individuais | Em aberto para indivíduos |
+| Cuba / Castro | Planos da CIA contra Castro; Johnson à revista The Atlantic (Leo Janos, julho de 1973): duvidava de Oswald sozinho e disse que os EUA operavam "a damned Murder Inc. in the Caribbean" | HSCA: o governo cubano não participou; nenhum documento liberado mostra o contrário | Sem documento |
+| Lyndon Johnson | Livros e relatos tardios | Nenhum documento | Sem documento |
+| Vietnã / complexo industrial-militar | NSAM 263 (11/10/1963) aprova a retirada de mil militares até o fim de 1963; NSAM 273 (26/11/1963) | Historiadores discutem se a NSAM 273 mudou o rumo; ordem de retirada não prova autoria | Motivo, não prova |
+| Edição de Ford | Em 1997, notas da Comissão Warren mostraram que Ford trocou "back" (costas) por "back of his neck" (nuca) na descrição do ferimento | Ford disse que só quis ser mais preciso | Fato; o efeito é discutido |

@@ -2,16 +2,16 @@
 
 > Data: 2026-12-06 · Tipo: projeto · Status: roteiro, capas, título e descrição prontos; aguardando a narração do dono
 
-**Resumo:** documentário longo do Rasura (cerca de 30 min, 3.754 palavras, 13 capítulos) sobre o papel da CIA e a teoria de Israel ("estrela azul") na morte de John F. Kennedy. A base é o relatório da força-tarefa da Câmara dos EUA de 30/11/2026 e as cartas de Kennedy sobre o reator de Dimona. Achado central: a CIA acompanhava Oswald desde 1959 e três chefes dela deram versões falsas, mas nenhum documento mostra participação no crime; sobre Israel, a crise de Dimona é real e a ligação com o assassinato não tem documento.
+**Resumo:** documentário longo do Rasura (cerca de 34 min, 4.409 palavras, 14 capítulos) sobre o papel da CIA e a teoria de Israel ("estrela azul") na morte de John F. Kennedy. A base é o relatório da força-tarefa da Câmara dos EUA de 30/11/2026 e as cartas de Kennedy sobre o reator de Dimona. Achado central: a CIA acompanhava Oswald desde 1959 e três chefes dela deram versões falsas, mas nenhum documento mostra participação no crime; sobre Israel, a crise de Dimona é real e a ligação com o assassinato não tem documento.
 
 Pesquisa completa, com páginas e citações: [03-referencias/analises/2026-12-06-jfk-cia-israel.md](../../03-referencias/analises/2026-12-06-jfk-cia-israel.md).
 
 ## Critério de pronto
 
-- Formato e duração: 16:9, 1920×1080, cerca de 30 min.
+- Formato e duração: 16:9, 1920×1080, cerca de 34 min (o dono pediu 30; o capítulo das teorias, pedido depois, somou 4 min).
 - Onde publica: YouTube, canal Rasura.
 - Motor: `scripts/video/doc_motor.py` (formato de cinema, -16 LUFS; números em `06-metodo/regras.md`).
-- Narração: voz do dono no KikiVoice, em 23 partes de até 1000 caracteres (`roteiro-mil-parte1.txt` a `roteiro-mil-parte23.txt`). Texto corrido em `texto-para-voz.txt`.
+- Narração: voz do dono no KikiVoice, em 27 partes de até 1000 caracteres (`roteiro-mil-parte1.txt` a `roteiro-mil-parte27.txt`). Texto corrido em `texto-para-voz.txt`.
 - Pronto quando: o vídeo for montado com a narração do dono e conferido do começo ao fim, com capa (principal + teste), título e descrição.
 
 ## Checklist
@@ -49,9 +49,10 @@ O 1 ganhou porque é a contradição mais direta do tema (a CIA dizia não conhe
 | 7 | O prefeito de Dallas | Memorando Schlesinger; os Cabell | Memorando Schlesinger |
 | 8 | A cabeça | Parkland, HSCA 1979, NAS 1982 | Página do HSCA; audiência de 2025 |
 | 9 | A guerra da narrativa | Despacho 1035-960; "acobertamento benigno" | Despacho |
-| 10 | A estrela azul | Cartas de Dimona; origem da teoria | Cartas de 1963 (FRUS / NSArchive) |
-| 11 | Por que só agora | Lei de 1992, ordem de 2025 | Lei; relatório |
-| 12 | O que dá para afirmar | Recado de RFK; o que está e o que não está provado | Memorando Bolshakov (se público) |
+| 10 | As outras teorias | Segundo atirador, homem do guarda-chuva, três vagabundos, máfia, Cuba, Johnson, Vietnã, a edição de Ford | Foto do guarda-chuva e dos vagabundos (se houver em domínio público); NSAM 263; relatório HSCA |
+| 11 | A estrela azul | Cartas de Dimona; origem da teoria | Cartas de 1963 (FRUS / NSArchive) |
+| 12 | Por que só agora | Lei de 1992, ordem de 2025 | Lei; relatório |
+| 13 | O que dá para afirmar | Recado de RFK; o que está e o que não está provado | Memorando Bolshakov (se público) |
 
 ## Cuidados
 
