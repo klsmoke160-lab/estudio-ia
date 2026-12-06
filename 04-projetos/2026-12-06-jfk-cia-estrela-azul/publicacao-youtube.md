@@ -1,8 +1,8 @@
 # Publicação no YouTube: JFK e a CIA
 
-> Data: 2026-12-06 · Tipo: projeto · Status: pronto para usar quando o vídeo for montado
+> Data: 2026-12-06 · Tipo: projeto · Status: pronto; capítulos com horário do vídeo montado
 
-**Resumo:** título, testes de título, capas e descrição do vídeo sobre a CIA, a teoria de Israel e a morte de Kennedy. Os horários dos capítulos entram depois da montagem.
+**Resumo:** título, testes de título, capas e descrição do vídeo sobre a CIA, a teoria de Israel e a morte de Kennedy. Os horários dos capítulos são os do vídeo com a narração do DarkPlanner (24:47).
 
 ## Título
 
@@ -23,27 +23,27 @@ Em novembro de 2026, uma força-tarefa da Câmara dos Estados Unidos publicou um
 
 Neste vídeo, eu mostro o que esses documentos provam, o que dizem das teorias mais famosas (o segundo atirador, a máfia, Cuba, o homem do guarda-chuva), de onde veio a teoria de que Israel estaria por trás do crime (a crise do reator de Dimona em 1963 e o livro que lançou a acusação), e o ponto em que a prova acaba.
 
-Capítulos (os horários entram depois da montagem):
+Capítulos:
 00:00 Seis semanas antes
-Dallas
-O público precisa se convencer
-O homem que a CIA não conhecia
-As respostas dos chefes
-Howard
-O psiquiatra de Ruby
-O prefeito de Dallas
-A cabeça
-A guerra da narrativa
-As outras teorias: máfia, Cuba, o guarda-chuva
-A estrela azul
-Por que só agora
-O que dá para afirmar
+01:20 Dallas
+02:29 O público precisa se convencer
+04:00 O homem que a CIA não conhecia
+06:25 As respostas dos chefes
+08:13 Howard
+10:59 O psiquiatra de Ruby
+12:14 O prefeito de Dallas
+13:15 A cabeça
+14:40 A guerra da narrativa
+16:08 As outras teorias: máfia, Cuba, o guarda-chuva
+19:32 A estrela azul
+22:08 Por que só agora
+23:08 O que dá para afirmar
 
 Fontes:
 - House Oversight Committee, Task Force on the Declassification of Federal Secrets, "What We Know Now: The Status of JFK Assassination Files Since Executive Order 14176" (30/11/2026)
 - National Security Archive, "The Battle of the Letters, 1963: John F. Kennedy, David Ben-Gurion, Levi Eshkol, and the U.S. Inspections of Dimona" (William Burr e Avner Cohen, 2019)
 - Arquivos Nacionais dos EUA, JFK Assassination Records Collection
 
-Foto de Lee Harvey Oswald: Polícia de Dallas / Comissão Warren, domínio público.
+Imagens: documentos originais da CIA (despacho 1035-960; memorandos de Joannides de janeiro de 1963), do Departamento de Justiça (memorando Katzenbach, 25/11/1963) e do Departamento de Estado (telegramas de 1963 sobre Dimona, via National Security Archive); páginas do relatório da Câmara; fotos da Comissão Warren, da Casa Branca e da Polícia de Dallas (domínio público); trechos do filme "Years of Lightning, Day of Drums" (USIA, 1964, domínio público, cópia do Internet Archive).
 
 #JFK #CIA #documentario

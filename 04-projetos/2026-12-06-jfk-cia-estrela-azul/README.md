@@ -1,6 +1,6 @@
 # JFK: a CIA, a "estrela azul" e o que os arquivos provam
 
-> Data: 2026-12-06 · Tipo: projeto · Status: roteiro, capas, título e descrição prontos; narração ElevenLabs (Davi) das partes 1 a 10 gerada como prévia; faltam as partes 11 a 27
+> Data: 2026-12-06 · Tipo: projeto · Status: em montagem com a narração do DarkPlanner (24:47)
 
 **Resumo:** documentário longo do Rasura (cerca de 34 min, 4.409 palavras, 14 capítulos) sobre o papel da CIA e a teoria de Israel ("estrela azul") na morte de John F. Kennedy. A base é o relatório da força-tarefa da Câmara dos EUA de 30/11/2026 e as cartas de Kennedy sobre o reator de Dimona. Achado central: a CIA acompanhava Oswald desde 1959 e três chefes dela deram versões falsas, mas nenhum documento mostra participação no crime; sobre Israel, a crise de Dimona é real e a ligação com o assassinato não tem documento.
 
@@ -11,19 +11,20 @@ Pesquisa completa, com páginas e citações: [03-referencias/analises/2026-12-0
 - Formato e duração: 16:9, 1920×1080, cerca de 34 min (o dono pediu 30; o capítulo das teorias, pedido depois, somou 4 min).
 - Onde publica: YouTube, canal Rasura.
 - Motor: `scripts/video/doc_motor.py` (formato de cinema, -16 LUFS; números em `06-metodo/regras.md`).
-- Narração: voz do dono no KikiVoice, em 27 partes de até 1000 caracteres (`roteiro-mil-parte1.txt` a `roteiro-mil-parte27.txt`). Texto corrido em `texto-para-voz.txt`.
+- Narração: feita pelo dono no DarkPlanner com as pausas de `roteiro-darkplanner-pausas.txt` (`narracao/darkplanner-original.mp3`, 24:09; tratada em `narracao/narracao_tratada.wav`, 24:47). As partes de 1000 caracteres para o KikiVoice ficaram como alternativa.
+- Duração real: 24:47 (a voz do DarkPlanner é mais rápida que a estimativa de 34 min).
 - Pronto quando: o vídeo for montado com a narração do dono e conferido do começo ao fim, com capa (principal + teste), título e descrição.
 
 ## Checklist
 
 - [x] 1. Ideia e critério de pronto
 - [x] 2. Roteiro (`roteiro-completo.txt`)
-- [ ] 3. Narração (dono, KikiVoice)
-- [ ] 4. Aprovação do áudio
-- [ ] 5. Documentos e fotos com licença
+- [x] 3. Narração (dono, DarkPlanner; conferida contra o roteiro, todas as frases presentes)
+- [x] 4. Aprovação do áudio (o dono mandou o arquivo e pediu para montar)
+- [x] 5. Documentos, fotos e filmagens com licença (`docs/LISTA.md`)
 - [x] 6. Capa por referência (`render/capa-A.jpg` e `capa-B.jpg`)
 - [ ] 7. Trilha e sound design
-- [ ] 8. Montagem
+- [ ] 8. Montagem (`motor/plano.py`: 408 planos, 220 de documento e 188 de filme)
 - [ ] 9. Revisão e entrega
 - [ ] 10. Aprendizados registrados
 

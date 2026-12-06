@@ -1,0 +1,390 @@
+{
+ "reconhecido_pct": 86.2,
+ "fracas": [
+  {
+   "i": 3,
+   "ok": "7/11",
+   "texto": "Esse telegrama só foi liberado inteiro em dois mil e dezessete.",
+   "ouvido": "Esse telegrama só foi liberado inteiro em 2017,"
+  },
+  {
+   "i": 9,
+   "ok": "7/13",
+   "texto": "Em dois mil e vinte e cinco apareceu a carteira de motorista dele.",
+   "ouvido": "Em 2025, apareceu a carteira de motorista dele."
+  },
+  {
+   "i": 13,
+   "ok": "3/13",
+   "texto": "Sexta-feira, vinte e dois de novembro de mil novecentos e sessenta e três.",
+   "ouvido": "de novembro de 1963,"
+  },
+  {
+   "i": 14,
+   "ok": "2/3",
+   "texto": "Meio-dia e meia.",
+   "ouvido": "dia e meia."
+  },
+  {
+   "i": 35,
+   "ok": "2/5",
+   "texto": "Vinte e cinco de novembro.",
+   "ouvido": "25 de novembro,"
+  },
+  {
+   "i": 39,
+   "ok": "0/3",
+   "texto": "Está escrito assim:",
+   "ouvido": ""
+  },
+  {
+   "i": 43,
+   "ok": "6/12",
+   "texto": "Esse papel só ficou público em mil novecentos e noventa e quatro.",
+   "ouvido": "Esse papel só ficou público em 1994."
+  },
+  {
+   "i": 53,
+   "ok": "8/19",
+   "texto": "Em setembro de mil novecentos e sessenta e quatro, a Comissão Warren entregou oitocentas e oitenta e oito páginas.",
+   "ouvido": "Em setembro de 1964, a Comissão Warren entregou 888 páginas. Oswald"
+  },
+  {
+   "i": 61,
+   "ok": "2/8",
+   "texto": "Outubro de mil novecentos e cinquenta e nove.",
+   "ouvido": "Outubro de 1959,"
+  },
+  {
+   "i": 68,
+   "ok": "13/19",
+   "texto": "Em junho de mil novecentos e sessenta e dois, volta para o Texas com a mulher e a filha.",
+   "ouvido": "Em junho de 1962, volta para o Texas com a mulher e a filha. Em"
+  },
+  {
+   "i": 70,
+   "ok": "2/8",
+   "texto": "Agosto de mil novecentos e sessenta e dois:",
+   "ouvido": "Agosto de 1962,"
+  },
+  {
+   "i": 73,
+   "ok": "2/8",
+   "texto": "Agosto de mil novecentos e sessenta e três:",
+   "ouvido": "agosto de 1963."
+  },
+  {
+   "i": 77,
+   "ok": "2/8",
+   "texto": "Outubro de mil novecentos e sessenta e três:",
+   "ouvido": "Outubro de 1963,"
+  },
+  {
+   "i": 82,
+   "ok": "4/12",
+   "texto": "Catorze e quinze de novembro de mil novecentos e sessenta e três.",
+   "ouvido": "e 15 de novembro de 1963,"
+  },
+  {
+   "i": 87,
+   "ok": "11/17",
+   "texto": "O arquivo da CIA sobre Oswald só foi liberado inteiro em dois mil e vinte e três.",
+   "ouvido": "O arquivo da CIA sobre Oswald só foi liberado inteiro em 2023,"
+  },
+  {
+   "i": 88,
+   "ok": "15/28",
+   "texto": "Ele mostra mais de vinte funcionários da agência escrevendo ou assinando relatórios sobre ele entre mil novecentos e cinquenta e nove e mil novecentos e sessenta e três.",
+   "ouvido": "ele mostra mais de 20 funcionários da agência escrevendo ou assinando relatórios sobre ele entre 1900 e 59"
+  },
+  {
+   "i": 94,
+   "ok": "2/8",
+   "texto": "Maio de mil novecentos e sessenta e quatro.",
+   "ouvido": "maio de 1964"
+  },
+  {
+   "i": 97,
+   "ok": "2/8",
+   "texto": "Outubro de mil novecentos e setenta e oito.",
+   "ouvido": "outubro de 1978"
+  },
+  {
+   "i": 99,
+   "ok": "6/9",
+   "texto": "Esse trecho ficou tarjado por quarenta e cinco anos.",
+   "ouvido": "esse trecho ficou tarjado por 45 anos."
+  },
+  {
+   "i": 102,
+   "ok": "1/2",
+   "texto": "Angleton responde:",
+   "ouvido": "responde, não."
+  },
+  {
+   "i": 117,
+   "ok": "10/16",
+   "texto": "Isso só veio à tona em mil novecentos e setenta e cinco, numa investigação do Senado.",
+   "ouvido": "isso só veio à tona em 1975, numa investigação do Senado."
+  },
+  {
+   "i": 125,
+   "ok": "7/13",
+   "texto": "Volta para agosto de mil novecentos e sessenta e três, em Nova Orleans.",
+   "ouvido": "Volta para agosto de 1963, em Nova Orleans, a"
+  },
+  {
+   "i": 138,
+   "ok": "0/6",
+   "texto": "Mil novecentos e setenta e oito.",
+   "ouvido": ""
+  },
+  {
+   "i": 141,
+   "ok": "3/5",
+   "texto": "Esse homem é George Joannides.",
+   "ouvido": "Esse homem é Jorge"
+  },
+  {
+   "i": 146,
+   "ok": "0/6",
+   "texto": "Mil novecentos e noventa e oito.",
+   "ouvido": ""
+  },
+  {
+   "i": 148,
+   "ok": "8/15",
+   "texto": "existia um oficial chamado Howard cuidando do DRE em mil novecentos e sessenta e três?",
+   "ouvido": "CIA. Existia um oficial chamado Howard cuidando do DR em 1963,"
+  },
+  {
+   "i": 151,
+   "ok": "11/17",
+   "texto": "E que tinha cortado relações com os estudantes cubanos antes de mil novecentos e sessenta e três.",
+   "ouvido": "e que tinha cortado relações com os estudantes cubanos antes de 1963."
+  },
+  {
+   "i": 152,
+   "ok": "7/14",
+   "texto": "Em dois mil e vinte e cinco saiu a ficha funcional completa de Joannides.",
+   "ouvido": "Em 2025 saiu a ficha funcional completa de Juanides,"
+  },
+  {
+   "i": 153,
+   "ok": "7/15",
+   "texto": "Dentro dela, um memorando de dezessete de janeiro de mil novecentos e sessenta e três.",
+   "ouvido": "dentro dela um memorano de 17 de janeiro de 1963."
+  },
+  {
+   "i": 184,
+   "ok": "11/17",
+   "texto": "Ruby morreu na prisão em mil novecentos e sessenta e sete, de câncer, sem um novo julgamento.",
+   "ouvido": "Ruby morreu na prisão em 1967 de câncer, sem um novo julgamento."
+  },
+  {
+   "i": 188,
+   "ok": "6/11",
+   "texto": "Só na embaixada de Paris eram cento e vinte e três.",
+   "ouvido": "Só na embaixada de Paris eram 123."
+  },
+  {
+   "i": 189,
+   "ok": "6/12",
+   "texto": "Esse memorando só saiu inteiro em dois mil e vinte e cinco.",
+   "ouvido": "Esse memorando só saiu inteiro em 2025."
+  },
+  {
+   "i": 194,
+   "ok": "9/15",
+   "texto": "Mas mostra o que a investigação de mil novecentos e sessenta e quatro não contou:",
+   "ouvido": "mas mostra o que a investigação de 1964 não contou."
+  },
+  {
+   "i": 200,
+   "ok": "8/16",
+   "texto": "Em maio de dois mil e vinte e cinco, a força-tarefa da Câmara ouviu Donald Curtis.",
+   "ouvido": "Em maio de 2025, a força -tarefa da Câmara ouviu Donald Kurtz."
+  },
+  {
+   "i": 206,
+   "ok": "1/2",
+   "texto": "Curtis respondeu:",
+   "ouvido": "respondeu. Sim."
+  },
+  {
+   "i": 218,
+   "ok": "2/8",
+   "texto": "Abril de mil novecentos e sessenta e sete.",
+   "ouvido": "Abril de 1967,"
+  },
+  {
+   "i": 221,
+   "ok": "0/9",
+   "texto": "Número mil e trinta e cinco, novecentos e sessenta.",
+   "ouvido": ""
+  },
+  {
+   "i": 222,
+   "ok": "0/1",
+   "texto": "Título:",
+   "ouvido": ""
+  },
+  {
+   "i": 223,
+   "ok": "0/7",
+   "texto": "como responder às críticas à Comissão Warren.",
+   "ouvido": ""
+  },
+  {
+   "i": 234,
+   "ok": "11/17",
+   "texto": "Esse documento só apareceu em mil novecentos e setenta e seis, porque o New York Times pediu.",
+   "ouvido": "Esse documento só apareceu em 1976, porque que o New York Times pediu."
+  },
+  {
+   "i": 243,
+   "ok": "12/18",
+   "texto": "as testemunhas de Parkland, os policiais na praça e a conclusão de mil novecentos e setenta e nove.",
+   "ouvido": "as testemunhas de Parkland, os policiais na praça e a conclusão de 1979,"
+  },
+  {
+   "i": 249,
+   "ok": "6/13",
+   "texto": "Em mil novecentos e setenta e oito, ele apareceu e depôs à Câmara.",
+   "ouvido": "arma. Em 1978, ele apareceu e depois a Câmara, chamava"
+  },
+  {
+   "i": 250,
+   "ok": "0/4",
+   "texto": "Chamava-se Louie Steven Witt.",
+   "ouvido": ""
+  },
+  {
+   "i": 263,
+   "ok": "11/19",
+   "texto": "Sam Giancana foi morto a tiros em casa, em mil novecentos e setenta e cinco, dias antes de depor.",
+   "ouvido": "foi morto a tiros em casa, em 1975, dias antes de depor, Johnny"
+  },
+  {
+   "i": 265,
+   "ok": "6/12",
+   "texto": "O que a Câmara concluiu em mil novecentos e setenta e nove:",
+   "ouvido": "O que a Câmara concluiu em 1979,"
+  },
+  {
+   "i": 296,
+   "ok": "5/11",
+   "texto": "E em mil novecentos e sessenta e três ele aperta Israel.",
+   "ouvido": "e em 1963, ele aperta Israel. Isso"
+  },
+  {
+   "i": 298,
+   "ok": "3/10",
+   "texto": "Dois de abril de mil novecentos e sessenta e três.",
+   "ouvido": "2 de abril de 1963"
+  },
+  {
+   "i": 300,
+   "ok": "2/3",
+   "texto": "Quinze de junho.",
+   "ouvido": "15 de junho. Kennedy"
+  },
+  {
+   "i": 304,
+   "ok": "2/3",
+   "texto": "Quatro de julho.",
+   "ouvido": "de julho Kennedy"
+  },
+  {
+   "i": 308,
+   "ok": "8/14",
+   "texto": "A primeira inspeção só acontece em janeiro de mil novecentos e sessenta e quatro.",
+   "ouvido": "A primeira inspeção só acontece em janeiro de 1964."
+  },
+  {
+   "i": 311,
+   "ok": "11/18",
+   "texto": "Existia, sim, uma briga séria e secreta entre Kennedy e Israel em mil novecentos e sessenta e três.",
+   "ouvido": "Existia assim uma briga séria e secreta entre Kennedy e Israel em 1963."
+  },
+  {
+   "i": 312,
+   "ok": "15/22",
+   "texto": "A teoria nasce em mil novecentos e noventa e quatro, num livro chamado Julgamento Final, de um americano chamado Michael Collins Piper.",
+   "ouvido": "A teoria nasce em 1994, num livro chamado Jugamento Final de um americano chamado Michael Collins Piper. Ele diz"
+  },
+  {
+   "i": 321,
+   "ok": "11/23",
+   "texto": "O relatório da Câmara de dois mil e vinte e seis analisou milhares de documentos liberados desde dois mil e vinte e cinco.",
+   "ouvido": "O relatório da Câmara de 2026 analisou milhares de documentos liberados desde 2025."
+  },
+  {
+   "i": 327,
+   "ok": "15/23",
+   "texto": "Se fosse, metade de Washington seria suspeita, porque muita gente poderosa tinha motivo para odiar Kennedy em mil novecentos e sessenta e três.",
+   "ouvido": "Se fosse, metade de Washington seria suspeita, porque muita gente poderosa tinha motivo para o Diarquened em 1963."
+  },
+  {
+   "i": 329,
+   "ok": "9/15",
+   "texto": "Em mil novecentos e noventa e um, o diretor Oliver Stone lançou o filme JFK.",
+   "ouvido": "Em 1991, o diretor Oliver Stone lançou o filme JFK."
+  },
+  {
+   "i": 331,
+   "ok": "9/15",
+   "texto": "os arquivos do comitê da Câmara estavam trancados até dois mil e vinte e nove.",
+   "ouvido": "tela. Os arquivos do Comitê da Câmara estavam trancados até 2029."
+  },
+  {
+   "i": 334,
+   "ok": "6/10",
+   "texto": "Ela guardava entre duzentas e cinquenta mil e trezentas mil.",
+   "ouvido": "Ela guardava entre 250 mil e 300 mil."
+  },
+  {
+   "i": 338,
+   "ok": "13/19",
+   "texto": "Em janeiro de dois mil e vinte e cinco, uma ordem do presidente Donald Trump mandou liberar o resto.",
+   "ouvido": "Em janeiro de 2025, uma ordem do presidente Donald Trump mandou liberar o resto. no sexto,"
+  },
+  {
+   "i": 339,
+   "ok": "5/11",
+   "texto": "Saíram dois mil setecentos e nove documentos, quase cem mil páginas.",
+   "ouvido": "saíram 2 .709 documentos, quase 100 mil páginas,"
+  },
+  {
+   "i": 342,
+   "ok": "14/21",
+   "texto": "E foi desse material que saiu o relatório da Câmara, de trinta de novembro de dois mil e vinte e seis.",
+   "ouvido": "E foi desse material que saiu o relatório da Câmara, de 30 de novembro de 2026,"
+  },
+  {
+   "i": 343,
+   "ok": "2/8",
+   "texto": "Dezembro de mil novecentos e sessenta e três.",
+   "ouvido": "dezembro de 1963,"
+  },
+  {
+   "i": 348,
+   "ok": "23/36",
+   "texto": "Em outubro de dois mil e vinte e cinco, o governo russo entregou à Câmara o memorando do oficial soviético que recebeu o recado, datado de doze de dezembro de mil novecentos e sessenta e três.",
+   "ouvido": "Em outubro de 2025, o governo russo entregou à Câmara o memorando do oficial soviético que recebeu o recado, datado de 12 de dezembro de 1963."
+  },
+  {
+   "i": 352,
+   "ok": "8/15",
+   "texto": "A CIA acompanhava Oswald desde mil novecentos e cinquenta e nove e disse que não.",
+   "ouvido": "A SIA acompanhava Oswald desde 1959 e disse que não."
+  },
+  {
+   "i": 364,
+   "ok": "10/17",
+   "texto": "E por sessenta anos o pedido do memorando de mil novecentos e sessenta e três foi cumprido:",
+   "ouvido": "E por 60 anos o pedido do Memorando de 1963 foi cumprido, o público"
+  }
+ ],
+ "pausa_mediana": 0.42
+}

@@ -1,6 +1,6 @@
 # Documentos do vídeo JFK
 
-> Data: 2026-12-06 · Tipo: projeto · Status: 12 documentos prontos; falta o telegrama original de outubro de 1963
+> Data: 2026-12-06 · Tipo: projeto · Status: em uso no vídeo longo; falta o telegrama original de outubro de 1963
 
 **Resumo:** documentos originais que entram na tela, com a fonte e a licença de cada um. As imagens (JPG, cerca de 4,7 MB) ficam em `/home/user/mk/jfk/docs-png/`, fora do git; os PDFs originais estão em `/home/user/mk/jfk/docs/` e `/home/user/mk/jfk/pdf/`. Todos são documentos do governo dos EUA, em domínio público.
 
@@ -36,6 +36,18 @@ Pasta: `/home/user/mk/jfk/img/` (fora do git).
 | `James_Jesus_Angleton.jpg` | Angleton (238×305, muito pequena) | As respostas dos chefes | Wikimedia Commons; licença ainda não conferida |
 
 Também no Arquivo Nacional, no registro "[Kennedy, John F.] 2-Motorcade" (naId 7460630, 235 páginas, sem restrição), estão os depoimentos ao FBI de testemunhas da praça: Jean Hill, Arnold Rowland (que viu um homem com rifle na janela), Victoria Adams e outras. Bom material para o capítulo "A cabeça".
+
+## Páginas do relatório da Câmara
+
+Pasta: `/home/user/mk/jfk/rel/pNN.jpg` (fora do git), páginas do PDF `house-task-force-2026.pdf` a 200 dpi (1700×2200). Os trechos grifados no vídeo foram achados com `/home/user/mk/jfk/acha.py`, que lê o texto com posição (`pdftotext -bbox`) e devolve a página e as caixas de cada linha. Páginas usadas: 1, 6, 10, 15, 16, 17, 21, 22, 23, 26, 27, 28, 29, 30, 31, 32, 33, 34, 36, 38 e 39. A lista completa de trechos e caixas está em `motor/plano.py`.
+
+## Filmagens
+
+| Arquivo | O que é | Fonte e licença |
+|---|---|---|
+| `/home/user/mk/jfk/film/*.mp4` (11 trechos, 720×480 recortados para 700×466, sem áudio) | Trechos do documentário "Years of Lightning, Day of Drums" (1964): posse de 1961, Casa Branca, discursos, crise dos mísseis (fotos aéreas, navios), Castro, desfile de Moscou, chegada a Love Field e carreata em Dallas, jornais do mundo com a notícia, velório no Capitólio, cortejo, enterro e chama eterna | Agência de Informação dos EUA (USIA), obra do governo dos EUA, domínio público. Internet Archive, item `gov.ntis.ava11312vnb1` (marcado como publicdomain). Traz crédito de distribuição da Embassy Pictures, mas a obra é do governo. Os pontos de cada cena estão em `motor/plano.py` e os cortes de cena em `film/*.cuts` |
+
+Ficou de fora de propósito: o filme de Zapruder e fotos de agências (AP, UPI) e de jornais de Dallas, que têm dono.
 
 ## Faltando
 
