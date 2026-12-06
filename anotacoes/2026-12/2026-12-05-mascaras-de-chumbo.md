@@ -38,3 +38,4 @@ Gerar a voz (voz Davi, `eleven_v4`, uma geração por parte), rodar o `tratar_na
 - Dono pediu outro título. Novo: "Eles tinham passagem de volta: o mistério das Máscaras de Chumbo".
 - Descrição reescrita para o título da passagem de volta, com capítulos dentro e "Correio da Manhã" no lugar de "nenhum jornal" (a busca foi só nele).
 - Short feito (`render/mascaras-short-v1.mp4`, 1:05, 1080×1920, -14 LUFS) com frases cortadas da narração do dono; doc em `04-projetos/2026-12-05-mascaras-de-chumbo/short/publicacao-short.md`. O `short_voce.py` agora enquadra pelo "foco" quando o documento não tem marca-texto (usado nas fotos). Lição: filmagens noturnas de clima ficam quase pretas no corte 9:16 com a cor do Short; conferir a folha de quadros antes de entregar.
+- 06/12: métricas do Short (562 views, só 11,2% continuaram assistindo). Leitura e proposta de v2 em `04-projetos/2026-12-05-mascaras-de-chumbo/short/metricas.md`.
