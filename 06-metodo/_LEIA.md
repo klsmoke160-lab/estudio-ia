@@ -12,4 +12,5 @@
 | [escolhas.md](escolhas.md) | As direções em quadros que você escolheu ou recusou, e por quê: o teste A contra B de cada vídeo |
 | [ganchos.md](ganchos.md) | Regra permanente: todo roteiro e todo vídeo abre com gancho forte; 3 opções quando o dono pede roteiro |
 | [modelagem.md](modelagem.md) | Regra permanente: canal ou vídeo performando bem vira modelo de título, capa e gancho para o Rasura |
+| [capa.md](capa.md) | Regra permanente: capa de vídeo novo nasce da pesquisa de referências do tema e sai no estilo do canal |
 | [pesquisa-de-imagens.md](pesquisa-de-imagens.md) | Onde e como achar imagens de documentário: três opções por trecho, acervos especializados e conferência de direitos para monetizar |

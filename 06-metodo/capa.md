@@ -1,0 +1,21 @@
+# Capa de vídeo novo: referência primeiro, estilo do canal sempre
+
+> Data: 2026-12-06 · Tipo: método · Status: vigente (regra do dono desde 06/12)
+
+**Resumo:** regra permanente do dono. Toda vez que ele mandar o tema de um vídeo, a capa nasce de uma pesquisa de referências daquele tema e sai no estilo do canal Rasura. Nunca fazer capa sem antes olhar as capas que já funcionam no tema.
+
+## Passo a passo
+
+1. **Pesquisar as referências do tema** (antes de abrir qualquer editor):
+   - `yt-dlp --flat-playlist --extractor-args youtube:lang=en -j "ytsearch40:<tema>"` em português e em inglês, só vídeos longos, ordenados por views;
+   - baixar as capas das 20 maiores (`i.ytimg.com/vi/<id>/maxresdefault.jpg`) e montar a folha de contato;
+   - anotar o que se repete (método da camada "Capa" em `modelagem.md`): o que ocupa a capa, quanto texto, cor, círculo ou seta, leitura em 336×189;
+   - registrar em `03-referencias/analises/AAAA-MM-DD-capas-<tema>.md` (exemplo: `2026-12-05-capas-mascaras-de-chumbo.md`).
+2. **Levar a estrutura, nunca o conteúdo:** o elemento que mais se repete nas capas que estouraram (ex.: chumbo nos olhos, o livro aberto na página do diabo) entra na capa do Rasura, feito com imagem própria e real.
+3. **Montar no estilo do canal** (`scripts/video/capa_doc.py`, padrão tirado da capa do Rockefeller; análise em `03-referencias/analises/2026-12-06-capas-do-canal.md`):
+   - 2 linhas em Anton, a 1.ª em creme e a 2.ª em vermelho, de 2 a 4 palavras que completam o título sem repetir;
+   - rosto ou objeto real em preto e branco à direita;
+   - trecho do documento do caso com marca-texto amarelo e carimbo com fonte e ano;
+   - nada de imagem de IA; fonte e licença de cada imagem anotadas no projeto.
+4. **Conferir em 336×189** e entregar duas: a principal e uma para o "Testar e comparar".
+5. **Texto da capa só com o que o documento prova** (regra de `ganchos.md`).

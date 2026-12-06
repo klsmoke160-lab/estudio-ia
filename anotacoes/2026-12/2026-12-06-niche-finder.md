@@ -14,3 +14,4 @@
 
 - Duas rodadas seguidas repetem a maior parte dos canais: esperar 2 a 3 semanas.
 - 06/12 — capas do canal: as 3 sem texto (máscaras, Bíblia, MKUltra) trocadas pelo padrão do Rockefeller. Análise em `03-referencias/analises/2026-12-06-capas-do-canal.md`.
+- 06/12 — regra nova do dono: capa sempre a partir de referências do tema, no estilo do canal (`06-metodo/capa.md`, linha no `AGENTS.md`).
