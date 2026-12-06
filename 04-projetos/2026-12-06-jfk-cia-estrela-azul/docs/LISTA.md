@@ -20,9 +20,10 @@
 ## Fotos
 
 - `/home/user/mk/jfk/img/Lee_Harvey_Oswald_1963.jpg`: Oswald preso, 23/11/1963, Polícia de Dallas / Comissão Warren, domínio público (Wikimedia Commons).
+- `/home/user/mk/jfk/img/John_F._Kennedy,_White_House_color_photo_portrait.jpg`: retrato oficial da Casa Branca, domínio público (obra do governo dos EUA).
 - `/home/user/mk/jfk/img/James_Jesus_Angleton.jpg`: baixa resolução (238×305); a licença ainda não foi conferida, porque o Wikimedia bloqueou as consultas (erro 429).
 
 ## Faltando
 
 - Telegrama original da CIA de outubro de 1963 ("maturing effect"): não foi achado no Internet Archive. Enquanto isso, usar a página 30 do relatório.
-- Fotos de Kennedy, Dulles, Ruby, Helms e da praça Dealey em domínio público. O Wikimedia está limitando as consultas; tentar de novo mais tarde, uma por vez.
+- Fotos de Dulles, Ruby, Helms e da praça Dealey em domínio público. O Wikimedia está limitando as consultas; tentar de novo mais tarde, uma por vez.
