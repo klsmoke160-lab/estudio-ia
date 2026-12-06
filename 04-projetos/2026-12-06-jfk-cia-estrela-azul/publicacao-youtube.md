@@ -6,11 +6,15 @@
 
 ## Título
 
-**Principal:** A CIA disse que não conhecia Oswald. Os arquivos de 2026 mostram outra coisa
+No formato dos títulos mais vistos do Mistère (frase curta, iniciais maiúsculas, promessa de segredo revelado):
+
+**Principal (com a capa M1):** O Que a CIA Escondeu Sobre a Morte de Kennedy
 
 Para "Testar e comparar":
-1. Seis semanas antes de Dallas, a CIA já escrevia sobre Oswald
-2. O agente que a CIA disse não existir (e a morte de Kennedy)
+1. O Agente da CIA Que "Não Existia" (com a capa M2)
+2. A CIA Disse Que Não Conhecia Oswald. Era Mentira.
+
+Títulos anteriores, do estilo antigo: "A CIA disse que não conhecia Oswald. Os arquivos de 2026 mostram outra coisa"; "Seis semanas antes de Dallas, a CIA já escrevia sobre Oswald".
 
 ## Capas
 
@@ -21,7 +25,9 @@ Padrão Mistère (referência escolhida pelo dono em 06/12):
 
 ## Descrição
 
-Em novembro de 2026, uma força-tarefa da Câmara dos Estados Unidos publicou um relatório sobre os arquivos do caso Kennedy abertos desde 2017. Ele mostra que a CIA acompanhava Lee Harvey Oswald desde 1959, que três chefes da agência deram versões falsas ou enganosas a quem investigava, e que um oficial que a CIA disse não existir tinha carteira de motorista em nome falso.
+Seis semanas antes de Kennedy morrer, seis oficiais da CIA assinaram um telegrama sobre Lee Harvey Oswald. Depois, a agência passou décadas dizendo que mal o conhecia.
+
+Em 30 de novembro de 2026, uma força-tarefa da Câmara dos Estados Unidos publicou um relatório sobre os arquivos do caso Kennedy abertos desde 2017. Ele mostra que a CIA acompanhava Lee Harvey Oswald desde 1959, que três chefes da agência deram versões falsas ou enganosas a quem investigava, e que um oficial que a CIA disse não existir tinha carteira de motorista em nome falso.
 
 Neste vídeo, eu mostro o que esses documentos provam, o que dizem das teorias mais famosas (o segundo atirador, a máfia, Cuba, o homem do guarda-chuva), de onde veio a teoria de que Israel estaria por trás do crime (a crise do reator de Dimona em 1963 e o livro que lançou a acusação), e o ponto em que a prova acaba.
 
