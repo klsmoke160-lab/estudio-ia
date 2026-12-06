@@ -1,6 +1,6 @@
 # JFK: a CIA, a "estrela azul" e o que os arquivos provam
 
-> Data: 2026-12-06 · Tipo: projeto · Status: roteiro, capas, título e descrição prontos; aguardando a narração do dono
+> Data: 2026-12-06 · Tipo: projeto · Status: roteiro, capas, título e descrição prontos; narração ElevenLabs (Davi) das partes 1 a 10 gerada como prévia; faltam as partes 11 a 27
 
 **Resumo:** documentário longo do Rasura (cerca de 34 min, 4.409 palavras, 14 capítulos) sobre o papel da CIA e a teoria de Israel ("estrela azul") na morte de John F. Kennedy. A base é o relatório da força-tarefa da Câmara dos EUA de 30/11/2026 e as cartas de Kennedy sobre o reator de Dimona. Achado central: a CIA acompanhava Oswald desde 1959 e três chefes dela deram versões falsas, mas nenhum documento mostra participação no crime; sobre Israel, a crise de Dimona é real e a ligação com o assassinato não tem documento.
 
