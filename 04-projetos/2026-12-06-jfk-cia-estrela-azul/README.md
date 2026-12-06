@@ -2,7 +2,7 @@
 
 > Data: 2026-12-06 · Tipo: projeto · Status: roteiro, capas, título e descrição prontos; aguardando a narração do dono
 
-**Resumo:** documentário longo do Rasura (cerca de 30 min, 3.691 palavras, 13 capítulos) sobre o papel da CIA e a teoria de Israel ("estrela azul") na morte de John F. Kennedy. A base é o relatório da força-tarefa da Câmara dos EUA de 30/11/2026 e as cartas de Kennedy sobre o reator de Dimona. Achado central: a CIA acompanhava Oswald desde 1959 e três chefes dela deram versões falsas, mas nenhum documento mostra participação no crime; sobre Israel, a crise de Dimona é real e a ligação com o assassinato não tem documento.
+**Resumo:** documentário longo do Rasura (cerca de 30 min, 3.754 palavras, 13 capítulos) sobre o papel da CIA e a teoria de Israel ("estrela azul") na morte de John F. Kennedy. A base é o relatório da força-tarefa da Câmara dos EUA de 30/11/2026 e as cartas de Kennedy sobre o reator de Dimona. Achado central: a CIA acompanhava Oswald desde 1959 e três chefes dela deram versões falsas, mas nenhum documento mostra participação no crime; sobre Israel, a crise de Dimona é real e a ligação com o assassinato não tem documento.
 
 Pesquisa completa, com páginas e citações: [03-referencias/analises/2026-12-06-jfk-cia-israel.md](../../03-referencias/analises/2026-12-06-jfk-cia-israel.md).
 
@@ -11,7 +11,7 @@ Pesquisa completa, com páginas e citações: [03-referencias/analises/2026-12-0
 - Formato e duração: 16:9, 1920×1080, cerca de 30 min.
 - Onde publica: YouTube, canal Rasura.
 - Motor: `scripts/video/doc_motor.py` (formato de cinema, -16 LUFS; números em `06-metodo/regras.md`).
-- Narração: voz do dono no KikiVoice, em 22 partes de até 1000 caracteres (`roteiro-mil-parte1.txt` a `roteiro-mil-parte22.txt`). Texto corrido em `texto-para-voz.txt`.
+- Narração: voz do dono no KikiVoice, em 23 partes de até 1000 caracteres (`roteiro-mil-parte1.txt` a `roteiro-mil-parte23.txt`). Texto corrido em `texto-para-voz.txt`.
 - Pronto quando: o vídeo for montado com a narração do dono e conferido do começo ao fim, com capa (principal + teste), título e descrição.
 
 ## Checklist

@@ -72,3 +72,9 @@ As páginas abaixo são as do PDF (não a numeração impressa).
 
 - Documentos na tela: páginas do relatório da Câmara; memorando Katzenbach; despacho 1035-960; telegrama "maturing effect"; carteira "Howard Gebler"; cartas de Dimona (FRUS / NSArchive). Todos do governo dos EUA, domínio público. Baixar do archives.gov ou do NSArchive antes de usar e conferir se a página é a certa.
 - Fotos: Casa Branca (Cecil Stoughton), Comissão Warren e arquivos nacionais são domínio público. Fotos de imprensa (Zapruder, AP, Dallas Morning News) têm dono: não usar.
+
+## 7. Documentos originais conferidos (06/12, depois do relatório)
+
+- **Joannides / "Howard Gebler"** (CIA Reading Room C07176723 e C07172801, de 17/01/1963): o memorando pede ao escritório de Washington uma carteira de motorista do Distrito de Columbia com nome falso ("alias backstopped District of Columbia Driver's Permit"). Alias: "Howard Mark GEBLER", branco, nascido em 05/07/1922 em Alexandria (Virgínia), 1,73 m, endereço na 2110 R Street NW, profissão "Attorney". O pedido veio de um telegrama da JM/WAVE. Em C07172804, de 23/01/1963, a carteira n.º 2385261 segue anexa para ser enviada a Joannides na JM/WAVE. Os dois foram liberados em 27/05/2025.
+- **Despacho 1035-960** (CIA Reading Room C00352448): datado de 01/04/1967 e enviado a "Chiefs, Certain Stations and Bases". O texto diz que as teorias de conspiração lançaram suspeita sobre a CIA, "for example by falsely alleging that Lee Harvey Oswald worked for us". Objetivo: "countering and discrediting the claims of the conspiracy theorists". Os meios propostos são contatos de elite ("especially politicians and editors") e "propaganda assets". O documento traz o carimbo "CIA Historical Review Program, Release in full 1998".
+- **Memorando Katzenbach**: a cópia datilografada traz a data de 25/11/1963 e o carimbo do Departamento de Justiça de 21/05/1965.
