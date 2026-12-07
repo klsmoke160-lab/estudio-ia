@@ -28,7 +28,7 @@ Pesquisa completa, com citações e o que não usar: [03-referencias/analises/20
 
 ## Gancho (regra em `06-metodo/ganchos.md`)
 
-1. **2 min 45 s e os três pacotes de ar (escolhido):** "Dois minutos e quarenta e cinco segundos. Foi esse o tempo que a cabine do Challenger levou para cair no mar depois que a nave se partiu." A frase seguinte é a dos três pacotes de ar acionados à mão. Primeiro quadro: a carta de Kerwin com "2 minutes and 45 seconds" grifado de amarelo.
+1. **2 min 45 s e os três pacotes de ar (escolhido):** "Dois minutos e quarenta e cinco segundos. Foi esse o tempo que a cabine do Challenger levou para cair no mar depois que a nave se partiu." A frase seguinte é a dos três pacotes de ar acionados à mão. Primeiro quadro: a carta de Kerwin com "about two minutes and forty-five seconds after breakup" grifado de amarelo.
 2. **Os cintos:** "Um minuto e meio antes do lançamento, Judith Resnik perguntou: os cintos de vocês estão travados? O comandante respondeu que não ia travar o dele. No fundo do mar, todos os cintos estavam travados." Esse gancho entrou no capítulo dos pacotes de ar.
 3. **O memorando:** "Seis meses antes do Challenger, um engenheiro escreveu que o resultado seria uma catástrofe da mais alta ordem: perda de vidas humanas." Virou o capítulo "O aviso de 1985".
 
