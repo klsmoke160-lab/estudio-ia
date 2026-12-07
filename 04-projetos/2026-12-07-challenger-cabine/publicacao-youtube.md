@@ -12,6 +12,7 @@
 
 ## Capa
 
+- **Escolhida para subir (07/12):** `render/capa-R5.jpg` com o título principal. A R1 fica como capa de teste.
 - **Principal:** `render/capa-R1.jpg`, no padrão do rosto no centro (`03-referencias/analises/2026-12-07-capas-mistere-rosto.md`): Christa McAuliffe grande e em cor natural, o quadro da ruptura (filme da NASA) numa polaroide à esquerda e o memorando de Boisjoly grifado ("The result would be a catastrophe of the highest order – loss of human life.") à direita. Sem texto. Combina com o título principal.
 - **Teste:** `render/capa-R2.jpg`, com Michael Smith (o piloto) à esquerda, "A QUEDA / DUROU 2:45" e a linha da transcrição da NASA "T+1:13 PLT Uhoh." grifada. Combina com o título de teste 2.
 - **Teste 2 (pedido do dono):** `render/capa-R3.jpg`, McAuliffe no centro, o logo da NASA à esquerda e o emblema oficial da missão STS-51-L (com o nome dos 7 tripulantes) à direita, como a capa de 799 mil views do Mistère. Sem texto. Combina com o título principal.
