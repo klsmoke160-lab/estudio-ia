@@ -122,7 +122,7 @@ ESTILO = dict(cinema=True, tint=T_, dur_plano=4.0, zoom=0.045, nasce=4.0, nasce_
               trilha=[(_M / "echoes-andrew-ev.mp3", "ABERTURA", -15),
                       (_M / "piano-horror-francisco-alvear.mp3", "A BUSCA", -17),
                       (_M / "tapis-eugenio-mininni.mp3", "OS TRÊS PACOTES DE AR", -18),
-                      (_M / "echoes-andrew-ev.mp3", "O AVISO DE MIL NOVECENTOS E OITENTA E CINCO", -16),
+                      (_M / "echoes-andrew-ev.mp3", "O AVISO DE 1985", -16),
                       (_M / "piano-horror-francisco-alvear.mp3", "A COMISSÃO", -17),
                       (_M / "echoes-andrew-ev.mp3", "O QUE DÁ PARA AFIRMAR", -15)])
 AVISO = "DOCUMENTOS ORIGINAIS · FILME E FOTOS DA NASA, DOMÍNIO PÚBLICO"

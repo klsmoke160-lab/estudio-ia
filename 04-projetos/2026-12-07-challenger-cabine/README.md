@@ -1,6 +1,6 @@
 # Challenger: o que a NASA escreveu sobre a cabine
 
-> Data: 2026-12-07 · Tipo: projeto · Status: roteiro pronto; aguardando a narração do dono no DarkPlanner
+> Data: 2026-12-07 · Tipo: projeto · Status: v1 montada (`render/challenger-cabine-v1.mp4`, 22:39, -16 LUFS); aguardando o dono assistir
 
 **Resumo:** documentário longo do Rasura sobre a cabine do Challenger (28/01/1986). O roteiro tem 3.556 palavras e 12 capítulos, o que dá cerca de 20 min na voz do DarkPlanner. A base é a carta do Dr. Joseph Kerwin sobre a causa da morte, a fita da cabine e o relatório da Comissão Rogers. Achado central: três pacotes de ar foram acionados à mão depois da ruptura, e a cabine levou 2 min 45 s para cair, mas a NASA escreveu que a causa da morte "não pode ser determinada com certeza". A pauta veio do niche finder de 07/12 (um vídeo sobre a cabine com 2,2 mi de views).
 
@@ -17,12 +17,12 @@ Pesquisa completa, com citações e o que não usar: [03-referencias/analises/20
 
 - [x] 1. Ideia e critério de pronto
 - [x] 2. Roteiro (`roteiro-completo.txt`) e versões para o DarkPlanner
-- [ ] 3. Narração (dono, DarkPlanner)
-- [ ] 4. Aprovação do áudio
-- [ ] 5. Documentos, fotos e filmagens com licença (`docs/LISTA.md`)
-- [ ] 6. Capa por referência (padrão Mistère, `scripts/video/capa_mistere.py`)
-- [ ] 7. Trilha e sound design
-- [ ] 8. Montagem (`motor/plano.py`)
+- [x] 3. Narração (dono, DarkPlanner, em duas partes: o DarkPlanner corta em cerca de 20 mil caracteres; juntas em `narracao/darkplanner-completo.mp3`, 22:20)
+- [x] 4. Aprovação do áudio
+- [x] 5. Documentos, fotos e filmagens com licença (`docs/LISTA.md`)
+- [x] 6. Capa por referência (padrão Mistère, `scripts/video/capa_mistere.py`)
+- [x] 7. Trilha e sound design
+- [x] 8. Montagem (`motor/plano.py`: 323 planos, 219 de documento e foto e 104 de filme)
 - [ ] 9. Revisão e entrega
 - [ ] 10. Aprendizados registrados
 

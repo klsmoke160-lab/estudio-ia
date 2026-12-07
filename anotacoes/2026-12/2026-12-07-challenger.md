@@ -1,6 +1,6 @@
 # Vídeo novo: o que a NASA escreveu sobre a cabine do Challenger
 
-> Data: 2026-12-07 · Tipo: anotação · Status: roteiro, capas e descrição prontos; falta a narração do dono
+> Data: 2026-12-07 · Tipo: anotação · Status: v1 montada; aguardando o dono assistir
 
 **Resumo:** o dono pediu um vídeo sobre o Challenger, pauta achada pelo niche finder (um vídeo sobre a cabine com 2,2 mi de views). A pesquisa usou só documentos da NASA e da Comissão Rogers. O roteiro tem 3.556 palavras em 12 capítulos, cerca de 20 min no DarkPlanner, e já há as duas capas no padrão Mistère.
 
@@ -23,4 +23,7 @@
 - O PDF do relatório Rogers está no archive.org, `reporttopreside00unit`. O memorando de Boisjoly fica na p. 261, "flawed" na p. 94 e "engineering hat" nas p. 105–106.
 - **O DarkPlanner corta o texto em cerca de 20 mil caracteres, sem avisar.** A narração do Challenger parou no meio da frase "Neil Armstrong, o primeiro..." (18:15). Roteiro com mais de 19 mil caracteres (contando as tags de pausa): mandar em duas partes, com o corte numa troca de parágrafo. A parte 2 está em `roteiro-darkplanner-pausas-parte2.txt`.
 - A montagem já está pronta para a narração: `motor/plano.py` (filme de documentação da NASA para a Comissão Rogers, páginas do relatório, capturas do nasa.gov com as caixas medidas no navegador e 17 fotos da NASA).
-- Próximo passo: o dono grava no DarkPlanner. Depois vêm `tratar_narracao.py`, os filmes, o `plano.py` e o `doc_motor`.
+- **Montagem v1:** `render/challenger-cabine-v1.mp4` (1080p, 22:39, -16,1 LUFS, pico -0,9) e `-720p.mp4`. São 323 planos, e o render levou uns 45 min.
+- **Filme colorido e o tom do capítulo:** o tom "vermelho" estourou o céu azul do filme da NASA, que virou mancha vermelha. O motor ganhou `ESTILO["grade_filme"]`, com cor natural levemente tratada. Conferir os 4 primeiros planos de filme antes do render inteiro.
+- **A trilha usa o nome do capítulo na tela:** em `ESTILO["trilha"]`, o capítulo é escrito como em `NOMES_CAP` ("O AVISO DE 1985"), e não como no roteiro.
+- **Disco:** o 1080p tem cerca de 740 MB. Apaguei os trechos do JFK, os do Challenger e `mix.wav` depois de usados; todos podem ser refeitos. Depois vêm `tratar_narracao.py`, os filmes, o `plano.py` e o `doc_motor`.
