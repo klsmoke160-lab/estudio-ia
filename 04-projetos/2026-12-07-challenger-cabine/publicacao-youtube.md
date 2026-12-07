@@ -6,9 +6,10 @@
 
 ## Título
 
-- **Principal:** O Que a NASA Escreveu Sobre a Cabine do Challenger
-- **Teste 1:** O Engenheiro Que Avisou 6 Meses Antes do Challenger
-- **Teste 2:** Challenger: os 2 Minutos e 45 Segundos Que Ninguém Viu
+- **Principal (07/12, o dono pediu outro):** O Que a NASA Admitiu Sobre os Últimos Minutos do Challenger
+- **Teste 1:** A Tripulação do Challenger Estava Viva Durante a Queda?
+- **Teste 2:** Quando a NASA Ignorou o Aviso Que Matou 7 Astronautas
+- **Antigos:** O Que a NASA Escreveu Sobre a Cabine do Challenger · O Engenheiro Que Avisou 6 Meses Antes do Challenger · Challenger: os 2 Minutos e 45 Segundos Que Ninguém Viu
 
 ## Capa
 
