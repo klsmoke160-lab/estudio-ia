@@ -15,7 +15,10 @@
 - **Principal:** `render/capa-R1.jpg`, no padrão do rosto no centro (`03-referencias/analises/2026-12-07-capas-mistere-rosto.md`): Christa McAuliffe grande e em cor natural, o quadro da ruptura (filme da NASA) numa polaroide à esquerda e o memorando de Boisjoly grifado ("The result would be a catastrophe of the highest order – loss of human life.") à direita. Sem texto. Combina com o título principal.
 - **Teste:** `render/capa-R2.jpg`, com Michael Smith (o piloto) à esquerda, "A QUEDA / DUROU 2:45" e a linha da transcrição da NASA "T+1:13 PLT Uhoh." grifada. Combina com o título de teste 2.
 - **Teste 2 (pedido do dono):** `render/capa-R3.jpg`, McAuliffe no centro, o logo da NASA à esquerda e o emblema oficial da missão STS-51-L (com o nome dos 7 tripulantes) à direita, como a capa de 799 mil views do Mistère. Sem texto. Combina com o título principal.
-- As configurações ficam em `capa/capa-R3.json` e `capa/capa-R1.json` e `capa/capa-R2.json` (`scripts/video/capa_rosto.py`). As capas antigas em duotom (`capa-M1`, `capa-M2`) ficaram de reserva: o dono apontou que não seguiam as referências.
+- **Teste 3 (pedido do dono, a favorita dele):** `render/capa-R5.jpg`, Richard Truly de traje pressurizado amarelo (retrato NASA S79-36527, de 1979) no centro, logo da NASA e emblema da missão nos lados. Truly não voou no Challenger: era o chefe de voos espaciais da NASA e foi quem recebeu a carta de Kerwin. O vídeo diz isso.
+- **Reserva:** `render/capa-R4.jpg`, McAuliffe de capacete no T-38 (NASA S85-41447).
+- A foto da McAuliffe descendo na corda (S86-25183) **não entra em capa**: a NASA informa que foi tirada por Keith Meyers, do New York Times, então pode ter direito autoral.
+- As configurações ficam em `capa/capa-R5.json`, `capa/capa-R4.json`, `capa/capa-R3.json` e `capa/capa-R1.json` e `capa/capa-R2.json` (`scripts/video/capa_rosto.py`). As capas antigas em duotom (`capa-M1`, `capa-M2`) ficaram de reserva: o dono apontou que não seguiam as referências.
 
 ## Descrição
 

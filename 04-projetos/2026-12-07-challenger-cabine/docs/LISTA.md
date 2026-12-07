@@ -42,7 +42,8 @@ As caixas de marca-texto das capturas foram medidas no próprio navegador (Range
 | S85-36539 | Ronald McNair |
 | S85-40173 | Dick Scobee |
 | S85-40174 | Michael Smith |
-| S86-25183 | Treino de fuga de emergência |
+| S86-25183 | Treino de fuga de emergência. **Atenção:** a NASA credita a foto a Keith Meyers, do New York Times; pode ter direito autoral. Está no vídeo v1; trocar por foto da NASA antes de publicar, se possível |
+| S85-41447 | McAuliffe de capacete num T-38, 03/10/1985 (capa R4) |
 | S85-46260 | Emblema da tripulação STS-51-L (capa R3; fundo branco recortado pelo `capa_rosto.py`) |
 | KSC-2015-1214 | Memorial dos astronautas, Centro Espacial Kennedy, 28/01/2015 |
 
