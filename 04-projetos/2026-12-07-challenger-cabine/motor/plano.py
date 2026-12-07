@@ -118,6 +118,7 @@ NOMES_CAP = {k_: k_ for k_ in T_}; NOMES_CAP["O AVISO DE MIL NOVECENTOS E OITENT
 _M = pathlib.Path("/home/user/estudio-ia/05-biblioteca/musica/mixkit")
 ESTILO = dict(cinema=True, tint=T_, dur_plano=4.0, zoom=0.045, nasce=4.0, nasce_abertura=0.4, brilho=0.0,
               cama=-24, golpe=-3, lufs=-16.0,
+              grade_filme=["eq=saturation=0.72:contrast=1.12:brightness=-0.035:gamma=0.94", "colorbalance=rs=0.03:bs=-0.05:rm=0.03:bm=-0.05"],
               trilha=[(_M / "echoes-andrew-ev.mp3", "ABERTURA", -15),
                       (_M / "piano-horror-francisco-alvear.mp3", "A BUSCA", -17),
                       (_M / "tapis-eugenio-mininni.mp3", "OS TRÊS PACOTES DE AR", -18),

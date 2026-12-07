@@ -2,7 +2,9 @@
 Uso: python3 scripts/video/doc_motor.py <projeto> edl | render [n ...] | juntar | som | final
 O projeto precisa de audio/timeline_novo.json, narracao/narracao_tratada.wav e motor/plano.py, que define:
 RAW (filmes), CENAS (cortes por filme), D (documentos), FOTOS, R (regras por frase), POOL (por capítulo), KEY (rótulos),
-CARDS (cartões de tela cheia), LISTA (lista que cresce), TITULO, ESTILO, NOMES_CAP (opcional)."""
+CARDS (cartões de tela cheia), LISTA (lista que cresce), TITULO, ESTILO, NOMES_CAP (opcional).
+ESTILO["grade_filme"] (opcional): lista de filtros ffmpeg que substitui o tom do capítulo nos filmes (filme colorido com céu
+claro vira mancha vermelha no tom "vermelho"; usado no Challenger)."""
 import json, re, subprocess, sys, pathlib, itertools, os, unicodedata, importlib.util, concurrent.futures as cf
 AQUI=pathlib.Path(__file__).resolve().parent; sys.path.insert(0,str(AQUI))
 import doc_plano as doc
@@ -105,6 +107,7 @@ def overlays(s,ov):
 MIX={"vermelho":"rr=1.2:gr=0:br=0:rg=0.15:gg=0.05:bg=0:rb=0.1:gb=0:bb=0.05","petroleo":"rr=0.1:gr=0.8:br=0.75:rg=0:gg=0.15:bg=0.1:rb=0:gb=0:bb=0.15","ambar":"rr=1.1:gr=0.7:br=0.2:rg=0.1:gg=0.1:bg=0:rb=0:gb=0:bb=0.05",
      "verde":"rr=0.25:gr=0.95:br=0.45:rg=0.05:gg=0.15:bg=0.05:rb=0:gb=0:bb=0.1","azul":"rr=0.15:gr=0.45:br=1.1:rg=0:gg=0.1:bg=0.2:rb=0:gb=0:bb=0.2"}
 def grade(s,n):
+    if E.get("grade_filme"): return list(E["grade_filme"])   # filme colorido que não aguenta o tom do capítulo (ex.: céu azul vira mancha)
     if TINT:
         c=TINT.get(s["cap"],"petroleo")
         return ["hue=s=0",f"eq=contrast=1.45:brightness={E.get('brilho',-0.10)}:gamma=0.85",f"colorchannelmixer={MIX[c]}"]
