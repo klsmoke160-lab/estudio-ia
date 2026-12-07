@@ -1,5 +1,5 @@
 {
- "reconhecido_pct": 74.7,
+ "reconhecido_pct": 91.5,
  "fracas": [
   {
    "i": 13,
@@ -8,28 +8,34 @@
    "ouvido": "28 de janeiro de 1986,"
   },
   {
+   "i": 15,
+   "ok": "13/21",
+   "texto": "Naquela manhã, a temperatura na plataforma de lançamento era de trinta e seis graus Fahrenheit, pouco mais de dois graus Celsius.",
+   "ouvido": "Naquela manhã, a temperatura na plataforma de lançamento era de 36°F, pouco mais de 2°C."
+  },
+  {
    "i": 28,
    "ok": "3/5",
    "texto": "Scobee, Smith, Onizuka e Resnik.",
-   "ouvido": "Smith, Onizuka e Resnick,"
+   "ouvido": "Smith, Onizuka e Resnick."
   },
   {
    "i": 30,
    "ok": "8/13",
    "texto": "Um minuto e trinta e três segundos antes do lançamento, Judith Resnik pergunta:",
-   "ouvido": "minuto e 33 segundos antes do lançamento, Judith Resnick pergunta."
+   "ouvido": "1 minuto e 33 segundos antes do lançamento, Judith Resnick pergunta."
   },
   {
    "i": 41,
-   "ok": "9/13",
+   "ok": "8/13",
    "texto": "Às onze e trinta e oito da manhã, o Challenger sai da plataforma.",
-   "ouvido": "as 11 e 38 da manhã o challenger sai da plataforma sete"
+   "ouvido": "Às 11h38 da manhã, o Challenger sai da plataforma."
   },
   {
    "i": 46,
    "ok": "1/2",
    "texto": "Scobee confirma:",
-   "ouvido": "confirma."
+   "ouvido": "confirma,"
   },
   {
    "i": 49,
@@ -38,22 +44,10 @@
    "ouvido": ""
   },
   {
-   "i": 63,
-   "ok": "5/8",
-   "texto": "Por quase um minuto, nada de visível acontece.",
-   "ouvido": "Por quase 1 minuto nada divisível acontece."
-  },
-  {
    "i": 64,
    "ok": "8/15",
    "texto": "Aos cinquenta e oito vírgula sete oito oito segundos aparece uma chama nessa mesma junta.",
-   "ouvido": "Aos 58 ,7 ou 8 segundos aparece uma chama nessa mesma junta."
-  },
-  {
-   "i": 79,
-   "ok": "14/22",
-   "texto": "Continuou subindo, sem motor nenhum, até uns dezenove quilômetros e oitocentos metros de altura, uns vinte e cinco segundos depois da ruptura.",
-   "ouvido": "continuou subindo sem motor nenhum, até uns 19 9 ,8 km de altura, uns 25 segundos depois da ruptura."
+   "ouvido": "Aos 58 ,788 segundos aparece uma chama nessa mesma junta."
   },
   {
    "i": 80,
@@ -98,281 +92,35 @@
    "ouvido": "O Challenger subiu às 11h38."
   },
   {
-   "i": 242,
-   "ok": "7/26",
-   "texto": "Entre os membros estavam Neil Armstrong, o primeiro homem a pisar na Lua, a astronauta Sally Ride e o físico Richard Feynman, ganhador do prêmio Nobel.",
-   "ouvido": "Entre os membros estava o Neil Armstrong, o primeiro..."
-  },
-  {
    "i": 243,
-   "ok": "0/17",
+   "ok": "11/17",
    "texto": "Numa audiência pública em fevereiro de mil novecentos e oitenta e seis, Feynman fez uma demonstração simples.",
-   "ouvido": ""
-  },
-  {
-   "i": 244,
-   "ok": "0/18",
-   "texto": "Pegou um pedaço da borracha dos anéis, apertou com um grampo e mergulhou num copo de água gelada.",
-   "ouvido": ""
-  },
-  {
-   "i": 245,
-   "ok": "0/11",
-   "texto": "Quando soltou, a borracha não voltou à forma original na hora.",
-   "ouvido": ""
-  },
-  {
-   "i": 246,
-   "ok": "0/6",
-   "texto": "No frio, ela perdia a elasticidade.",
-   "ouvido": ""
-  },
-  {
-   "i": 247,
-   "ok": "0/15",
-   "texto": "Era isso que os engenheiros da Thiokol tinham tentado explicar na noite anterior ao lançamento.",
-   "ouvido": ""
+   "ouvido": "Numa audiência pública, em fevereiro de 1986, Feynman fez uma demonstração simples."
   },
   {
    "i": 248,
-   "ok": "0/14",
+   "ok": "8/14",
    "texto": "O relatório final foi entregue em junho de mil novecentos e oitenta e seis.",
-   "ouvido": ""
-  },
-  {
-   "i": 249,
-   "ok": "0/7",
-   "texto": "A conclusão sobre a causa foi direta:",
-   "ouvido": ""
-  },
-  {
-   "i": 250,
-   "ok": "0/11",
-   "texto": "a vedação da junta de trás do foguete auxiliar direito falhou.",
-   "ouvido": ""
-  },
-  {
-   "i": 251,
-   "ok": "0/14",
-   "texto": "E o capítulo cinco começa com uma frase que não deixa espaço para interpretação:",
-   "ouvido": ""
-  },
-  {
-   "i": 252,
-   "ok": "0/8",
-   "texto": "\"A decisão de lançar o Challenger foi falha.\"",
-   "ouvido": ""
-  },
-  {
-   "i": 253,
-   "ok": "0/12",
-   "texto": "Feynman ainda escreveu um texto próprio, que entrou no relatório como apêndice.",
-   "ouvido": ""
-  },
-  {
-   "i": 254,
-   "ok": "0/20",
-   "texto": "Nele, ele conta que perguntou a engenheiros e gerentes da NASA qual era a chance de perder um ônibus espacial.",
-   "ouvido": ""
-  },
-  {
-   "i": 255,
-   "ok": "0/10",
-   "texto": "Os engenheiros estimavam algo em torno de uma em cem.",
-   "ouvido": ""
-  },
-  {
-   "i": 256,
-   "ok": "0/8",
-   "texto": "A gerência falava em uma em cem mil.",
-   "ouvido": ""
-  },
-  {
-   "i": 257,
-   "ok": "0/9",
-   "texto": "Feynman comparou a lógica da agência a uma roleta-russa:",
-   "ouvido": ""
-  },
-  {
-   "i": 258,
-   "ok": "0/15",
-   "texto": "o fato de o primeiro tiro não ter disparado não garante nada para o próximo.",
-   "ouvido": ""
-  },
-  {
-   "i": 259,
-   "ok": "0/10",
-   "texto": "E terminou o apêndice com a frase que ficou famosa:",
-   "ouvido": ""
-  },
-  {
-   "i": 260,
-   "ok": "0/20",
-   "texto": "\"Para uma tecnologia ter sucesso, a realidade precisa vir antes das relações públicas, porque a natureza não pode ser enganada.\"",
-   "ouvido": ""
-  },
-  {
-   "i": 261,
-   "ok": "0/6",
-   "texto": "Depois da investigação, sobrou a pergunta:",
-   "ouvido": ""
-  },
-  {
-   "i": 262,
-   "ok": "0/6",
-   "texto": "o que fazer com os destroços?",
-   "ouvido": ""
+   "ouvido": "O relatório final foi entregue em junho de 1986."
   },
   {
    "i": 263,
-   "ok": "0/12",
+   "ok": "6/12",
    "texto": "A resposta veio em janeiro de mil novecentos e oitenta e sete.",
-   "ouvido": ""
-  },
-  {
-   "i": 264,
-   "ok": "0/21",
-   "texto": "As peças recuperadas do Challenger foram colocadas em dois silos de mísseis desativados no Cabo Canaveral, e os silos foram fechados.",
-   "ouvido": ""
-  },
-  {
-   "i": 265,
-   "ok": "0/8",
-   "texto": "Por quase trinta anos, ninguém viu esses destroços.",
-   "ouvido": ""
-  },
-  {
-   "i": 266,
-   "ok": "0/30",
-   "texto": "Em dois mil e quinze, a NASA retirou algumas peças para uma exposição no Centro Espacial Kennedy, chamada \"Para Sempre Lembrados\", em homenagem às tripulações do Challenger e do Columbia.",
-   "ouvido": ""
-  },
-  {
-   "i": 267,
-   "ok": "0/6",
-   "texto": "Mas nem tudo tinha sido recuperado.",
-   "ouvido": ""
-  },
-  {
-   "i": 268,
-   "ok": "0/34",
-   "texto": "Em dois mil e vinte e dois, mergulhadores que gravavam um documentário para o canal History, sobre o Triângulo das Bermudas, encontraram uma peça grande no fundo do mar, perto da costa da Flórida.",
-   "ouvido": ""
+   "ouvido": "A resposta veio em janeiro de 1987."
   },
   {
    "i": 269,
-   "ok": "0/15",
+   "ok": "8/15",
    "texto": "No dia dez de novembro de dois mil e vinte e dois, a NASA confirmou:",
-   "ouvido": ""
-  },
-  {
-   "i": 270,
-   "ok": "0/11",
-   "texto": "era um pedaço do Challenger, com uns seis metros de comprimento.",
-   "ouvido": ""
-  },
-  {
-   "i": 271,
-   "ok": "0/13",
-   "texto": "Trinta e seis anos depois, o Challenger ainda estava no fundo do mar.",
-   "ouvido": ""
-  },
-  {
-   "i": 272,
-   "ok": "0/6",
-   "texto": "Então, o que os documentos provam?",
-   "ouvido": ""
-  },
-  {
-   "i": 273,
-   "ok": "0/25",
-   "texto": "Provam que a nave se partiu aos setenta e três segundos de voo, porque a vedação de uma junta do foguete direito falhou no frio.",
-   "ouvido": ""
-  },
-  {
-   "i": 274,
-   "ok": "0/16",
-   "texto": "Provam que um engenheiro avisou, por escrito, seis meses antes, que isso poderia matar a tripulação.",
-   "ouvido": ""
-  },
-  {
-   "i": 275,
-   "ok": "0/28",
-   "texto": "Provam que na noite anterior os engenheiros recomendaram não lançar, e que essa recomendação foi revertida numa conversa de meia hora, sem que nenhum engenheiro defendesse o lançamento.",
-   "ouvido": ""
-  },
-  {
-   "i": 276,
-   "ok": "0/36",
-   "texto": "Provam que a cabine continuou subindo depois da ruptura, ficou quase um minuto acima dos catorze quilômetros e meio de altura e levou cerca de dois minutos e quarenta e cinco segundos para bater no mar.",
-   "ouvido": ""
-  },
-  {
-   "i": 277,
-   "ok": "0/23",
-   "texto": "E provam que três pacotes de ar de emergência foram acionados, e que não foi o impacto com a água que os acionou.",
-   "ouvido": ""
-  },
-  {
-   "i": 278,
-   "ok": "0/9",
-   "texto": "O que os documentos não provam é o resto.",
-   "ouvido": ""
-  },
-  {
-   "i": 279,
-   "ok": "0/8",
-   "texto": "Não provam quanto tempo a tripulação ficou consciente.",
-   "ouvido": ""
-  },
-  {
-   "i": 280,
-   "ok": "0/7",
-   "texto": "Não provam se a cabine perdeu pressão.",
-   "ouvido": ""
-  },
-  {
-   "i": 281,
-   "ok": "0/6",
-   "texto": "Não provam quem acionou cada pacote.",
-   "ouvido": ""
-  },
-  {
-   "i": 282,
-   "ok": "0/7",
-   "texto": "A conversa gravada termina numa palavra só.",
-   "ouvido": ""
-  },
-  {
-   "i": 283,
-   "ok": "0/10",
-   "texto": "A carta da NASA diz isso com todas as letras:",
-   "ouvido": ""
-  },
-  {
-   "i": 284,
-   "ok": "0/14",
-   "texto": "a causa da morte dos astronautas do Challenger não pode ser determinada com certeza.",
-   "ouvido": ""
-  },
-  {
-   "i": 285,
-   "ok": "0/24",
-   "texto": "O que a carta deixa claro é que a história não terminou no momento da bola de fogo que o mundo viu na televisão.",
-   "ouvido": ""
-  },
-  {
-   "i": 286,
-   "ok": "0/21",
-   "texto": "Ela continuou por mais dois minutos e quarenta e cinco segundos, dentro de uma cabine em queda, longe de qualquer câmera.",
-   "ouvido": ""
+   "ouvido": "No dia 10 de novembro de 2022, a NASA confirmou."
   },
   {
    "i": 287,
-   "ok": "0/29",
+   "ok": "19/29",
    "texto": "E começou bem antes, num memorando de julho de mil novecentos e oitenta e cinco, e numa teleconferência de trinta minutos na noite de vinte e sete de janeiro.",
-   "ouvido": ""
+   "ouvido": "E começou bem antes, num memorando de julho de 1985 e numa teleconferência de 30 minutos, na noite de 27 de janeiro."
   }
  ],
- "pausa_mediana": 0.5
+ "pausa_mediana": 0.7
 }
