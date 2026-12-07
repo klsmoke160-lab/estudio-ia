@@ -12,9 +12,9 @@
 
 ## Capa
 
-- **Principal:** `render/capa-M1.jpg`, com "ELE / AVISOU", a tripulação e o memorando de Boisjoly de 31/07/1985 grifado ("The result would be a catastrophe of the highest order – loss of human life."). Combina com o título de teste 1.
-- **Teste:** `render/capa-M2.jpg`, com "2 MIN / 45 S" e a tripulação. Combina com o título principal e com o título de teste 2.
-- As configurações ficam em `capa/capa-M1.json` e `capa/capa-M2.json`.
+- **Principal:** `render/capa-R1.jpg`, no padrão do rosto no centro (`03-referencias/analises/2026-12-07-capas-mistere-rosto.md`): Christa McAuliffe grande e em cor natural, o quadro da ruptura (filme da NASA) numa polaroide à esquerda e o memorando de Boisjoly grifado ("The result would be a catastrophe of the highest order – loss of human life.") à direita. Sem texto. Combina com o título principal.
+- **Teste:** `render/capa-R2.jpg`, com Michael Smith (o piloto) à esquerda, "A QUEDA / DUROU 2:45" e a linha da transcrição da NASA "T+1:13 PLT Uhoh." grifada. Combina com o título de teste 2.
+- As configurações ficam em `capa/capa-R1.json` e `capa/capa-R2.json` (`scripts/video/capa_rosto.py`). As capas antigas em duotom (`capa-M1`, `capa-M2`) ficaram de reserva: o dono apontou que não seguiam as referências.
 
 ## Descrição
 

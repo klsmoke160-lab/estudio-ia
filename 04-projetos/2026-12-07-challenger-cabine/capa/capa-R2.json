@@ -1,0 +1,6 @@
+{"rosto": {"arq": "/home/user/mk/chal/recorte/S85-40174.png", "altura": 880, "cx": 310, "base": 840, "corte_y": [0.0, 0.55], "contraste": 1.15},
+ "fundo": {"cor": [70, 4, 6]},
+ "polaroides": [
+   {"arq": "/home/user/mk/chal/web/shot/trans-full.png", "caixa": [690, 8060, 1760, 8215], "marcas": [[700, 8090, 1470, 8134]], "largura": 520, "pos": [610, 420], "giro": -4, "borda": 10, "borda_baixo": 10}
+ ],
+ "linhas": [["A QUEDA", "branco", 118], ["DUROU 2:45", "vermelho", 132]], "texto_xy": [640, 80]}

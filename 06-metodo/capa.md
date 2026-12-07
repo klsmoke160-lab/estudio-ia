@@ -12,6 +12,7 @@
    - anotar o que se repete (método da camada "Capa" em `modelagem.md`): o que ocupa a capa, quanto texto, cor, círculo ou seta, leitura em 336×189;
    - registrar em `03-referencias/analises/AAAA-MM-DD-capas-<tema>.md` (exemplo: `2026-12-05-capas-mascaras-de-chumbo.md`).
 2. **Levar a estrutura, nunca o conteúdo:** o elemento que mais se repete nas capas que estouraram (ex.: chumbo nos olhos, o livro aberto na página do diabo) entra na capa do Rasura, feito com imagem própria e real.
+3a. **Primeiro, o padrão do rosto no centro** (o das 4 capas mais vistas do Mistère, `03-referencias/analises/2026-12-07-capas-mistere-rosto.md`): um rosto real só, grande, recortado e em cor natural; fundo vermelho-escuro; polaroides e documentos inclinados nos lados; texto curto ou nenhum. Usar `scripts/video/capa_rosto.py`. O duotom do `capa_mistere.py` (abaixo) fica para quando não houver um rosto forte. Regra do dono desde 07/12.
 3. **Montar no padrão do Mistère**, que o dono escolheu como referência das capas dele em 06/12 (análise em `03-referencias/analises/2026-12-06-capas-mistere-canal.md`). Usar `scripts/video/capa_mistere.py`:
    - foto real do caso em duotom vermelho e preto, com o rosto em close à direita;
    - de 1 a 4 palavras em serifa reta (`serif-reta.ttf`), com a 1.ª linha branca e a 2.ª vermelha, completando o título sem repetir;
