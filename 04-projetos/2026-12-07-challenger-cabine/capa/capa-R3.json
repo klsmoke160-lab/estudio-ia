@@ -1,0 +1,6 @@
+{"rosto": {"arq": "/home/user/mk/chal/recorte/S85-41239.png", "altura": 900, "cx": 640, "base": 830, "corte_y": [0.0, 0.58], "contraste": 1.15},
+ "fundo": {"cor": [150, 10, 12], "textura": "/home/user/mk/chal/recorte/quadro-1082.png"},
+ "simbolos": [
+   {"arq": "/home/user/mk/chal/simb/nasa.png", "largura": 450, "pos": [-25, 125], "giro": 12},
+   {"arq": "/home/user/mk/chal/simb/patch.jpg", "largura": 430, "pos": [790, 130], "giro": -10, "tira_branco": true}
+ ]}

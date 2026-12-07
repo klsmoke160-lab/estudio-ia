@@ -43,9 +43,14 @@ As caixas de marca-texto das capturas foram medidas no próprio navegador (Range
 | S85-40173 | Dick Scobee |
 | S85-40174 | Michael Smith |
 | S86-25183 | Treino de fuga de emergência |
+| S85-46260 | Emblema da tripulação STS-51-L (capa R3; fundo branco recortado pelo `capa_rosto.py`) |
 | KSC-2015-1214 | Memorial dos astronautas, Centro Espacial Kennedy, 28/01/2015 |
 
 As fotos baixadas ficam em `/home/user/mk/chal/img/` (fora do git). Só o retrato da tripulação, usado nas capas, está no projeto.
+
+## Logo
+
+- Logo da NASA ("meatball"), arquivo vetorial `NASA_logo.svg` do Wikimedia Commons, só na capa R3, a pedido do dono. É domínio público como imagem, mas o uso é protegido (14 CFR 1221): não pode sugerir apoio da NASA. Fica em `/home/user/mk/chal/simb/` (fora do git).
 
 ## Música
 

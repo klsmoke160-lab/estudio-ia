@@ -8,6 +8,7 @@ capa.json:
  "fundo": {"cor": [120, 8, 10], "textura": "quadro.png"},                                          (textura opcional, entra escura e vermelha)
  "polaroides": [{"arq": "foto.png", "caixa": [x0,y0,x1,y1], "marcas": [[...]], "largura": 380, "pos": [x, y], "giro": -8, "borda": 14}],
  "linhas": [["A QUEDA", "branco", 96], ["DUROU 2:45", "vermelho", 110]], "texto_xy": [60, 70],
+ "simbolos": [{"arq": "selo.png", "largura": 330, "pos": [x, y], "giro": 12, "tira_branco": true, "frente": false}],   (logo ou emblema; tira_branco apaga o fundo branco ligado às bordas)
  "seta": [[x0, y0], [x1, y1], curva]}
 """
 import json, sys, math, pathlib
@@ -44,6 +45,19 @@ def polaroide(tela, p):
     ImageDraw.Draw(sh).rectangle((40, 48, card.width + 40, card.height + 48), fill=(0, 0, 0, 210)); sh = sh.filter(ImageFilter.GaussianBlur(14))
     sh.paste(card, (40, 40)); sh = sh.rotate(p.get("giro", -6), expand=True, resample=Image.BICUBIC)
     tela.paste(sh, tuple(p["pos"]), sh)
+
+def simbolo(tela, p):
+    im = Image.open(p["arq"]).convert("RGBA")
+    if p.get("tira_branco"):
+        m = Image.new("L", (im.width + 2, im.height + 2), 0); base = Image.new("RGB", m.size, (255, 255, 255)); base.paste(im.convert("RGB"), (1, 1))
+        ImageDraw.floodfill(base, (0, 0), (255, 0, 255), thresh=40)
+        fora = np.all(np.asarray(base)[1:-1, 1:-1] == (255, 0, 255), axis=-1)
+        a = np.asarray(im.getchannel("A")).copy(); a[fora] = 0; im.putalpha(Image.fromarray(a).filter(ImageFilter.GaussianBlur(0.8)))
+        im = im.crop(im.getbbox())
+    lw = p.get("largura", 320); im = im.resize((lw, int(lw * im.height / im.width)), Image.LANCZOS)
+    cam = Image.new("RGBA", (im.width + 80, im.height + 80), (0, 0, 0, 0)); al = Image.new("L", cam.size); al.paste(im.getchannel("A"), (48, 52))
+    cam.paste((0, 0, 0, 255), (0, 0), al.filter(ImageFilter.GaussianBlur(14)).point(lambda v: int(v * 0.8))); cam.alpha_composite(im, (40, 40))
+    cam = cam.rotate(p.get("giro", 0), expand=True, resample=Image.BICUBIC); tela.paste(cam, tuple(p["pos"]), cam)
 
 def rosto(tela, r):
     im = Image.open(r["arq"]).convert("RGBA"); y0, y1 = r.get("corte_y", [0, 0.62])
@@ -84,11 +98,15 @@ def seta(tela, s):
 
 if __name__ == "__main__":
     c = json.load(open(sys.argv[1])); tela = fundo(c.get("fundo", {}))
+    for p in c.get("simbolos", []):
+        if not p.get("frente"): simbolo(tela, p)
     for p in c.get("polaroides", []):
         if not p.get("frente"): polaroide(tela, p)
     rosto(tela, c["rosto"])
     for p in c.get("polaroides", []):
         if p.get("frente"): polaroide(tela, p)
+    for p in c.get("simbolos", []):
+        if p.get("frente"): simbolo(tela, p)
     texto(tela, c)
     if "seta" in c: seta(tela, c["seta"])
     v = Image.new("L", (W, H)); ImageDraw.Draw(v).ellipse((-200, -160, W + 200, H + 160), fill=255); v = v.filter(ImageFilter.GaussianBlur(90))

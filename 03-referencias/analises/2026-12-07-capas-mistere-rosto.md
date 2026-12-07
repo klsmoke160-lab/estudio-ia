@@ -25,4 +25,4 @@
 
 - Script: `scripts/video/capa_rosto.py` (recorte com rembg, fundo, polaroides, texto).
 - Primeira capa feita assim: Challenger (`04-projetos/2026-12-07-challenger-cabine/capa/capa-R1.json` e `capa-R2.json`).
-- Não usamos selos de agência (CIA, NASA) nas nossas capas: ver regra em `06-metodo/capa.md`.
+- Selo ou logo de órgão (NASA, CIA) só entra quando o dono pede: ver a regra e o cuidado legal em `06-metodo/capa.md`. A capa R3 do Challenger usa o logo da NASA e o emblema da missão STS-51-L (NASA, S85-46260), a pedido do dono.
