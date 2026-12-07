@@ -1,6 +1,6 @@
 # Challenger: publicação no YouTube
 
-> Data: 2026-12-07 · Tipo: projeto · Status: rascunho (os tempos dos capítulos entram depois da narração)
+> Data: 2026-12-07 · Tipo: projeto · Status: pronto (tempos conferidos na timeline da narração, 22:39)
 
 **Resumo:** título, capa, descrição e créditos do vídeo sobre a cabine do Challenger. As capas seguem o padrão Mistère (`06-metodo/capa.md`) e usam só imagens de domínio público da NASA e o relatório da Comissão Rogers.
 
@@ -23,19 +23,18 @@ Dois minutos e quarenta e cinco segundos. Foi esse o tempo que a cabine do Chall
 Neste vídeo eu mostro o que os documentos oficiais dizem: a fita da cabine, a carta do Dr. Joseph Kerwin sobre a causa da morte, o memorando de 1985 que previu "perda de vidas humanas", a teleconferência da noite anterior ao lançamento e as conclusões da Comissão Rogers e de Richard Feynman. Mostro também o ponto exato em que a prova acaba.
 
 CAPÍTULOS
-(os tempos entram depois da narração)
-Abertura
-28 de janeiro
-O que a TV não mostrou
-A busca
-A carta de Kerwin
-Os três pacotes de ar
-A transcrição falsa
-O aviso de 1985
-A noite anterior
-A comissão
-O que ficou no fundo
-O que dá para afirmar
+0:00 Abertura
+1:11 28 de janeiro
+3:46 O que a TV não mostrou
+6:29 A busca
+7:46 A carta de Kerwin
+10:11 Os três pacotes de ar
+13:20 A transcrição falsa
+14:35 O aviso de 1985
+16:04 A noite anterior
+18:13 A comissão
+20:00 O que ficou no fundo
+21:02 O que dá para afirmar
 
 FONTES
 - NASA, "Challenger Crew Report", a carta de J. P. Kerwin a R. H. Truly (28/07/1986): nasa.gov/missions/space-shuttle/sts-51l/challenger-crew-report
@@ -44,7 +43,7 @@ FONTES
 - Mike Mullane, "Riding Rockets" (2006), citado no vídeo como relato do autor
 
 IMAGENS
-Fotos, filmes e documentos da NASA e do governo dos EUA, em domínio público.
+Filme "STS-51L: Challenger Investigation" (fita de documentação da NASA para a Comissão Rogers), fotos da NASA Image and Video Library e páginas do relatório da Comissão Presidencial e do nasa.gov. Obras do governo dos EUA, em domínio público.
 
 #Challenger #NASA #Documentário #Rasura
 
