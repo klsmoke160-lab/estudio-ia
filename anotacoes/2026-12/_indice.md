@@ -1,3 +1,4 @@
+- 07/12 — [Vídeo novo: a cabine do Challenger](2026-12-07-challenger.md)
 - 06/12 — [Vídeo novo: JFK, a CIA e a "estrela azul"](2026-12-06-jfk-cia.md)
 - 06/12 — [Niche finder: segunda rodada](2026-12-06-niche-finder.md)
 - 05/12 — [Vídeo novo: a seita das máscaras de chumbo](2026-12-05-mascaras-de-chumbo.md)
