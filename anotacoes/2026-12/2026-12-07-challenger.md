@@ -21,4 +21,6 @@
 
 - O Wikimedia devolveu 429 (limite de pedidos). O acervo `images-api.nasa.gov` funcionou bem e é domínio público.
 - O PDF do relatório Rogers está no archive.org, `reporttopreside00unit`. O memorando de Boisjoly fica na p. 261, "flawed" na p. 94 e "engineering hat" nas p. 105–106.
+- **O DarkPlanner corta o texto em cerca de 20 mil caracteres, sem avisar.** A narração do Challenger parou no meio da frase "Neil Armstrong, o primeiro..." (18:15). Roteiro com mais de 19 mil caracteres (contando as tags de pausa): mandar em duas partes, com o corte numa troca de parágrafo. A parte 2 está em `roteiro-darkplanner-pausas-parte2.txt`.
+- A montagem já está pronta para a narração: `motor/plano.py` (filme de documentação da NASA para a Comissão Rogers, páginas do relatório, capturas do nasa.gov com as caixas medidas no navegador e 17 fotos da NASA).
 - Próximo passo: o dono grava no DarkPlanner. Depois vêm `tratar_narracao.py`, os filmes, o `plano.py` e o `doc_motor`.
