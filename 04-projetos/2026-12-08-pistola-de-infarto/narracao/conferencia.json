@@ -1,0 +1,222 @@
+{
+ "reconhecido_pct": 89.7,
+ "fracas": [
+  {
+   "i": 0,
+   "ok": "3/10",
+   "texto": "Dezesseis de setembro de mil novecentos e setenta e cinco.",
+   "ouvido": "de setembro de 1975,"
+  },
+  {
+   "i": 21,
+   "ok": "10/16",
+   "texto": "Em mil novecentos e setenta e cinco, os Estados Unidos ainda viviam a ressaca de Watergate.",
+   "ouvido": "Em 1975, os Estados Unidos ainda viviam a ressaca de Watergate."
+  },
+  {
+   "i": 35,
+   "ok": "7/12",
+   "texto": "Uma sala-cofre de mais ou menos dois metros e meio por três.",
+   "ouvido": "uma sala -cofre de mais ou menos 2 ,5 metros por 3."
+  },
+  {
+   "i": 41,
+   "ok": "2/6",
+   "texto": "onze vírgula quatro gramas de saxitoxina.",
+   "ouvido": "gramas de Saxitocina"
+  },
+  {
+   "i": 55,
+   "ok": "17/26",
+   "texto": "Em vinte e cinco de novembro de mil novecentos e sessenta e nove, o presidente Richard Nixon anunciou que os Estados Unidos renunciavam às armas biológicas.",
+   "ouvido": "Em 25 de novembro de 1969, o presidente Richard Nixon anunciou que os Estados Unidos renunciavam as armas biológicas. Em"
+  },
+  {
+   "i": 56,
+   "ok": "10/15",
+   "texto": "Em catorze de fevereiro de mil novecentos e setenta, ele estendeu a decisão às toxinas.",
+   "ouvido": "Em 14 de fevereiro de 1970, ele estendeu a decisão às toxinas."
+  },
+  {
+   "i": 71,
+   "ok": "20/29",
+   "texto": "No segundo dia de audiência, Helms disse que, quando aquela pistola foi colocada na mesa no dia anterior, foi a primeira vez que ele a tinha visto na vida.",
+   "ouvido": "No segundo dia de audiência Helms disse que quando aquela pistola foi colocada na mesa no dia anterior foi a O relatório final"
+  },
+  {
+   "i": 91,
+   "ok": "2/3",
+   "texto": "microbioinoculador não discernível.",
+   "ouvido": "não discernível."
+  },
+  {
+   "i": 103,
+   "ok": "11/16",
+   "texto": "Em nenhum momento dessas duzentas e quarenta e cinco páginas aparece a expressão pistola de infarto.",
+   "ouvido": "Em nenhum momento dessas 245 páginas aparece a expressão pistola de infarto. A"
+  },
+  {
+   "i": 116,
+   "ok": "1/2",
+   "texto": "Senseney respondeu:",
+   "ouvido": "respondeu,"
+  },
+  {
+   "i": 138,
+   "ok": "1/2",
+   "texto": "Senseney respondeu:",
+   "ouvido": "respondeu."
+  },
+  {
+   "i": 143,
+   "ok": "0/2",
+   "texto": "Colby respondeu:",
+   "ouvido": ""
+  },
+  {
+   "i": 144,
+   "ok": "0/6",
+   "texto": "acho que apenas em experimentos, senador.",
+   "ouvido": ""
+  },
+  {
+   "i": 145,
+   "ok": "0/6",
+   "texto": "Não sei de nenhum uso real.",
+   "ouvido": ""
+  },
+  {
+   "i": 146,
+   "ok": "0/7",
+   "texto": "Não há registro de nenhum uso real.",
+   "ouvido": ""
+  },
+  {
+   "i": 158,
+   "ok": "11/17",
+   "texto": "Lumumba foi preso e fuzilado em janeiro de mil novecentos e sessenta e um por adversários políticos.",
+   "ouvido": "Lumumba foi preso e fuzilado em janeiro de 1961 por adversários políticos."
+  },
+  {
+   "i": 159,
+   "ok": "14/24",
+   "texto": "Contra Fidel Castro, o comitê documentou pelo menos oito planos de assassinato entre mil novecentos e sessenta e mil novecentos e sessenta e cinco.",
+   "ouvido": "Contra Fidel Castro, o comitê documentou pelo menos 8 planos de assassinato entre 1900 e 1960 e 1965."
+  },
+  {
+   "i": 162,
+   "ok": "7/12",
+   "texto": "Castro morreu de velhice, em dois mil e dezesseis, aos noventa anos.",
+   "ouvido": "Castro morreu de velhice, em 2016, aos 90 anos."
+  },
+  {
+   "i": 185,
+   "ok": "17/25",
+   "texto": "Num documentário de mil novecentos e noventa e oito, chamado \"Secrets of the CIA\", uma mulher chamada Mary Embree se apresenta como ex-funcionária da agência.",
+   "ouvido": "Num documentário de 1998, chamado Secrets of the CIA, uma mulher chamada Mary Embry se apresenta como ex -funcionária da agência."
+  },
+  {
+   "i": 206,
+   "ok": "2/7",
+   "texto": "Chávez morreu em dois mil e treze.",
+   "ouvido": "morreu em 2013."
+  },
+  {
+   "i": 213,
+   "ok": "10/16",
+   "texto": "Em mil novecentos e sessenta e seis, três inimigos políticos se juntaram contra a ditadura militar:",
+   "ouvido": "Em 1966, três inimigos políticos se juntaram contra a ditadura militar,"
+  },
+  {
+   "i": 216,
+   "ok": "8/14",
+   "texto": "Em abril de mil novecentos e sessenta e oito, a ditadura proibiu a Frente.",
+   "ouvido": "Em abril de 1968, a ditadura proibiu a frente."
+  },
+  {
+   "i": 217,
+   "ok": "7/11",
+   "texto": "Oito anos depois, os três morreram num intervalo de nove meses.",
+   "ouvido": "anos depois, os 3 morreram no intervalo de 9 meses."
+  },
+  {
+   "i": 228,
+   "ok": "14/21",
+   "texto": "Jango morreu em seis de dezembro de mil novecentos e setenta e seis, na fazenda em que vivia exilado, na Argentina.",
+   "ouvido": "Jango morreu em 6 de dezembro de 1976, na fazenda em que vivia exilado na Argentina."
+  },
+  {
+   "i": 230,
+   "ok": "2/3",
+   "texto": "Não houve autópsia.",
+   "ouvido": "Não houve autópcia."
+  },
+  {
+   "i": 232,
+   "ok": "7/11",
+   "texto": "Em dois mil e treze, o corpo de Jango foi exumado.",
+   "ouvido": "Em 2013, o Corpo de Jango foi exumado."
+  },
+  {
+   "i": 234,
+   "ok": "9/13",
+   "texto": "O laudo final, de dezembro de dois mil e catorze, não encontrou veneno.",
+   "ouvido": "O laudo final de dezembro de 2014 não encontrou veneno."
+  },
+  {
+   "i": 244,
+   "ok": "21/32",
+   "texto": "Morreu em vinte e um de maio de mil novecentos e setenta e sete, no Rio de Janeiro, aos sessenta e três anos, depois de uma infecção que terminou num ataque cardíaco.",
+   "ouvido": "Morreu em 21 de maio de 1970, e 77, no Rio de Janeiro, aos 63 anos, depois de uma infecção que terminou num ataque cardíaco."
+  },
+  {
+   "i": 249,
+   "ok": "20/30",
+   "texto": "O poeta Pablo Neruda, prêmio Nobel de literatura, morreu em vinte e três de setembro de mil novecentos e setenta e três, doze dias depois do golpe de Augusto Pinochet.",
+   "ouvido": "O poeta Pablo Neruda, prêmio Nobel de Literatura, morreu em 23 de setembro de 1973, 12 dias depois do golpe de Augusto Pinochet."
+  },
+  {
+   "i": 252,
+   "ok": "8/14",
+   "texto": "O caso foi reaberto pela Justiça chilena em dois mil e vinte e quatro.",
+   "ouvido": "O caso foi reaberto pela Justiça chilena em 2024."
+  },
+  {
+   "i": 254,
+   "ok": "15/24",
+   "texto": "O ex-presidente chileno Eduardo Frei Montalva, opositor de Pinochet, morreu em janeiro de mil novecentos e oitenta e dois, depois de uma cirurgia simples.",
+   "ouvido": "O ex -presidente chileno Eduardo Freymont Alva, opositor de Pinochet, morreu em janeiro de 1982, depois de uma cirurgia simples."
+  },
+  {
+   "i": 255,
+   "ok": "8/12",
+   "texto": "Em dois mil e dezenove, um juiz condenou seis pessoas por envenenamento.",
+   "ouvido": "Em 2019, um juiz condenou seis pessoas por envenenamento."
+  },
+  {
+   "i": 256,
+   "ok": "7/13",
+   "texto": "Em dois mil e vinte e um, a corte de apelação absolveu todos.",
+   "ouvido": "Em 2021, a corte de apelação absolveu todos. e"
+  },
+  {
+   "i": 257,
+   "ok": "12/18",
+   "texto": "E em agosto de dois mil e vinte e três, a Suprema Corte do Chile confirmou a absolvição.",
+   "ouvido": "todos. e em agosto de 2023, a Suprema Corte do Chile confirmou a absolvição."
+  },
+  {
+   "i": 271,
+   "ok": "4/6",
+   "texto": "um projétil disparado de um guarda-chuva.",
+   "ouvido": "um projétio disparado de um guarda -chuva,"
+  },
+  {
+   "i": 282,
+   "ok": "12/19",
+   "texto": "Ela foi colocada na mesa do Senado americano em dezesseis de setembro de mil novecentos e setenta e cinco.",
+   "ouvido": "Ela foi colocada na mesa do Senado Americano em 16 de setembro de 1975."
+  }
+ ],
+ "pausa_mediana": 0.48
+}

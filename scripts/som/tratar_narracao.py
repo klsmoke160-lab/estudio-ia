@@ -65,7 +65,7 @@ if SO: sys.exit()
 limpo=N/"_limpo.wav"
 subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(bruto),"-af",
  "highpass=f=60","-c:a","pcm_s16le",str(limpo)],check=True)
-y,_=sf.read(str(limpo),dtype="float32"); y=y.reshape(-1)
+y,_=sf.read(str(limpo),dtype="float32"); y=y.reshape(-1); limpo.unlink(); bruto.unlink()   # libera disco cedo (cada wav de 20 min tem ~130 MB)
 # silêncio "vivo": ruído de sala muito baixo, para a pausa não soar como corte digital
 rng=np.random.default_rng(3)
 def sala(seg): return (rng.normal(0,1,int(seg*SR)).astype(np.float32))*10**(-72/20)
@@ -101,9 +101,10 @@ for k,f in enumerate(F):
 partes.append(sala(2.0)); total=t+2.0
 junto=N/"_junto.wav"; sf.write(str(junto),np.concatenate(partes),SR)
 final=N/"narracao_tratada.wav"
-subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(junto),"-af","loudnorm=I=-16:TP=-1.5:LRA=9","-ar",str(SR),"-c:a","pcm_s16le",str(final)],check=True)
+del y, partes
+subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(junto),"-af","loudnorm=I=-16:TP=-1.5:LRA=9","-ar",str(SR),"-c:a","pcm_s16le",str(final)],check=True); junto.unlink()
 subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(final),"-c:a","libmp3lame","-b:a","192k",str(N/"narracao_tratada.mp3")],check=True)
 json.dump(dict(intro=INTRO,total=round(total,3),voz="DarkPlanner (tratada)",frases=out),open(P/"audio"/"timeline_novo.json","w"),ensure_ascii=False,indent=1)
-for x in (bruto,limpo,junto): x.unlink()
+for x in (bruto,limpo,junto): x.unlink(missing_ok=True)
 g2=[out[k+1]["ini"]-out[k]["fim"] for k in range(len(out)-1)]
 print(f"pronto: {total/60:.2f} min | pausas agora: mediana {st.median(g2):.2f} s | alongadas: {sum(o['pausa']>0 for o in out)} de {len(out)}")

@@ -19,7 +19,7 @@ Mesmo do Challenger (o dono pediu "faz o vídeo" e foi dormir; segui o critério
 
 - [x] 1. Ideia e critério de pronto
 - [x] 2. Roteiro (`roteiro-completo.txt`) e versões para o DarkPlanner
-- [ ] 3. Narração (dono, DarkPlanner, 2 partes)
+- [x] 3. Narração (dono, DarkPlanner, 2 partes; a 1ª cortou no Neruda, emenda em 18:55,6; tratada: 23:31)
 - [ ] 4. Aprovação do áudio
 - [ ] 5. Documentos, fotos e filmes com licença (`docs/LISTA.md`)
 - [ ] 6. Capa por referência
