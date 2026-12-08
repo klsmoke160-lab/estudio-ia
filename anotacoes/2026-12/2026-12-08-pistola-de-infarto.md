@@ -10,7 +10,8 @@
 - **Projeto:** `04-projetos/2026-12-08-pistola-de-infarto/`, com o README (3 ganchos), o roteiro, as versões DarkPlanner (2 partes), `publicacao-youtube.md` (títulos, descrição com capítulos e créditos, tags), `docs/LISTA.md` (licenças) e `motor/plano.py`.
 - **Narração:** feita pelo dono no DarkPlanner. A parte 1 parou no meio do trecho do Neruda; a emenda com o resto ficou em 18:55,6. Tratada com `tratar_narracao.py`: 23:31.
 - **Capa:** `render/capa-P1.jpg` ("SEM DEIXAR / RASTRO", Colby recortado com rembg, as frases "a very serious weapon" e "Death in seconds" grifadas).
-- **Vídeo:** `render/pistola-de-infarto-v2.mp4`, a −16 LUFS.
+- **Vídeo:** `render/pistola-de-infarto-v2.mp4`, a −16 LUFS, e em 3 partes para o envio (`pistola-de-infarto-1de3.mp4` a `3de3`; o limite de envio é 400 MB por arquivo).
+- **Espaço:** a pedido do dono, apaguei os vídeos finais do Challenger (`challenger-cabine-v1.mp4` e `-720p`). Para refazer: `doc_motor.py 04-projetos/2026-12-07-challenger-cabine render`, depois `juntar`, `som` e `final`.
 
 ## Decisões
 
