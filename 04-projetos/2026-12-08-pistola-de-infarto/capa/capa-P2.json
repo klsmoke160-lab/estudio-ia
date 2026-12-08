@@ -1,0 +1,8 @@
+{"rosto": {"arq": "/home/user/mk/pist/recorte/colby.png", "altura": 860, "cx": 640, "base": 860, "corte_y": [0.0, 0.6], "contraste": 1.15},
+ "fundo": {"cor": [140, 8, 10]},
+ "polaroides": [
+  {"arq": "/home/user/mk/pist/img/senado-1975-baker-goldwater.jpg", "largura": 310, "pos": [-10, 425], "giro": -7},
+  {"arq": "/home/user/mk/pist/pdf/pg/p21.jpg", "caixa": [110, 583, 720, 690], "marcas": [[124, 590, 514, 631], [282, 645, 694, 686]], "largura": 360, "pos": [855, 70], "giro": 6},
+  {"arq": "/home/user/mk/pist/pdf/pg/p194.jpg", "caixa": [1200, 372, 1500, 445], "marcas": [[1264, 397, 1485, 428]], "largura": 320, "pos": [890, 470], "giro": -5}],
+ "linhas": [["100 METROS", "branco", 96], ["EM SILÊNCIO", "vermelho", 104]], "texto_xy": [40, 40],
+ "seta": [[610, 140], [880, 120], -0.25]}
