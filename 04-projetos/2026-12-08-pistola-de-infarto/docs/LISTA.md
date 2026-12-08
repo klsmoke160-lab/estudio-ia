@@ -30,6 +30,8 @@ Trechos grifados (página impressa): p. 1–2 (abertura de Church), p. 6–7 (co
 
 Markov e Litvinenko: os retratos do Wikipedia são de uso restrito ("fair use") e **não entram**; o vídeo mostra o documento e o filme nesses trechos.
 
+Sem foto nesta versão (o Wikimedia recusou o download por limite de pedidos, ou a licença não foi confirmada): Sidney Gottlieb, Carlos Lacerda, o portão de Fort Detrick e a fórmula da saxitoxina. Nesses trechos entram páginas do Senado ou filme de arquivo. A foto de JK foi baixada em 500 px (a versão grande seguiu bloqueada).
+
 ## Filmes
 
 Arquivo público dos EUA (Prelinger / Internet Archive), os mesmos do vídeo dos testes biológicos, em `/home/user/mk/bio/raw`: "What You Should Know About Biological Warfare" (Defesa Civil, 1951), "The Atom and Biological Science" (anos 1950) e "Bacteria: Friend and Foe" (1953).
