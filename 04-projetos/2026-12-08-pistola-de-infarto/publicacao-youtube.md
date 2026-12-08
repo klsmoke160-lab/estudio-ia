@@ -1,6 +1,6 @@
 # Pistola de infarto da CIA: publicação no YouTube
 
-> Data: 2026-12-08 · Tipo: projeto · Status: rascunho (os tempos dos capítulos saem depois da narração)
+> Data: 2026-12-08 · Tipo: projeto · Status: pronto para publicar
 
 **Resumo:** título, descrição, tags e capa do vídeo sobre a arma de dardos que a CIA mostrou ao Senado em 1975. Os títulos seguem o modelo dos títulos do Mistère que mais tiveram views ("Quando o Governo Encobriu…", "A CIA Encontrou…") e só prometem o que os documentos provam: a arma foi feita para matar sem deixar rastro, mas não há registro de uso.
 
@@ -20,8 +20,19 @@ Em 16 de setembro de 1975, o diretor da CIA colocou uma pistola em cima da mesa 
 Neste vídeo eu mostro o que os documentos das audiências do Comitê Church provam sobre a arma, o veneno e o programa secreto MKNAOMI, de onde veio o apelido "pistola de infarto" e o que é lenda. E olho uma a uma as mortes ligadas a ela: Bob Marley, Hugo Chávez, as suspeitas sobre JK, Jango e Lacerda, Pablo Neruda e Eduardo Frei Montalva, e os envenenamentos que deixaram prova de verdade.
 
 CAPÍTULOS
-(tempos depois da narração)
-Abertura · A sala do Senado · O cofre · A ordem de Nixon · A pistola · Fort Detrick · Foi usada? · Por que infarto · As mortes da internet · O Brasil de 1976 · Venenos na América do Sul · Venenos que deixaram prova · O que dá para afirmar
+0:00 Abertura
+1:32 A sala do Senado
+2:54 O cofre
+4:28 A ordem de Nixon
+6:22 A pistola
+8:09 Fort Detrick
+10:35 Foi usada?
+12:23 Por que "infarto"
+14:11 As mortes da internet
+16:02 O Brasil de 1976
+18:57 Venenos na América do Sul
+20:19 Venenos que deixaram prova
+21:53 O que dá para afirmar
 
 FONTES
 - Senado dos EUA, Comitê Church, "Hearings, Volume 1: Unauthorized Storage of Toxic Agents", 16 a 18/09/1975: archive.org/details/Church-Committee-Hearings-Volume1-Toxic-Agents
@@ -33,7 +44,8 @@ FONTES
 - Checagens sobre Bob Marley: Snopes e Channel 4 FactCheck
 
 IMAGENS
-Páginas originais das audiências do Senado dos EUA (domínio público), fotos oficiais do governo dos EUA e acervos com licença livre, citados na tela. Nenhuma imagem gerada por inteligência artificial.
+Páginas originais das audiências do Senado dos EUA (domínio público), fotos oficiais do governo dos EUA e acervos com licença livre, citados na tela. Filmes de arquivo público (Prelinger Archives). Nenhuma imagem gerada por inteligência artificial.
+Créditos: Patrice Lumumba, Harry Pot / Anefo, Nationaal Archief (CC BY 4.0) · Hugo Chávez, Roberto Stuckert Filho / PR (CC BY-SA 2.0) · Eduardo Frei Montalva, Gobierno de Chile (CC BY 3.0 CL) · Andrew Breitbart, Mark Taylor (CC BY 2.0) · Música: Mixkit.
 
 #CIA #ComitêChurch #Documentário #Rasura
 
@@ -43,4 +55,4 @@ pistola de infarto, heart attack gun, cia, comitê church, mknaomi, fort detrick
 
 ## Capa
 
-Padrão do rosto no centro (`06-metodo/capa.md`, `scripts/video/capa_rosto.py`). Ver a seção de capas no README depois de feitas.
+`render/capa-P1.jpg` (receita em `capa/capa-P1.json`): William Colby no centro, recortado da foto oficial (domínio público), fundo vermelho-escuro, "SEM DEIXAR / RASTRO" e dois recortes grifados das páginas do Senado: "It is a weapon, a very serious weapon" (p. 17) e "Death in seconds" (inventário, p. 192). Combina com o título principal.
