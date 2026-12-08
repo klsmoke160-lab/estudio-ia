@@ -118,20 +118,21 @@ CARDS = [("Morte em segundos.", "\"DEATH IN SECONDS\"", "amarelo"),
          ("Uma arma muito séria.", "\"A VERY SERIOUS WEAPON\"", "amarelo"),
          ("Não há registro de nenhum uso real.", "\"NO RECORD OF ANY ACTUAL USE\"", "amarelo")]
 
+def Fs(*ks): return [x for k in ks for x in F(k, [])]
 POOL = {
-    "ABERTURA": Dc("p17", "seria", "eletric") + LAB,
-    "A SALA DO SENADO": F("audiencia", Dc("abertura")) + Dc("evid", "ilegal") + PAPEL,
-    "O COFRE": Dc("inventario", "saxi", "cofre") + LAB + PLACA,
-    "A ORDEM DE NIXON": Dc("destroy", "quimico", "op") + PAPEL + INST,
-    "A PISTOLA": Dc("p17", "mira", "bateria", "cem", "percep") + PERIGO,
-    "FORT DETRICK": LAB + MICRO + INST + Dc("army", "bengala"),
-    "FOI USADA?": Dc("nouse", "experim") + PAPEL + GENTE,
-    "POR QUE INFARTO": MICRO + LAB + HOSP + Dc("morte"),
-    "AS MORTES DA INTERNET": PAPEL + GENTE + HOSP,
-    "O BRASIL DE 1976": CIDADE + GENTE + PAPEL,
-    "VENENOS NA AMÉRICA DO SUL": LAB + MICRO + PAPEL,
-    "VENENOS QUE DEIXARAM PROVA": CIDADE + LAB + PERIGO,
-    "O QUE DÁ PARA AFIRMAR": Dc("p17", "nouse", "inventario") + PAPEL,
+    "ABERTURA": Dc("p17", "seria", "eletric") + Fs("colby", "audiencia") + LAB,
+    "A SALA DO SENADO": Fs("audiencia", "church", "colby") + Dc("abertura", "evid", "ilegal") + PAPEL,
+    "O COFRE": Dc("inventario", "saxi", "cofre", "11g") + Fs("molecula", "colby") + LAB + PLACA,
+    "A ORDEM DE NIXON": Dc("destroy", "quimico", "op", "helms") + Fs("nixon", "helms_f") + PAPEL,
+    "A PISTOLA": Dc("p17", "mira", "bateria", "cem", "percep", "silencio") + Fs("colby", "church") + PERIGO,
+    "FORT DETRICK": Dc("army", "bengala", "platina", "semanas") + Fs("detrick", "gottlieb") + LAB + MICRO,
+    "FOI USADA?": Dc("nouse", "experim", "powers") + Fs("colby", "powers_f", "castro") + PAPEL,
+    "POR QUE INFARTO": Dc("morte", "coracao", "saxi") + Fs("molecula") + MICRO + HOSP,
+    "AS MORTES DA INTERNET": Fs("marley", "breitbart", "kilgallen", "chavez") + PAPEL + GENTE,
+    "O BRASIL DE 1976": Fs("jk", "jango", "lacerda") + CIDADE + GENTE + PAPEL,
+    "VENENOS NA AMÉRICA DO SUL": Fs("neruda", "frei") + LAB + MICRO + PAPEL,
+    "VENENOS QUE DEIXARAM PROVA": Dc("guarda", "bengala") + CIDADE + LAB + PERIGO,
+    "O QUE DÁ PARA AFIRMAR": Dc("p17", "nouse", "inventario", "seria") + Fs("colby") + PAPEL,
 }
 
 R = [
@@ -178,7 +179,7 @@ R = [
 ("Senseney disse que a CIA tinha encomendado", Dc("caes")), ("E Frank Church completou", Dc("caes")),
 # FOI USADA?
 ("Essa é a pergunta que todo mundo faz", PAPEL), ("O senador John Tower", F("tower", Dc("experim"))),
-("Colby respondeu: acho que apenas", Dc("experim", "nouse")), ("O relatório final do comitê foi na mesma", PAPEL),
+("acho que apenas em experimentos", Dc("experim", "nouse")), ("O relatório final do comitê foi na mesma", PAPEL),
 ("O único uso documentado", Dc("powers")), ("Em maio de mil novecentos e sessenta, o piloto", F("powers_f", Dc("powers"))),
 ("Em mil novecentos e sessenta, Sidney Gottlieb", F("gottlieb", LAB) + F("lumumba", PAPEL)),
 ("Contra Fidel Castro", F("castro", PAPEL)), ("Então o quadro que os documentos mostram", Dc("nouse")),

@@ -1,0 +1,6 @@
+{"rosto": {"arq": "/home/user/mk/pist/recorte/colby.png", "altura": 820, "cx": 640, "base": 820, "corte_y": [0.0, 0.62], "contraste": 1.1},
+ "fundo": {"cor": [130, 8, 10]},
+ "polaroides": [
+  {"arq": "/home/user/mk/pist/pdf/pg/p21.jpg", "caixa": [100, 1195, 790, 1310], "marcas": [[279, 1261, 769, 1303]], "largura": 340, "pos": [-10, 480], "giro": -7},
+  {"arq": "/home/user/mk/pist/pdf/pg/p194.jpg", "caixa": [1180, 330, 1560, 470], "marcas": [[1268, 399, 1481, 426]], "largura": 360, "pos": [905, 400], "giro": 8}],
+ "linhas": [["SEM DEIXAR", "branco", 92], ["RASTRO", "vermelho", 118]], "texto_xy": [40, 40]}
