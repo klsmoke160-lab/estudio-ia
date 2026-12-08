@@ -25,6 +25,8 @@
 - **Disco cheio:** apaguei `/home/user/mk/raw2` (1,7 GB, filmes do MKULTRA que podem ser baixados de novo; eram usados também por mkultra-v3, biblia-do-diabo e mascaras-de-chumbo) e os caches do huggingface e do supertonic3 (baixam de novo sozinhos). O `tratar_narracao.py` agora apaga os arquivos intermediários assim que deixa de precisar deles.
 - **`doc_motor.py`:** um plano de 0,25 s gerava um arquivo menor que 3000 bytes, e o `juntar` o tratava como faltando. O limite caiu para 1000 bytes.
 
+- **Limpeza pedida pelo dono:** apaguei todos os vídeos renderizados de `04-projetos/` (os finais, as versões de envio, os shorts e as cenas soltas de todos os projetos, inclusive a pistola), cerca de 9 GB. Ficaram as referências (`03-referencias/`), a biblioteca, os roteiros, as capas, as narrações e os planos. Cada vídeo pode ser refeito com o `doc_motor.py` (`render`, `juntar`, `som`, `final`), desde que o material bruto em `/home/user/mk/` continue lá.
+
 ## Para a próxima vez
 
 - O Wikimedia devolveu 429 (limite de pedidos) por horas. O que funcionou foi baixar o arquivo direto de `upload.wikimedia.org`, um por vez, com pausas. Quando o original seguia bloqueado, a miniatura em outro tamanho (`/thumb/.../500px-...`) passou.
