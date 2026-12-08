@@ -24,7 +24,7 @@ Mesmo do Challenger (o dono pediu "faz o vídeo" e foi dormir; segui o critério
 - [x] 5. Documentos, fotos e filmes com licença (`docs/LISTA.md`)
 - [x] 6. Capa por referência (`render/capa-P1.jpg`)
 - [x] 7. Trilha e sound design
-- [x] 8. Montagem (`render/pistola-de-infarto-v2.mp4`)
+- [x] 8. Montagem (`render/pistola-de-infarto.mp4`)
 - [ ] 9. Revisão e entrega
 - [x] 10. Aprendizados registrados
 
