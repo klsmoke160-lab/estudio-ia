@@ -2,7 +2,7 @@
 
 > Data: 2026-12-08 · Tipo: projeto · Status: roteiro pronto; aguardando a narração do dono no DarkPlanner
 
-**Resumo:** documentário longo do Rasura sobre a pistola de dardos que a CIA mostrou no Senado americano em 16/09/1975 (Comitê Church), o veneno guardado contra a ordem de Nixon e as mortes que a internet atribuiu à arma, incluindo as suspeitas sobre JK, Jango e Lacerda (Frente Ampla), Neruda e Frei Montalva. O roteiro tem 3.701 palavras e 13 capítulos, cerca de 23 min na voz do DarkPlanner. Regra do vídeo: separar o que os documentos provam do que é lenda.
+**Resumo:** documentário longo do Rasura sobre a pistola de dardos que a CIA mostrou no Senado americano em 16/09/1975 (Comitê Church), o veneno guardado contra a ordem de Nixon e as mortes que a internet atribuiu à arma, incluindo as suspeitas sobre JK, Jango e Lacerda (Frente Ampla), Neruda e Frei Montalva. O roteiro tem 3.829 palavras e 13 capítulos, cerca de 23 min na voz do DarkPlanner. Regra do vídeo: separar o que os documentos provam do que é lenda.
 
 Pesquisa: [03-referencias/analises/2026-12-08-pistola-de-infarto-cia.md](../../03-referencias/analises/2026-12-08-pistola-de-infarto-cia.md) e [2026-12-08-outras-vitimas-envenenamento.md](../../03-referencias/analises/2026-12-08-outras-vitimas-envenenamento.md). Notas completas em `research_notes/Pistola de infarto da CIA/`.
 

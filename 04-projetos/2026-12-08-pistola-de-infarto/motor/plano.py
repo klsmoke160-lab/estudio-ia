@@ -47,6 +47,8 @@ D = {
     "helms": v(104, c("helms")), "terco": v(143, c("terco")), "55k": v(144, c("55k")),
     "army": v(164, c("army")), "bengala": v(171, c("bengala")), "guarda": v(171, c("guarda")),
     "matar": v(178, c("matar")), "vietna": v(178, c("vietna")), "caes": v(180, c("caes")),
+    "platina": v(165, [[586, 181, 980, 206], [103, 210, 384, 235]]), "colou": v(164, [[517, 1573, 979, 1598]]),
+    "humano": v(173, [[333, 1249, 900, 1274]]), "semanas": v(173, [[322, 1360, 577, 1388]]),
     "saxi": v(194, c("saxi")), "morte": v(194, c("morte")), "inventario": v(194, None, (0.5, 0.3, 0.95)),
 }
 
@@ -170,7 +172,9 @@ R = [
 # FORT DETRICK
 ("A pistola não foi inventada", F("detrick", LAB)), ("Dentro de Fort Detrick existia", INST), ("MKNAOMI era o irmão", F("gottlieb", MICRO)),
 ("No terceiro dia de audiência, depôs", PAPEL), ("Ele contou que a CIA aparecia", Dc("army")),
-("Senseney confirmou que o dardo", Dc("bengala", "guarda")), ("Sobre a versão do Exército", Dc("matar", "vietna")),
+("Senseney confirmou que o dardo", Dc("bengala", "guarda")), ("Ele também explicou como o dardo", Dc("colou")), ("A solução, segundo Senseney", Dc("platina")),
+("E tem um detalhe que ficou registrado", Dc("semanas")), ("Um senador quis saber se aquilo", Dc("humano")),
+("Sobre a versão do Exército", Dc("matar", "vietna")),
 ("Senseney disse que a CIA tinha encomendado", Dc("caes")), ("E Frank Church completou", Dc("caes")),
 # FOI USADA?
 ("Essa é a pergunta que todo mundo faz", PAPEL), ("O senador John Tower", F("tower", Dc("experim"))),
