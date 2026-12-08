@@ -11,6 +11,11 @@
 - **Da próxima vez:**
 -->
 
+## 2026-12-08 — rosto de pessoa só por regra de frase
+- **Projeto:** 04-projetos/2026-12-08-pistola-de-infarto
+- **O que aconteceu:** no `doc_motor`, as fotos de pessoas estavam no POOL do capítulo, que é sorteado. Na v1 apareceu Colby quando a narração falava de Lumumba, JK no ataque cardíaco de Jango e Kilgallen na história de Marley. Para quem assiste, isso diz que a pessoa errada é a da história.
+- **Da próxima vez:** no POOL, só documentos, filmes e fotos sem rosto conhecido. O rosto entra por uma regra `R` na frase que fala da pessoa. Depois do `edl`, liste as cenas com rosto e a legenda de cada uma e confira antes de renderizar.
+
 ## 2026-11-17: fundo sintético soa como zumbido
 
 - O "fundo" do `doc_motor.py` (dois senos graves de 55 e 82,5 Hz mais ruído marrom) soa como um ronco contínuo no fone. O dono reclamou de "som de fundo ruim".

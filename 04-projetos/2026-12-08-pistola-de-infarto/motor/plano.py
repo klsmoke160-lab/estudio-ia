@@ -119,20 +119,20 @@ CARDS = [("Morte em segundos.", "\"DEATH IN SECONDS\"", "amarelo"),
          ("Não há registro de nenhum uso real.", "\"NO RECORD OF ANY ACTUAL USE\"", "amarelo")]
 
 def Fs(*ks): return [x for k in ks for x in F(k, [])]
-POOL = {
-    "ABERTURA": Dc("p17", "seria", "eletric") + Fs("colby", "audiencia") + LAB,
-    "A SALA DO SENADO": Fs("audiencia", "church", "colby") + Dc("abertura", "evid", "ilegal") + PAPEL,
-    "O COFRE": Dc("inventario", "saxi", "cofre", "11g") + Fs("molecula", "colby") + LAB + PLACA,
-    "A ORDEM DE NIXON": Dc("destroy", "quimico", "op", "helms") + Fs("nixon", "helms_f") + PAPEL,
-    "A PISTOLA": Dc("p17", "mira", "bateria", "cem", "percep", "silencio") + Fs("colby", "church") + PERIGO,
-    "FORT DETRICK": Dc("army", "bengala", "platina", "semanas") + Fs("detrick", "gottlieb") + LAB + MICRO,
-    "FOI USADA?": Dc("nouse", "experim", "powers") + Fs("colby", "powers_f", "castro") + PAPEL,
-    "POR QUE INFARTO": Dc("morte", "coracao", "saxi") + Fs("molecula") + MICRO + HOSP,
-    "AS MORTES DA INTERNET": Fs("marley", "breitbart", "kilgallen", "chavez") + PAPEL + GENTE,
-    "O BRASIL DE 1976": Fs("jk", "jango", "lacerda") + CIDADE + GENTE + PAPEL,
-    "VENENOS NA AMÉRICA DO SUL": Fs("neruda", "frei") + LAB + MICRO + PAPEL,
+POOL = {   # rostos de pessoas só entram por regra (frase que fala da pessoa); aqui só documentos, filmes e fotos sem rosto
+    "ABERTURA": Dc("p17", "seria", "eletric") + Fs("audiencia") + LAB,
+    "A SALA DO SENADO": Fs("audiencia") + Dc("abertura", "evid", "ilegal") + PAPEL,
+    "O COFRE": Dc("inventario", "saxi", "cofre", "11g") + LAB + PLACA,
+    "A ORDEM DE NIXON": Dc("destroy", "quimico", "op", "helms") + PAPEL + INST,
+    "A PISTOLA": Dc("p17", "mira", "bateria", "cem", "percep", "silencio") + PERIGO,
+    "FORT DETRICK": Dc("army", "bengala", "platina", "semanas") + LAB + MICRO,
+    "FOI USADA?": Dc("nouse", "experim", "powers") + PAPEL + LAB,
+    "POR QUE INFARTO": Dc("morte", "coracao", "saxi") + MICRO + HOSP,
+    "AS MORTES DA INTERNET": PAPEL + GENTE + HOSP,
+    "O BRASIL DE 1976": CIDADE + GENTE + PAPEL,
+    "VENENOS NA AMÉRICA DO SUL": LAB + MICRO + PAPEL,
     "VENENOS QUE DEIXARAM PROVA": Dc("guarda", "bengala") + CIDADE + LAB + PERIGO,
-    "O QUE DÁ PARA AFIRMAR": Dc("p17", "nouse", "inventario", "seria") + Fs("colby") + PAPEL,
+    "O QUE DÁ PARA AFIRMAR": Dc("p17", "nouse", "inventario", "seria") + PAPEL,
 }
 
 R = [
@@ -202,4 +202,15 @@ R = [
 # O QUE DÁ PARA AFIRMAR
 ("A pistola existiu.", Dc("p17")), ("O veneno existiu.", Dc("inventario")), ("Mas o diretor da CIA disse ao Senado", Dc("nouse")),
 ("O que torna essa história assustadora", Dc("seria")),
+# rostos colados na frase que fala da pessoa
+("A imprensa passou a chamar o grupo", F("church", PAPEL)),
+("Gordon respondeu com duas palavras", Dc("op")),
+("O alvo era o primeiro-ministro Patrice Lumumba", F("lumumba", PAPEL)), ("Lumumba foi preso e fuzilado", F("lumumba", PAPEL)),
+("Castro morreu de velhice", F("castro", PAPEL)),
+("Marley morreu em mil novecentos e oitenta", F("marley", PAPEL)), ("O legista de Los Angeles", F("breitbart", HOSP)),
+("Chávez morreu em dois mil e treze", F("chavez", PAPEL)),
+("Em vinte e dois de agosto de", F("jk", CIDADE)), ("A causa oficial foi um ataque cardíaco", F("jango", GENTE)),
+("suspeita sobre Jango", F("jango", GENTE)), ("Até hoje não há sentença", F("neruda", PAPEL)),
+("Ela foi derrubada", F("frei", PAPEL)), ("Mas o suspeito que os documentos apontam", F("jango", PAPEL)),
+
 ]

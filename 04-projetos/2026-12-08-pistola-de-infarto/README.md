@@ -20,13 +20,13 @@ Mesmo do Challenger (o dono pediu "faz o vídeo" e foi dormir; segui o critério
 - [x] 1. Ideia e critério de pronto
 - [x] 2. Roteiro (`roteiro-completo.txt`) e versões para o DarkPlanner
 - [x] 3. Narração (dono, DarkPlanner, 2 partes; a 1ª cortou no Neruda, emenda em 18:55,6; tratada: 23:31)
-- [ ] 4. Aprovação do áudio
-- [ ] 5. Documentos, fotos e filmes com licença (`docs/LISTA.md`)
-- [ ] 6. Capa por referência
-- [ ] 7. Trilha e sound design
-- [ ] 8. Montagem
+- [x] 4. Aprovação do áudio (dono mandou os dois áudios e disse "Continua")
+- [x] 5. Documentos, fotos e filmes com licença (`docs/LISTA.md`)
+- [x] 6. Capa por referência (`render/capa-P1.jpg`)
+- [x] 7. Trilha e sound design
+- [x] 8. Montagem (`render/pistola-de-infarto-v2.mp4`)
 - [ ] 9. Revisão e entrega
-- [ ] 10. Aprendizados registrados
+- [x] 10. Aprendizados registrados
 
 ## Gancho (regra em `06-metodo/ganchos.md`)
 

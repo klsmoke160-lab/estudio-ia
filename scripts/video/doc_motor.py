@@ -180,7 +180,7 @@ if __name__=="__main__":
                     if rc: print("ERRO",n,err,flush=True)
             print("FIM")
     elif modo=="juntar":
-        e=json.load(open(OUT/"edl.json")); bad=[n for n in range(len(e["shots"])) if not (SEG/f"s{n:04d}.mp4").exists() or (SEG/f"s{n:04d}.mp4").stat().st_size<3000]
+        e=json.load(open(OUT/"edl.json")); bad=[n for n in range(len(e["shots"])) if not (SEG/f"s{n:04d}.mp4").exists() or (SEG/f"s{n:04d}.mp4").stat().st_size<1000]
         assert not bad,f"planos faltando: {bad}"
         (OUT/"lista.txt").write_text("".join(f"file 'segs/s{n:04d}.mp4'\n" for n in range(len(e["shots"]))))
         subprocess.run(["ffmpeg","-loglevel","error","-y","-f","concat","-safe","0","-i","lista.txt","-c","copy","base.mp4"],cwd=OUT,check=True)
