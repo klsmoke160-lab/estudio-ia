@@ -1,6 +1,6 @@
 # Vídeo novo: a pistola de infarto da CIA
 
-> Data: 2026-12-08 · Tipo: anotação · Status: v2 montada; aguardando o dono assistir
+> Data: 2026-12-08 · Tipo: anotação · Status: v2 entregue; aguardando o dono assistir
 
 **Resumo:** o dono pediu um vídeo sobre a "pistola de infarto" da CIA e suas teorias da conspiração, com pesquisa profunda e outras possíveis vítimas além de Jango. O vídeo tem 23:31, 13 capítulos, e se apoia nas páginas originais das audiências do Comitê Church (setembro de 1975). A capa segue o padrão do rosto no centro, com William Colby.
 
