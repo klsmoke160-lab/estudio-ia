@@ -40,3 +40,11 @@ Menos vistos (de 39 mil a 150 mil): mais texto, capa toda vermelha sem rosto ou 
 - **Selos de agências: não usar.** O selo da CIA é do governo, mas a lei dos EUA (50 U.S.C. 403m) proíbe usá-lo de forma que sugira aval da agência. No lugar dele vai o **documento real com marca-texto amarelo**, que é o diferencial do Rasura e cumpre o papel de prova.
 - Nada de imagem de IA: o rosto é foto real, com fonte e licença anotadas no projeto.
 - Primeira aplicação: capas `capa-M1` ("A CIA / MENTIU", Oswald e o "No." de Angleton) e `capa-M2` ("ELE / EXISTIA", Kennedy e o memorando com o nome falso "Howard Mark GEBLER") do vídeo do JFK.
+
+## Foi feito à mão? (conferido em 09/12, pelos prints 1 a 4)
+
+Sem os arquivos originais não dá para ter certeza. Pelo que se vê:
+
+- **Montagem à mão com fotos e selos reais (a maioria, e os maiores sucessos):** Epstein com o documento datilografado com tarjas, o general com tarja ("MUITO PIOR QUE EPSTEIN"), o rosto entre os selos da NASA e da CIA, Snowden com a bandeira e os selos, as duas fotos P&B de "SEITA", o selo do MKULTRA sobre a bandeira, Columbine, o político com o pentagrama, Bin Laden ("ELE É UM ELEFANTE"), John Norman e o "MAIOR JACK DA HISTÓRIA". Texto em serifa, setas desenhadas e tarjas são feitos à mão.
+- **Com cara de IA ou 3D:** o ídolo com chifres ao lado do Epstein, o soldado de "A CIA Encontrou um Fantasma no Brasil" (parece pintura), o cubo preto com o anel de "SATURNO", os icebergs vermelhos, a caveira com um computador no lugar do cérebro e o globo nas mãos de "BlackRock". Podem ser banco de imagens ou render 3D, mas o acabamento liso é típico de IA.
+- **Diferença para o Acervo R:** no Mistère, a imagem central dos maiores sucessos é quase sempre uma foto real de pessoa ou documento. A IA fica nos elementos de fundo e nos icebergs. No Acervo R, a IA aparece no centro de várias capas (`2026-12-09-acervo-r-capas-e-titulos.md`).
