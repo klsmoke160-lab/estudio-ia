@@ -28,3 +28,7 @@
   - ler a licença no HTML da página do arquivo.
 - **Correções na revisão:** dois letreiros saíam da tela ("WEAVING SPIDERS COME NOT HERE" foi para duas linhas e "SEM IMPRENSA · SEM MULHERES · SEM REGISTRO" virou "SEM REGISTRO"). O Moloch saiu da lista geral do capítulo, porque aparecia durante o caso Bonacci.
 - **Capa P1:** Nixon no centro, uma coruja real e a cerimônia de 1907, com o texto "O QUE ELES QUEIMAM?".
+
+## Áudio original sem tratamento
+
+O dono pediu o áudio "original não tratado". O `doc_motor.py som` ganhou a opção `voz_original=True` no ESTILO: a voz vem de `narracao/voz_original.wav`, que junta as duas partes do DarkPlanner exatamente como chegaram (só com 1,5 s de silêncio no começo e entre elas, e reamostrada para 48 kHz), e a mixagem final não leva ganho, normalização nem limitador. A trilha e os efeitos continuam por baixo, nos mesmos níveis de antes. Resultado: −20,9 LUFS, pico −0,5 dB, sincronia conferida (0 ms de desvio em 4 pontos). A cópia de envio só trocou o áudio (vídeo copiado, AAC 256k).
