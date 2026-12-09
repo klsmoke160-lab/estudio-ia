@@ -6,9 +6,14 @@
 
 ## Título
 
-**Escolhido:** O Ritual Secreto Que os Homens Mais Poderosos dos EUA Fazem na Floresta
+**Escolhido:** Seita ou Clube? O Ritual Secreto dos Homens Mais Poderosos dos EUA
+
+"Seita" entra como pergunta ou entre aspas, porque o vídeo mostra um clube privado com um ritual teatral e não prova que seja uma seita; o capítulo final responde à pergunta.
 
 Opções:
+- A "Seita" Secreta dos Homens Mais Poderosos dos EUA
+- a SEITA da floresta onde os PRESIDENTES americanos se reúnem? (formato Acervo R)
+- O Ritual Secreto Que os Homens Mais Poderosos dos EUA Fazem na Floresta (o anterior)
 - Bohemian Grove: o Que os Presidentes Fazem na Floresta Onde Mulheres Não Entram
 - o ritual SECRETO dos homens mais PODEROSOS da América
 - A Floresta Secreta Que Recebeu Nixon, Reagan e Eisenhower
