@@ -1,0 +1,4 @@
+{"imagem": "/home/user/mk/grove/capa/coruja_frente.png", "foco": [0.37, 0.36], "zoom": 1.3, "cor": "pb",
+ "linhas": [["O QUE ELES", "creme"], ["QUEIMAM?", "vermelho"]],
+ "recorte": {"arq": "/home/user/mk/grove/livros/pg/p-129.jpg", "caixa": [270, 1445, 1478, 1578], "marcas": [[1376, 1460, 1468, 1502], [280, 1524, 956, 1568]], "largura": 580, "giro": -2.5},
+ "carimbo": "LIVRO, 1908"}

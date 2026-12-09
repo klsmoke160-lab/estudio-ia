@@ -15,7 +15,9 @@ Opções:
 
 ## Capa
 
-- `render/capa-P1.jpg`: o caminho do Mistère, com Nixon recortado no centro sobre fundo vermelho-escuro. À esquerda, uma coruja real (filme *Birds of Prey*, 1938); à direita, a foto da Cremation of Care de 1907 (domínio público). Texto: "O QUE ELES / QUEIMAM?".
+- **Principal (pedido do dono, no modelo da capa do JFK):** `render/capa-J1.jpg`. Uma coruja real à direita, sobre fundo preto (quadro do filme *Birds of Prey*, 1938, Prelinger, domínio público). À esquerda, o texto "ELES INVOCAM / A CORUJA" e o recorte do livro do clube de 1908 (Garnett, *The Bohemian Jinks*, p. 75), com "The Bohemians invoke the Owl" grifado e o carimbo "LIVRO, 1908". A frase da capa é a do próprio livro.
+- **Teste:** `render/capa-J2.jpg`, igual, com o texto "O QUE ELES / QUEIMAM?".
+- Anterior (reserva): `render/capa-P1.jpg`: o caminho do Mistère, com Nixon recortado no centro sobre fundo vermelho-escuro. À esquerda, uma coruja real (filme *Birds of Prey*, 1938); à direita, a foto da Cremation of Care de 1907 (domínio público). Texto: "O QUE ELES / QUEIMAM?".
 - O vídeo responde à pergunta da capa: queimam uma efígie chamada "Care", e o livro do próprio clube, de 1908, chama a figura de "the body of Care".
 
 ## Descrição

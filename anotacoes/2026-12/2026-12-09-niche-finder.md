@@ -32,3 +32,7 @@
 ## Áudio original sem tratamento
 
 O dono pediu o áudio "original não tratado". O `doc_motor.py som` ganhou a opção `voz_original=True` no ESTILO: a voz vem de `narracao/voz_original.wav`, que junta as duas partes do DarkPlanner exatamente como chegaram (só com 1,5 s de silêncio no começo e entre elas, e reamostrada para 48 kHz), e a mixagem final não leva ganho, normalização nem limitador. A trilha e os efeitos continuam por baixo, nos mesmos níveis de antes. Resultado: −20,9 LUFS, pico −0,5 dB, sincronia conferida (0 ms de desvio em 4 pontos). A cópia de envio só trocou o áudio (vídeo copiado, AAC 256k).
+
+## Capa nova do Bohemian Grove
+
+O dono pediu a coruja como imagem principal, sobre fundo preto ou no lugar do ritual, e depois "olha a capa do JJ, quero igual quase". Li o pedido como a capa do JFK (`capa-A`: texto grande à esquerda, foto à direita sobre preto, recorte de documento grifado e carimbo) e montei com o `capa_doc.py`. A coruja é um quadro de *Birds of Prey* (1938, 4:35), porque o recorte automático com o rembg falhou nesse filme. O documento é a p. 75 do livro de 1908, com "The Bohemians invoke the Owl" grifado. Ficaram duas versões: `capa-J1` ("ELES INVOCAM / A CORUJA"), a principal, e `capa-J2` ("O QUE ELES / QUEIMAM?").

@@ -22,7 +22,7 @@ Pesquisa: [03-referencias/analises/2026-12-09-bohemian-grove.md](../../03-refere
 - [x] 3. Narração (dono, DarkPlanner, 2 partes completas: 8:05 + 9:01; tratada: 17:19, 92% das palavras reconhecidas; o resto é número escrito por extenso)
 - [x] 4. Aprovação do áudio (o dono achou o tratado pior: "usa o original mesmo"; vale o áudio do DarkPlanner sem filtro, `tratar_narracao.py --original`; depois pediu sem tratamento nenhum: `voz_original=True` no ESTILO usa `narracao/voz_original.wav`, as duas partes como vieram, e o `som` não mexe no volume nem passa limitador: −20,9 LUFS, pico −0,5 dB)
 - [x] 5. Documentos, fotos e filmes com licença (`docs/LISTA.md`)
-- [x] 6. Capa por referência
+- [x] 6. Capa por referência (principal `render/capa-J1.jpg`, no modelo da capa do JFK, com a coruja sobre fundo preto; teste `capa-J2.jpg`)
 - [x] 7. Trilha e sound design
 - [x] 8. Montagem (`render/bohemian-grove.mp4`, 17:11, −16 LUFS; cópia de envio `bohemian-grove-envio.mp4`)
 - [x] 9. Revisão e entrega
