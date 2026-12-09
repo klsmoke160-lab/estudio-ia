@@ -36,3 +36,7 @@ O dono pediu o áudio "original não tratado". O `doc_motor.py som` ganhou a op�
 ## Capa nova do Bohemian Grove
 
 O dono pediu a coruja como imagem principal, sobre fundo preto ou no lugar do ritual, e depois "olha a capa do JJ, quero igual quase". Li o pedido como a capa do JFK (`capa-A`: texto grande à esquerda, foto à direita sobre preto, recorte de documento grifado e carimbo) e montei com o `capa_doc.py`. A coruja é um quadro de *Birds of Prey* (1938, 4:35), porque o recorte automático com o rembg falhou nesse filme. O documento é a p. 75 do livro de 1908, com "The Bohemians invoke the Owl" grifado. Ficaram duas versões: `capa-J1` ("ELES INVOCAM / A CORUJA"), a principal, e `capa-J2` ("O QUE ELES / QUEIMAM?").
+
+## Niche finder de seitas para achar temas
+
+O dono pediu o niche finder para o título e depois para achar temas. Rodei 19 termos de seita e sociedade secreta em 5 idiomas, com corte de 60 dias. Os 6 canais novos que passaram e os vídeos que fizeram 3 vezes ou mais a mediana dos 141 canais conferidos estão em `03-referencias/analises/2026-12-09-niche-finder-seitas-temas.md`. O que rende é seita com caso fechado e tragédia (Jonestown, 5 mi; Templo Solar, 493x) e sociedade secreta com documento (os papéis dos Illuminati, os Rosacruzes). Sugeri 5 temas.
