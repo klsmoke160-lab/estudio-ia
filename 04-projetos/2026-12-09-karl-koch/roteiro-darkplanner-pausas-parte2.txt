@@ -1,0 +1,62 @@
+A conexão vinha de longe. <break time="0.5s"/> Os pacotes demoravam demais para ser de alguém de Berkeley. <break time="0.5s"/> O invasor usava comandos que os americanos não usavam. <break time="0.5s"/> E às vezes escolhia senhas em alemão. <break time="0.5s"/>
+O rastro passou por uma rede comercial, chegou a universidades alemãs em Bremen e em Karlsruhe, e terminou num modem público de outra cidade alemã. <break time="0.5s"/>
+Mas o invasor entrava e saía rápido. <break time="0.5s"/> Não dava tempo de rastrear a ligação até a casa dele. <break time="0.5s"/>
+Foi aí que Stoll criou uma isca. <break time="0.5s"/>
+Ele escreveu arquivos falsos. <break time="0.8s"/> Memorandos sobre computadores que apoiariam o programa SDI, cheios de jargão do governo. <break time="0.5s"/> Tudo inventado. <break time="0.8s"/> Junto, uma lista de endereços e cartas de uma secretária que não existia, oferecendo mais documentos pelo correio. <break time="0.5s"/>
+O invasor achou os arquivos. <break time="0.5s"/> E passou mais de uma hora lendo. <break time="0.5s"/>
+Foi o tempo que os técnicos alemães precisavam. <break time="0.5s"/> A ligação foi rastreada até Hannover. <break time="0.5s"/> Até o telefone de Markus Hess. <break time="0.5s"/>
+Stoll conta que comemorou com milk-shake de morango. <break time="0.5s"/>
+Mas a comemoração foi cedo demais. <break time="0.5s"/> Meses depois, chegou ao laboratório uma carta enviada de dentro dos Estados Unidos. <break time="0.5s"/> Endereçada à secretária que não existia. <break time="0.5s"/> A pessoa pedia para entrar na lista do falso projeto SDI. <break time="0.5s"/>
+A informação tinha saído de um computador em Berkeley, passado por um hacker na Alemanha e chegado a alguém nos Estados Unidos que queria documentos secretos. <break time="0.5s"/>
+Para Stoll, aquilo só tinha um nome: espionagem. <break time="0.5s"/>
+<break time="1.5s"/>
+Enquanto Stoll caçava Markus Hess, Karl Koch estava afundando. <break time="0.5s"/>
+Em abril de mil novecentos e oitenta e seis aconteceu o acidente nuclear de Chernobil. <break time="0.5s"/> Segundo o relato que virou livro na Alemanha, Karl, já viciado, chegou a achar que o desastre tinha relação com um computador de usina em que ele tinha entrado. <break time="0.5s"/>
+Em fevereiro de mil novecentos e oitenta e sete, ele interrompeu uma viagem à Espanha e se internou numa clínica psiquiátrica em Aachen para tratar a dependência. <break time="0.5s"/> Ficou três meses. <break time="0.8s"/>
+Em junho daquele ano, a polícia alemã revistou o apartamento de Markus Hess. <break time="0.5s"/> Não houve prisão. <break time="0.8s"/> O rastreamento do telefone não tinha autorização da Justiça, e o caso foi arquivado. <break time="0.5s"/>
+Em mil novecentos e oitenta e oito, Karl estava sem dinheiro. <break time="0.5s"/> Procurou repórteres de uma emissora de televisão alemã e ofereceu uma demonstração: entraria ao vivo no computador de um centro de pesquisa nuclear. <break time="0.5s"/> O preço era dez mil marcos. <break time="0.5s"/>
+A notícia chegou à polícia. <break time="0.5s"/> E Karl percebeu que estava cercado. <break time="0.5s"/>
+Na Alemanha Ocidental existia uma anistia para espiões que se entregassem e contassem tudo. <break time="0.5s"/> Em julho de mil novecentos e oitenta e oito, Karl foi ao serviço de inteligência interno do país e se entregou. <break time="0.5s"/> Outro hacker do grupo, Hans Heinrich Hübner, conhecido como Pengo, fez o mesmo. <break time="0.5s"/>
+Foi o depoimento dos dois que revelou a ligação com o KGB. <break time="0.5s"/>
+Karl passou meses sendo interrogado. <break time="0.5s"/> Primeiro pelo serviço de inteligência. <break time="0.5s"/> Depois pela polícia federal. <break time="0.8s"/> Segundo uma revista alemã de tecnologia, em parte desse tempo ele estava sob medicação forte. <break time="0.5s"/>
+<break time="1.5s"/>
+Dois de março de mil novecentos e oitenta e nove. <break time="0.5s"/> A polícia fez buscas em Hannover, Hamburgo e Berlim Ocidental e prendeu Markus Hess, Dirk Brezinski e Peter Carl. <break time="0.5s"/>
+Na mesma noite, a televisão alemã exibiu um programa especial. <break time="0.5s"/> Chamou o caso de o maior escândalo de espionagem desde Guillaume, o espião da Alemanha Oriental que tinha trabalhado dentro do gabinete do chanceler Willy Brandt. <break time="0.5s"/>
+As notícias falavam em invasões à NASA, ao laboratório nuclear de Los Alamos e ao Pentágono. <break time="0.5s"/>
+Quatro dias depois, a revista Der Spiegel publicou os nomes. <break time="0.5s"/> Entre eles, o de Karl Koch, vinte e três anos, de Hannover. <break time="0.5s"/>
+Karl não estava preso. <break time="0.8s"/> Ele era a testemunha. <break time="0.8s"/> A promessa era de que não seria processado. <break time="0.5s"/>
+Mas agora todo mundo sabia quem ele era. <break time="0.5s"/>
+<break time="1.5s"/>
+Nos últimos meses de vida, Karl trabalhava como motorista na sede estadual de um partido político, a União Democrata Cristã, em Hannover. <break time="0.5s"/>
+No dia vinte e três de maio de mil novecentos e oitenta e nove, ele saiu do trabalho no carro para almoçar. <break time="0.5s"/>
+Não voltou. <break time="0.8s"/>
+No fim da tarde, o empregador avisou a polícia. <break time="0.5s"/>
+Uma semana depois, num bosque perto do vilarejo de Ohof, entre Hannover e Gifhorn, a polícia encontrou o carro. <break time="0.5s"/> E, perto dele, o corpo carbonizado de Karl Koch. <break time="0.5s"/>
+Os relatos da época dizem que ele foi queimado com gasolina. <break time="0.5s"/> Não havia carta de despedida. <break time="0.5s"/>
+A conclusão oficial foi suicídio. <break time="0.5s"/> Ele teria ateado fogo ao próprio corpo. <break time="0.5s"/>
+Para os investigadores, a explicação estava na vida dele. <break time="0.5s"/> Anos de drogas. <break time="0.8s"/> Internações. <break time="0.8s"/> Meses de interrogatório. <break time="0.8s"/> E a obsessão de que estava sendo perseguido. <break time="0.5s"/>
+Uma publicação de hackers da época resumiu o que a imprensa alemã dizia: que Karl achava que os Illuminati o vigiavam o tempo todo e queriam matá-lo. <break time="0.5s"/> E que a polícia admitia haver algumas circunstâncias que permitiam outras teorias. <break time="0.5s"/> Quais eram, ninguém disse. <break time="0.8s"/>
+<break time="1.5s"/>
+É aqui que a história vira lenda. <break time="0.5s"/>
+Karl nasceu em mil novecentos e sessenta e cinco. <break time="0.5s"/> Morreu com vinte e três anos. <break time="0.5s"/> Sumiu no dia vinte e três. <break time="0.5s"/> No livro que ele ganhou aos catorze anos, o vinte e três aparece o tempo todo, ligado a mortes e a coincidências. <break time="0.5s"/>
+Semanas depois, a Der Spiegel publicou uma reportagem com um título tirado desse universo: todos os grandes anarquistas morreram no dia vinte e três. <break time="0.5s"/>
+Na internet circulam detalhes que ninguém conseguiu confirmar com documento. <break time="0.5s"/> Que os sapatos dele não estavam no corpo. <break time="0.5s"/> Que o fogo queimou só um círculo pequeno de grama, mesmo com o mato seco em volta. <break time="0.5s"/>
+E as perguntas continuam as mesmas há mais de trinta anos. <break time="0.5s"/>
+Por que a principal testemunha do caso morreu justamente quando o processo começava? <break time="0.5s"/>
+Quem ganharia com o silêncio dele? <break time="0.5s"/>
+Os que defendem o assassinato apontam para o KGB, para os serviços secretos ocidentais ou para o mundo das drogas em que ele vivia. <break time="0.5s"/>
+Os que defendem o suicídio lembram que ele já tinha contado tudo o que sabia. <break time="0.5s"/> Quando morreu, o depoimento dele já estava nos arquivos da polícia. <break time="0.5s"/>
+<break time="1.5s"/>
+Em fevereiro de mil novecentos e noventa, o tribunal de Celle julgou o caso. <break time="0.5s"/> Clifford Stoll viajou para depor. <break time="0.5s"/>
+Os acusados foram condenados a penas de prisão que podiam ser cumpridas em liberdade, de catorze meses a dois anos. <break time="0.5s"/> O tribunal não conseguiu provar que a Alemanha Ocidental tinha sofrido um prejuízo concreto. <break time="0.5s"/>
+Stoll transformou a caçada num livro, The Cuckoo's Egg, o ovo do cuco, que virou best-seller nos Estados Unidos. <break time="0.5s"/>
+Em mil novecentos e noventa e oito, a vida de Karl virou filme na Alemanha. <break time="0.5s"/> O título era vinte e três. <break time="0.5s"/>
+E em dois mil e vinte e três, o jornalista Frank Plasberg, que já tinha sido repórter policial, apresentou um documentário depois de ter acesso a arquivos do serviço de inteligência e a interrogatórios da polícia federal que tinham ficado anos sob sigilo. <break time="0.5s"/>
+Então, o que dá para afirmar? <break time="0.5s"/>
+É fato que um grupo de hackers alemães vendeu ao KGB material tirado de computadores do Ocidente. <break time="0.5s"/> Isso foi julgado e condenado. <break time="0.5s"/>
+É fato que um astrônomo americano descobriu a invasão por causa de setenta e cinco centavos, e que usou documentos falsos para pegar o invasor. <break time="0.5s"/>
+É fato que Karl Koch acreditava nos Illuminati, que confessou, e que foi encontrado queimado numa floresta uma semana depois de sumir. <break time="0.5s"/>
+O que nunca foi provado é que alguém o matou. <break time="0.5s"/>
+A investigação oficial diz suicídio. <break time="0.5s"/> Ninguém apresentou prova do contrário. <break time="0.5s"/> Mas a morte também nunca foi totalmente esclarecida. <break time="0.5s"/>
+Karl Koch passou a vida procurando uma sociedade secreta que, até onde se sabe, só existia num livro. <break time="0.5s"/>
+E a última coisa que ele deixou foi exatamente o tipo de mistério que esse livro inventava. <break time="0.5s"/>

@@ -1,0 +1,123 @@
+# ABERTURA
+Junho de mil novecentos e oitenta e nove. Uma floresta no norte da Alemanha Ocidental.
+A polícia encontra um carro abandonado entre as árvores. Perto dele, no chão, está um corpo queimado.
+O corpo é de Karl Koch. Ele tinha vinte e três anos.
+Tinha sumido no dia vinte e três de maio. E passou boa parte da vida obcecado pelo número vinte e três.
+Três meses antes, a televisão alemã tinha anunciado o maior caso de espionagem do país em quinze anos. Karl era um dos hackers que venderam ao KGB, o serviço secreto soviético, o que encontravam dentro de computadores do Ocidente.
+E ele era a testemunha que tinha contado tudo à polícia.
+A polícia disse que foi suicídio. Muita gente até hoje não acredita.
+Nesse vídeo eu vou contar como um garoto de Hannover, que acreditava que os Illuminati governavam o mundo, foi parar dentro dos computadores militares dos Estados Unidos.
+Como um astrônomo americano descobriu tudo por causa de uma diferença de setenta e cinco centavos.
+E o que os documentos dizem, e o que não dizem, sobre a morte na floresta.
+
+# O LIVRO DO PAI
+Karl Werner Lothar Koch nasceu em Hannover, no dia vinte e dois de julho de mil novecentos e sessenta e cinco.
+A infância não foi fácil. A mãe morreu de câncer quando ele ainda era criança. O pai bebia.
+Karl gostava de astronomia e participava do conselho estadual de estudantes.
+Em mil novecentos e setenta e nove, o pai deu a ele um livro. Era um volume de uma trilogia americana chamada Illuminatus!, de Robert Shea e Robert Anton Wilson.
+O livro é uma sátira. Conta que todas as instituições do mundo são fachadas de uma sociedade secreta, os Illuminati. Tudo é exagerado de propósito, cheio de drogas, de humor e de paranoia.
+Mas Karl não leu como piada.
+No livro, existe um personagem que luta contra os Illuminati. Ele se chama Hagbard Celine. E existe um número que aparece em todo lugar, como se fosse um sinal escondido: o vinte e três.
+Em mil novecentos e oitenta e dois, Karl comprou o primeiro computador com o dinheiro que ganhava no conselho de estudantes. Deu a ele o nome do computador do livro.
+Em agosto de mil novecentos e oitenta e quatro, o pai também morreu de câncer. Karl tinha dezenove anos e estava sozinho.
+
+# HAGBARD
+Segundo a biografia escrita depois da morte dele, Karl herdou duzentos e quarenta mil marcos e deu metade às irmãs. Com a outra metade, alugou um apartamento em Hannover e comprou computadores.
+Foi nessa época que ele conheceu a cocaína. E foi nessa época que ele virou Hagbard.
+Era o nome que ele usava nas redes de computador. O mesmo nome do herói do livro.
+Karl estava convencido de que os Illuminati existiam de verdade, do jeito que o livro descrevia. E, como o personagem, queria combatê-los. A arma dele era o computador.
+Em mil novecentos e oitenta e cinco, ele e outros hackers começaram a se encontrar num café de Hannover. O grupo depois virou a filial da cidade do Chaos Computer Club, o clube de hackers mais famoso da Alemanha.
+Naquele tempo, a internet ainda não existia como hoje. Mas universidades, laboratórios e bases militares já estavam ligados por redes. E quase ninguém se preocupava com senha.
+Em uma de cada vinte máquinas, para entrar, bastava o nome de usuário e a senha que vinham de fábrica.
+
+# BERLIM ORIENTAL
+No grupo de Karl havia um programador de Hannover chamado Markus Hess. Havia um especialista em computadores da Siemens chamado Dirk Brezinski. E havia um ex-crupiê de cassino chamado Peter Carl, que vivia sem dinheiro.
+Foi dele a ideia. Se eles conseguiam entrar em computadores americanos, alguém pagaria pelo que encontravam lá dentro.
+E do outro lado do Muro de Berlim estava o KGB.
+Em mil novecentos e oitenta e seis, eles foram oferecer o serviço em Berlim Oriental. Segundo a reconstituição do caso, primeiro riram deles. Depois, um oficial soviético chamado Sergei aceitou ouvir. E pediu uma prova.
+Os hackers entregaram material de teste. Senhas. Endereços de computadores. Programas.
+Peter Carl virou o mensageiro. Levava disquetes para o lado oriental e voltava com dinheiro e novos pedidos.
+O KGB queria programas de projeto de chips, de engenharia, de computação do Ocidente, tudo o que a União Soviética não conseguia comprar.
+Quanto eles ganharam nunca ficou claro. A imprensa falou em centenas de milhares de marcos. O tribunal, anos depois, chegou a cerca de noventa mil.
+Enquanto isso, quem fazia o trabalho de entrar nas máquinas eram principalmente Markus Hess e o próprio Karl. E, do outro lado do oceano, alguém começou a perceber.
+
+# SETENTA E CINCO CENTAVOS
+Agosto de mil novecentos e oitenta e seis. Laboratório Lawrence Berkeley, na Califórnia.
+Clifford Stoll era astrônomo. Tinha acabado de ser transferido para cuidar dos computadores do laboratório.
+Uma das primeiras tarefas dele foi conferir a conta de uso das máquinas. E a conta não fechava. Faltavam setenta e cinco centavos de dólar.
+Alguém tinha usado o computador sem pagar. E não havia nenhuma conta de cobrança com o nome dessa pessoa.
+Qualquer um teria ignorado. Stoll foi atrás.
+E descobriu que tinha um invasor dentro do sistema. Alguém que entrava de fora, virava administrador da máquina e usava o laboratório como trampolim para outros computadores.
+Stoll tomou uma decisão estranha. Em vez de fechar a porta, deixou o invasor entrar. E passou a imprimir tudo o que ele fazia.
+No artigo que publicou em maio de mil novecentos e oitenta e oito, Stoll conta o que viu em dez meses. O invasor tentou entrar em cerca de quatrocentos e cinquenta computadores. Conseguiu entrar em mais de trinta.
+A maioria era de bases militares e de empresas que trabalhavam para a defesa americana.
+E ele procurava sempre as mesmas palavras dentro dos arquivos. Nuclear. SDI, o programa de defesa antimísseis do presidente Reagan. NORAD, o comando de defesa aérea. E KH onze, um satélite espião.
+
+# A ARMADILHA
+A conexão vinha de longe. Os pacotes demoravam demais para ser de alguém de Berkeley. O invasor usava comandos que os americanos não usavam. E às vezes escolhia senhas em alemão.
+O rastro passou por uma rede comercial, chegou a universidades alemãs em Bremen e em Karlsruhe, e terminou num modem público de outra cidade alemã.
+Mas o invasor entrava e saía rápido. Não dava tempo de rastrear a ligação até a casa dele.
+Foi aí que Stoll criou uma isca.
+Ele escreveu arquivos falsos. Memorandos sobre computadores que apoiariam o programa SDI, cheios de jargão do governo. Tudo inventado. Junto, uma lista de endereços e cartas de uma secretária que não existia, oferecendo mais documentos pelo correio.
+O invasor achou os arquivos. E passou mais de uma hora lendo.
+Foi o tempo que os técnicos alemães precisavam. A ligação foi rastreada até Hannover. Até o telefone de Markus Hess.
+Stoll conta que comemorou com milk-shake de morango.
+Mas a comemoração foi cedo demais. Meses depois, chegou ao laboratório uma carta enviada de dentro dos Estados Unidos. Endereçada à secretária que não existia. A pessoa pedia para entrar na lista do falso projeto SDI.
+A informação tinha saído de um computador em Berkeley, passado por um hacker na Alemanha e chegado a alguém nos Estados Unidos que queria documentos secretos.
+Para Stoll, aquilo só tinha um nome: espionagem.
+
+# O GAROTO QUE QUERIA SAIR
+Enquanto Stoll caçava Markus Hess, Karl Koch estava afundando.
+Em abril de mil novecentos e oitenta e seis aconteceu o acidente nuclear de Chernobil. Segundo o relato que virou livro na Alemanha, Karl, já viciado, chegou a achar que o desastre tinha relação com um computador de usina em que ele tinha entrado.
+Em fevereiro de mil novecentos e oitenta e sete, ele interrompeu uma viagem à Espanha e se internou numa clínica psiquiátrica em Aachen para tratar a dependência. Ficou três meses.
+Em junho daquele ano, a polícia alemã revistou o apartamento de Markus Hess. Não houve prisão. O rastreamento do telefone não tinha autorização da Justiça, e o caso foi arquivado.
+Em mil novecentos e oitenta e oito, Karl estava sem dinheiro. Procurou repórteres de uma emissora de televisão alemã e ofereceu uma demonstração: entraria ao vivo no computador de um centro de pesquisa nuclear. O preço era dez mil marcos.
+A notícia chegou à polícia. E Karl percebeu que estava cercado.
+Na Alemanha Ocidental existia uma anistia para espiões que se entregassem e contassem tudo. Em julho de mil novecentos e oitenta e oito, Karl foi ao serviço de inteligência interno do país e se entregou. Outro hacker do grupo, Hans Heinrich Hübner, conhecido como Pengo, fez o mesmo.
+Foi o depoimento dos dois que revelou a ligação com o KGB.
+Karl passou meses sendo interrogado. Primeiro pelo serviço de inteligência. Depois pela polícia federal. Segundo uma revista alemã de tecnologia, em parte desse tempo ele estava sob medicação forte.
+
+# A NOITE DE DOIS DE MARÇO
+Dois de março de mil novecentos e oitenta e nove. A polícia fez buscas em Hannover, Hamburgo e Berlim Ocidental e prendeu Markus Hess, Dirk Brezinski e Peter Carl.
+Na mesma noite, a televisão alemã exibiu um programa especial. Chamou o caso de o maior escândalo de espionagem desde Guillaume, o espião da Alemanha Oriental que tinha trabalhado dentro do gabinete do chanceler Willy Brandt.
+As notícias falavam em invasões à NASA, ao laboratório nuclear de Los Alamos e ao Pentágono.
+Quatro dias depois, a revista Der Spiegel publicou os nomes. Entre eles, o de Karl Koch, vinte e três anos, de Hannover.
+Karl não estava preso. Ele era a testemunha. A promessa era de que não seria processado.
+Mas agora todo mundo sabia quem ele era.
+
+# O ÚLTIMO ALMOÇO
+Nos últimos meses de vida, Karl trabalhava como motorista na sede estadual de um partido político, a União Democrata Cristã, em Hannover.
+No dia vinte e três de maio de mil novecentos e oitenta e nove, ele saiu do trabalho no carro para almoçar.
+Não voltou.
+No fim da tarde, o empregador avisou a polícia.
+Uma semana depois, num bosque perto do vilarejo de Ohof, entre Hannover e Gifhorn, a polícia encontrou o carro. E, perto dele, o corpo carbonizado de Karl Koch.
+Os relatos da época dizem que ele foi queimado com gasolina. Não havia carta de despedida.
+A conclusão oficial foi suicídio. Ele teria ateado fogo ao próprio corpo.
+Para os investigadores, a explicação estava na vida dele. Anos de drogas. Internações. Meses de interrogatório. E a obsessão de que estava sendo perseguido.
+Uma publicação de hackers da época resumiu o que a imprensa alemã dizia: que Karl achava que os Illuminati o vigiavam o tempo todo e queriam matá-lo. E que a polícia admitia haver algumas circunstâncias que permitiam outras teorias. Quais eram, ninguém disse.
+
+# O NÚMERO VINTE E TRÊS
+É aqui que a história vira lenda.
+Karl nasceu em mil novecentos e sessenta e cinco. Morreu com vinte e três anos. Sumiu no dia vinte e três. No livro que ele ganhou aos catorze anos, o vinte e três aparece o tempo todo, ligado a mortes e a coincidências.
+Semanas depois, a Der Spiegel publicou uma reportagem com um título tirado desse universo: todos os grandes anarquistas morreram no dia vinte e três.
+Na internet circulam detalhes que ninguém conseguiu confirmar com documento. Que os sapatos dele não estavam no corpo. Que o fogo queimou só um círculo pequeno de grama, mesmo com o mato seco em volta.
+E as perguntas continuam as mesmas há mais de trinta anos.
+Por que a principal testemunha do caso morreu justamente quando o processo começava?
+Quem ganharia com o silêncio dele?
+Os que defendem o assassinato apontam para o KGB, para os serviços secretos ocidentais ou para o mundo das drogas em que ele vivia.
+Os que defendem o suicídio lembram que ele já tinha contado tudo o que sabia. Quando morreu, o depoimento dele já estava nos arquivos da polícia.
+
+# O QUE DÁ PARA AFIRMAR
+Em fevereiro de mil novecentos e noventa, o tribunal de Celle julgou o caso. Clifford Stoll viajou para depor.
+Os acusados foram condenados a penas de prisão que podiam ser cumpridas em liberdade, de catorze meses a dois anos. O tribunal não conseguiu provar que a Alemanha Ocidental tinha sofrido um prejuízo concreto.
+Stoll transformou a caçada num livro, The Cuckoo's Egg, o ovo do cuco, que virou best-seller nos Estados Unidos.
+Em mil novecentos e noventa e oito, a vida de Karl virou filme na Alemanha. O título era vinte e três.
+E em dois mil e vinte e três, o jornalista Frank Plasberg, que já tinha sido repórter policial, apresentou um documentário depois de ter acesso a arquivos do serviço de inteligência e a interrogatórios da polícia federal que tinham ficado anos sob sigilo.
+Então, o que dá para afirmar?
+É fato que um grupo de hackers alemães vendeu ao KGB material tirado de computadores do Ocidente. Isso foi julgado e condenado.
+É fato que um astrônomo americano descobriu a invasão por causa de setenta e cinco centavos, e que usou documentos falsos para pegar o invasor.
+É fato que Karl Koch acreditava nos Illuminati, que confessou, e que foi encontrado queimado numa floresta uma semana depois de sumir.
+O que nunca foi provado é que alguém o matou.
+A investigação oficial diz suicídio. Ninguém apresentou prova do contrário. Mas a morte também nunca foi totalmente esclarecida.
+Karl Koch passou a vida procurando uma sociedade secreta que, até onde se sabe, só existia num livro.
+E a última coisa que ele deixou foi exatamente o tipo de mistério que esse livro inventava.

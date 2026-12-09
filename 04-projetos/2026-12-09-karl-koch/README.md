@@ -1,0 +1,42 @@
+# Karl Koch: o hacker que caçava os Illuminati
+
+> Data: 2026-12-09 · Tipo: projeto · Status: roteiro pronto, aguardando a narração
+
+**Resumo:** documentário longo do Rasura sobre Karl Koch, o hacker de Hannover que acreditava nos Illuminati, participou da venda de dados ao KGB, se entregou e foi achado carbonizado numa floresta em 1989. O roteiro tem cerca de 2.300 palavras e 11 capítulos (cerca de 15 min). Regra do vídeo: separar o que é documento do que é lenda. O tema saiu do niche finder de seitas de 09/12, escolhido pelo dono.
+
+Pesquisa: [03-referencias/analises/2026-12-09-karl-koch.md](../../03-referencias/analises/2026-12-09-karl-koch.md).
+
+## Critério de pronto
+
+É o mesmo do Bohemian Grove:
+
+- **Formato:** 16:9, 1920×1080, cerca de 15 min.
+- **Motor:** `scripts/video/doc_motor.py`.
+- **Narração:** gravada pelo dono no DarkPlanner, em 2 partes, usada sem tratamento (`voz_original=True`).
+- **Capa:** no modelo da capa do JFK.
+
+## Checklist
+
+- [x] 1. Ideia e critério de pronto
+- [x] 2. Roteiro (`roteiro-completo.txt`) e versões para o DarkPlanner (`-pausas-parte1.txt`, 7,9 mil caracteres; `-pausas-parte2.txt`, 9,7 mil)
+- [ ] 3. Narração (dono, DarkPlanner)
+- [ ] 4. Documentos, fotos e filmes com licença
+- [ ] 5. Capa, título e descrição
+- [ ] 6. Montagem, som e revisão
+
+## Gancho (regra em `06-metodo/ganchos.md`)
+
+1. **A floresta (escolhido):** "Junho de 1989. Uma floresta no norte da Alemanha Ocidental. A polícia encontra um carro abandonado entre as árvores. Perto dele, no chão, está um corpo queimado." Depois vêm o 23 (a idade, o dia em que sumiu e a obsessão), o KGB e a testemunha.
+2. **Os 75 centavos:** "Tudo começou com uma conta que não fechava. Faltavam setenta e cinco centavos." Virou o capítulo "Setenta e cinco centavos" e entra como promessa na abertura.
+3. **Os Illuminati:** "Ele tinha certeza de que uma sociedade secreta governava o mundo. E resolveu derrubá-la com um computador." Virou o capítulo "Hagbard" e o fecho.
+
+O 1 ganhou porque é uma cena concreta com uma morte sem explicação, combina com o título de mistério e já carrega as três promessas que o vídeo cumpre: o 23, o KGB e os 75 centavos.
+
+**Primeiro quadro:** um bosque alemão de arquivo, escuro, com a câmera entrando devagar. O texto "JUNHO, 1989" aparece. Na palavra "vinte e três", corte seco para o número.
+
+## Cuidados
+
+- Nada de "foi assassinado". A versão oficial é suicídio; as dúvidas entram como dúvidas.
+- Os sapatos e o círculo de grama queimada entram como boato sem documento, e o roteiro diz isso.
+- Chernobyl entra com "segundo o relato".
+- Nenhuma imagem de IA. Capas de livro e cenas do filme *23* têm dono.

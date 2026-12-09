@@ -40,3 +40,7 @@ O dono pediu a coruja como imagem principal, sobre fundo preto ou no lugar do ri
 ## Niche finder de seitas para achar temas
 
 O dono pediu o niche finder para o título e depois para achar temas. Rodei 19 termos de seita e sociedade secreta em 5 idiomas, com corte de 60 dias. Os 6 canais novos que passaram e os vídeos que fizeram 3 vezes ou mais a mediana dos 141 canais conferidos estão em `03-referencias/analises/2026-12-09-niche-finder-seitas-temas.md`. O que rende é seita com caso fechado e tragédia (Jonestown, 5 mi; Templo Solar, 493x) e sociedade secreta com documento (os papéis dos Illuminati, os Rosacruzes). Sugeri 5 temas.
+
+## Caso Karl Koch: pesquisa e roteiro
+
+O dono escolheu o caso Karl Koch entre os temas do niche finder de seitas. A fonte primária é o artigo de Clifford Stoll na CACM de maio de 1988 (cópia do National Security Archive). As notícias de março e junho de 1989 vêm da Phrack (resumos de Klaus Brunnstein), mais as duas Wikipedias, o iX/heise e o geschichte-der-informatik. O Washington Post e o Worldcrunch deram 403. Resultado: `03-referencias/analises/2026-12-09-karl-koch.md` e o projeto `04-projetos/2026-12-09-karl-koch/` (roteiro com 11 capítulos e as duas partes para o DarkPlanner). Próximo passo: a narração do dono.
