@@ -11,6 +11,9 @@
 - **Teste 2:** A Pistola de Infarto da CIA: o Que É Verdade
 - **Teste 3 (ângulo Brasil):** JK, Jango e Lacerda: 3 Mortes em 9 Meses
 
+- **No formato do Mistère (09/12, ver `03-referencias/analises/2026-12-09-titulos-e-ganchos-mistere-acervo-r.md`):** "Quando a CIA Mostrou ao Senado Uma Arma Para Matar Sem Rastro" · "O Que a CIA Escondeu do Próprio Presidente Por Cinco Anos" · "A Pistola de Infarto da CIA: o Que os Documentos Provam"
+- **No formato do Acervo R:** "a arma da CIA feita para matar SEM DEIXAR RASTRO"
+
 Não usar "A Pistola Que Matava…" nem "A arma que matou JK/Jango": o Senado registrou que não há uso conhecido, e nenhuma investigação ligou essas mortes à pistola.
 
 ## Descrição
