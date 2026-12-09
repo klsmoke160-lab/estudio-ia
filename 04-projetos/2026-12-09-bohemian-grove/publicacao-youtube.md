@@ -6,9 +6,13 @@
 
 ## Título
 
-**Escolhido:** O Que Acontece na Floresta Onde os Presidentes Americanos Se Escondem
+**Escolhido:** O Ritual Secreto Que os Homens Mais Poderosos dos EUA Fazem na Floresta
 
 Opções:
+- Bohemian Grove: o Que os Presidentes Fazem na Floresta Onde Mulheres Não Entram
+- o ritual SECRETO dos homens mais PODEROSOS da América
+- Eles Queimam um "Corpo" Todo Verão. E os Presidentes Assistem
+- O Que Acontece na Floresta Onde os Presidentes Americanos Se Escondem (o anterior)
 - O Ritual Secreto da Elite Americana: o Que os Documentos Provam
 - Bohemian Grove: a Floresta Onde Presidentes Queimam um Corpo Todo Verão
 - Combina com a capa J1: Eles Invocam uma Coruja Gigante na Floresta. Presidentes Americanos Estavam Lá
