@@ -1,0 +1,842 @@
+[
+  {
+    "text": " Numa",
+    "startMs": 0,
+    "endMs": 420,
+    "timestampMs": 210,
+    "confidence": null
+  },
+  {
+    "text": " sala",
+    "startMs": 420,
+    "endMs": 680,
+    "timestampMs": 550,
+    "confidence": null
+  },
+  {
+    "text": " do",
+    "startMs": 680,
+    "endMs": 860,
+    "timestampMs": 770,
+    "confidence": null
+  },
+  {
+    "text": " senado",
+    "startMs": 860,
+    "endMs": 1180,
+    "timestampMs": 1020,
+    "confidence": null
+  },
+  {
+    "text": " americano,",
+    "startMs": 1180,
+    "endMs": 1740,
+    "timestampMs": 1460,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 2020,
+    "endMs": 2120,
+    "timestampMs": 2070,
+    "confidence": null
+  },
+  {
+    "text": " diretor",
+    "startMs": 2120,
+    "endMs": 2460,
+    "timestampMs": 2290,
+    "confidence": null
+  },
+  {
+    "text": " da",
+    "startMs": 2460,
+    "endMs": 2620,
+    "timestampMs": 2540,
+    "confidence": null
+  },
+  {
+    "text": " CIA",
+    "startMs": 2620,
+    "endMs": 2900,
+    "timestampMs": 2760,
+    "confidence": null
+  },
+  {
+    "text": " colocou",
+    "startMs": 2900,
+    "endMs": 3340,
+    "timestampMs": 3120,
+    "confidence": null
+  },
+  {
+    "text": " uma",
+    "startMs": 3340,
+    "endMs": 3480,
+    "timestampMs": 3410,
+    "confidence": null
+  },
+  {
+    "text": " pistola",
+    "startMs": 3480,
+    "endMs": 3900,
+    "timestampMs": 3690,
+    "confidence": null
+  },
+  {
+    "text": " em",
+    "startMs": 3900,
+    "endMs": 4060,
+    "timestampMs": 3980,
+    "confidence": null
+  },
+  {
+    "text": " cima",
+    "startMs": 4060,
+    "endMs": 4220,
+    "timestampMs": 4140,
+    "confidence": null
+  },
+  {
+    "text": " da",
+    "startMs": 4220,
+    "endMs": 4380,
+    "timestampMs": 4300,
+    "confidence": null
+  },
+  {
+    "text": " mesa,",
+    "startMs": 4380,
+    "endMs": 4660,
+    "timestampMs": 4520,
+    "confidence": null
+  },
+  {
+    "text": " mas",
+    "startMs": 4880,
+    "endMs": 5320,
+    "timestampMs": 5100,
+    "confidence": null
+  },
+  {
+    "text": " funcionava",
+    "startMs": 5320,
+    "endMs": 5840,
+    "timestampMs": 5580,
+    "confidence": null
+  },
+  {
+    "text": " com",
+    "startMs": 5840,
+    "endMs": 6040,
+    "timestampMs": 5940,
+    "confidence": null
+  },
+  {
+    "text": " uma",
+    "startMs": 6040,
+    "endMs": 6180,
+    "timestampMs": 6110,
+    "confidence": null
+  },
+  {
+    "text": " bateria",
+    "startMs": 6180,
+    "endMs": 6600,
+    "timestampMs": 6390,
+    "confidence": null
+  },
+  {
+    "text": " escondida",
+    "startMs": 6600,
+    "endMs": 7040,
+    "timestampMs": 6820,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 7040,
+    "endMs": 7200,
+    "timestampMs": 7120,
+    "confidence": null
+  },
+  {
+    "text": " cabo.",
+    "startMs": 7200,
+    "endMs": 7520,
+    "timestampMs": 7360,
+    "confidence": null
+  },
+  {
+    "text": " E",
+    "startMs": 8200,
+    "endMs": 8400,
+    "timestampMs": 8300,
+    "confidence": null
+  },
+  {
+    "text": " disparava",
+    "startMs": 8400,
+    "endMs": 8920,
+    "timestampMs": 8660,
+    "confidence": null
+  },
+  {
+    "text": " um",
+    "startMs": 8920,
+    "endMs": 9060,
+    "timestampMs": 8990,
+    "confidence": null
+  },
+  {
+    "text": " dardo.",
+    "startMs": 9060,
+    "endMs": 9400,
+    "timestampMs": 9230,
+    "confidence": null
+  },
+  {
+    "text": " O",
+    "startMs": 9980,
+    "endMs": 10080,
+    "timestampMs": 10030,
+    "confidence": null
+  },
+  {
+    "text": " diretor",
+    "startMs": 10080,
+    "endMs": 10440,
+    "timestampMs": 10260,
+    "confidence": null
+  },
+  {
+    "text": " da",
+    "startMs": 10440,
+    "endMs": 10560,
+    "timestampMs": 10500,
+    "confidence": null
+  },
+  {
+    "text": " CIA",
+    "startMs": 10560,
+    "endMs": 10840,
+    "timestampMs": 10700,
+    "confidence": null
+  },
+  {
+    "text": " respondeu",
+    "startMs": 10840,
+    "endMs": 11400,
+    "timestampMs": 11120,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 11400,
+    "endMs": 11560,
+    "timestampMs": 11480,
+    "confidence": null
+  },
+  {
+    "text": " existia",
+    "startMs": 11560,
+    "endMs": 12000,
+    "timestampMs": 11780,
+    "confidence": null
+  },
+  {
+    "text": " um",
+    "startMs": 12000,
+    "endMs": 12140,
+    "timestampMs": 12070,
+    "confidence": null
+  },
+  {
+    "text": " dardo",
+    "startMs": 12140,
+    "endMs": 12480,
+    "timestampMs": 12310,
+    "confidence": null
+  },
+  {
+    "text": " especial,",
+    "startMs": 12480,
+    "endMs": 12980,
+    "timestampMs": 12730,
+    "confidence": null
+  },
+  {
+    "text": " feito",
+    "startMs": 13420,
+    "endMs": 13660,
+    "timestampMs": 13540,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 13660,
+    "endMs": 13920,
+    "timestampMs": 13790,
+    "confidence": null
+  },
+  {
+    "text": " entrar",
+    "startMs": 13920,
+    "endMs": 14200,
+    "timestampMs": 14060,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 14200,
+    "endMs": 14400,
+    "timestampMs": 14300,
+    "confidence": null
+  },
+  {
+    "text": " corpo",
+    "startMs": 14400,
+    "endMs": 14720,
+    "timestampMs": 14560,
+    "confidence": null
+  },
+  {
+    "text": " sem",
+    "startMs": 14720,
+    "endMs": 14940,
+    "timestampMs": 14830,
+    "confidence": null
+  },
+  {
+    "text": " ser",
+    "startMs": 14940,
+    "endMs": 15160,
+    "timestampMs": 15050,
+    "confidence": null
+  },
+  {
+    "text": " percebido.",
+    "startMs": 15160,
+    "endMs": 15720,
+    "timestampMs": 15440,
+    "confidence": null
+  },
+  {
+    "text": " O",
+    "startMs": 16560,
+    "endMs": 16740,
+    "timestampMs": 16650,
+    "confidence": null
+  },
+  {
+    "text": " senador",
+    "startMs": 16740,
+    "endMs": 17040,
+    "timestampMs": 16890,
+    "confidence": null
+  },
+  {
+    "text": " perguntou",
+    "startMs": 17040,
+    "endMs": 17580,
+    "timestampMs": 17310,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 17580,
+    "endMs": 17720,
+    "timestampMs": 17650,
+    "confidence": null
+  },
+  {
+    "text": " aquilo",
+    "startMs": 17720,
+    "endMs": 18000,
+    "timestampMs": 17860,
+    "confidence": null
+  },
+  {
+    "text": " apareceria",
+    "startMs": 18000,
+    "endMs": 18660,
+    "timestampMs": 18330,
+    "confidence": null
+  },
+  {
+    "text": " numa",
+    "startMs": 18660,
+    "endMs": 18780,
+    "timestampMs": 18720,
+    "confidence": null
+  },
+  {
+    "text": " autópcia.",
+    "startMs": 18780,
+    "endMs": 19320,
+    "timestampMs": 19050,
+    "confidence": null
+  },
+  {
+    "text": " A",
+    "startMs": 19740,
+    "endMs": 19840,
+    "timestampMs": 19790,
+    "confidence": null
+  },
+  {
+    "text": " resposta",
+    "startMs": 19840,
+    "endMs": 20140,
+    "timestampMs": 19990,
+    "confidence": null
+  },
+  {
+    "text": " ficou",
+    "startMs": 20140,
+    "endMs": 20520,
+    "timestampMs": 20330,
+    "confidence": null
+  },
+  {
+    "text": " registrada",
+    "startMs": 20520,
+    "endMs": 21100,
+    "timestampMs": 20810,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 21100,
+    "endMs": 21280,
+    "timestampMs": 21190,
+    "confidence": null
+  },
+  {
+    "text": " papel.",
+    "startMs": 21280,
+    "endMs": 21540,
+    "timestampMs": 21410,
+    "confidence": null
+  },
+  {
+    "text": " Não",
+    "startMs": 22060,
+    "endMs": 22340,
+    "timestampMs": 22200,
+    "confidence": null
+  },
+  {
+    "text": " haveria",
+    "startMs": 22340,
+    "endMs": 22800,
+    "timestampMs": 22570,
+    "confidence": null
+  },
+  {
+    "text": " como",
+    "startMs": 22800,
+    "endMs": 23020,
+    "timestampMs": 22910,
+    "confidence": null
+  },
+  {
+    "text": " perceber",
+    "startMs": 23020,
+    "endMs": 23440,
+    "timestampMs": 23230,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 23440,
+    "endMs": 23760,
+    "timestampMs": 23600,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 23760,
+    "endMs": 23880,
+    "timestampMs": 23820,
+    "confidence": null
+  },
+  {
+    "text": " alvo",
+    "startMs": 23880,
+    "endMs": 24120,
+    "timestampMs": 24000,
+    "confidence": null
+  },
+  {
+    "text": " tinha",
+    "startMs": 24120,
+    "endMs": 24360,
+    "timestampMs": 24240,
+    "confidence": null
+  },
+  {
+    "text": " sido",
+    "startMs": 24360,
+    "endMs": 24660,
+    "timestampMs": 24510,
+    "confidence": null
+  },
+  {
+    "text": " atingido.",
+    "startMs": 24660,
+    "endMs": 25220,
+    "timestampMs": 24940,
+    "confidence": null
+  },
+  {
+    "text": " Então",
+    "startMs": 25220,
+    "endMs": 26080,
+    "timestampMs": 25650,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 26080,
+    "endMs": 26280,
+    "timestampMs": 26180,
+    "confidence": null
+  },
+  {
+    "text": " senador",
+    "startMs": 26280,
+    "endMs": 26600,
+    "timestampMs": 26440,
+    "confidence": null
+  },
+  {
+    "text": " disse",
+    "startMs": 26600,
+    "endMs": 27000,
+    "timestampMs": 26800,
+    "confidence": null
+  },
+  {
+    "text": " que,",
+    "startMs": 27000,
+    "endMs": 27240,
+    "timestampMs": 27120,
+    "confidence": null
+  },
+  {
+    "text": " como",
+    "startMs": 27360,
+    "endMs": 27500,
+    "timestampMs": 27430,
+    "confidence": null
+  },
+  {
+    "text": " instrumento",
+    "startMs": 27500,
+    "endMs": 28060,
+    "timestampMs": 27780,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 28060,
+    "endMs": 28160,
+    "timestampMs": 28110,
+    "confidence": null
+  },
+  {
+    "text": " assassinato,",
+    "startMs": 28160,
+    "endMs": 28820,
+    "timestampMs": 28490,
+    "confidence": null
+  },
+  {
+    "text": " aquilo",
+    "startMs": 29160,
+    "endMs": 29440,
+    "timestampMs": 29300,
+    "confidence": null
+  },
+  {
+    "text": " era",
+    "startMs": 29440,
+    "endMs": 29660,
+    "timestampMs": 29550,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 29660,
+    "endMs": 29740,
+    "timestampMs": 29700,
+    "confidence": null
+  },
+  {
+    "text": " mais",
+    "startMs": 29740,
+    "endMs": 30000,
+    "timestampMs": 29870,
+    "confidence": null
+  },
+  {
+    "text": " eficiente",
+    "startMs": 30000,
+    "endMs": 30520,
+    "timestampMs": 30260,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 30520,
+    "endMs": 30720,
+    "timestampMs": 30620,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 30720,
+    "endMs": 30860,
+    "timestampMs": 30790,
+    "confidence": null
+  },
+  {
+    "text": " podia",
+    "startMs": 30860,
+    "endMs": 31140,
+    "timestampMs": 31000,
+    "confidence": null
+  },
+  {
+    "text": " ter.",
+    "startMs": 31140,
+    "endMs": 31400,
+    "timestampMs": 31270,
+    "confidence": null
+  },
+  {
+    "text": " E",
+    "startMs": 31820,
+    "endMs": 31920,
+    "timestampMs": 31870,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 31920,
+    "endMs": 31960,
+    "timestampMs": 31940,
+    "confidence": null
+  },
+  {
+    "text": " diretor",
+    "startMs": 31960,
+    "endMs": 32360,
+    "timestampMs": 32160,
+    "confidence": null
+  },
+  {
+    "text": " da",
+    "startMs": 32360,
+    "endMs": 32500,
+    "timestampMs": 32430,
+    "confidence": null
+  },
+  {
+    "text": " CIA",
+    "startMs": 32500,
+    "endMs": 32740,
+    "timestampMs": 32620,
+    "confidence": null
+  },
+  {
+    "text": " corrigiu.",
+    "startMs": 32740,
+    "endMs": 33280,
+    "timestampMs": 33010,
+    "confidence": null
+  },
+  {
+    "text": " É",
+    "startMs": 34060,
+    "endMs": 34180,
+    "timestampMs": 34120,
+    "confidence": null
+  },
+  {
+    "text": " uma",
+    "startMs": 34180,
+    "endMs": 34360,
+    "timestampMs": 34270,
+    "confidence": null
+  },
+  {
+    "text": " arma.",
+    "startMs": 34360,
+    "endMs": 34700,
+    "timestampMs": 34530,
+    "confidence": null
+  },
+  {
+    "text": " Uma",
+    "startMs": 35440,
+    "endMs": 35760,
+    "timestampMs": 35600,
+    "confidence": null
+  },
+  {
+    "text": " arma",
+    "startMs": 35760,
+    "endMs": 36060,
+    "timestampMs": 35910,
+    "confidence": null
+  },
+  {
+    "text": " muito",
+    "startMs": 36060,
+    "endMs": 36420,
+    "timestampMs": 36240,
+    "confidence": null
+  },
+  {
+    "text": " séria.",
+    "startMs": 36420,
+    "endMs": 36900,
+    "timestampMs": 36660,
+    "confidence": null
+  },
+  {
+    "text": " Quase",
+    "startMs": 38000,
+    "endMs": 38320,
+    "timestampMs": 38160,
+    "confidence": null
+  },
+  {
+    "text": " 50",
+    "startMs": 38320,
+    "endMs": 38660,
+    "timestampMs": 38490,
+    "confidence": null
+  },
+  {
+    "text": " anos",
+    "startMs": 38660,
+    "endMs": 39040,
+    "timestampMs": 38850,
+    "confidence": null
+  },
+  {
+    "text": " depois,",
+    "startMs": 39040,
+    "endMs": 39440,
+    "timestampMs": 39240,
+    "confidence": null
+  },
+  {
+    "text": " essa",
+    "startMs": 39900,
+    "endMs": 40080,
+    "timestampMs": 39990,
+    "confidence": null
+  },
+  {
+    "text": " pistola",
+    "startMs": 40080,
+    "endMs": 40500,
+    "timestampMs": 40290,
+    "confidence": null
+  },
+  {
+    "text": " virou",
+    "startMs": 40500,
+    "endMs": 40800,
+    "timestampMs": 40650,
+    "confidence": null
+  },
+  {
+    "text": " lenda",
+    "startMs": 40800,
+    "endMs": 41140,
+    "timestampMs": 40970,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 41140,
+    "endMs": 41300,
+    "timestampMs": 41220,
+    "confidence": null
+  },
+  {
+    "text": " internet",
+    "startMs": 41300,
+    "endMs": 41700,
+    "timestampMs": 41500,
+    "confidence": null
+  },
+  {
+    "text": " com",
+    "startMs": 41700,
+    "endMs": 41940,
+    "timestampMs": 41820,
+    "confidence": null
+  },
+  {
+    "text": " outro",
+    "startMs": 41940,
+    "endMs": 42200,
+    "timestampMs": 42070,
+    "confidence": null
+  },
+  {
+    "text": " nome.",
+    "startMs": 42200,
+    "endMs": 42500,
+    "timestampMs": 42350,
+    "confidence": null
+  },
+  {
+    "text": " A",
+    "startMs": 42960,
+    "endMs": 43040,
+    "timestampMs": 43000,
+    "confidence": null
+  },
+  {
+    "text": " pistola",
+    "startMs": 43040,
+    "endMs": 43520,
+    "timestampMs": 43280,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 43520,
+    "endMs": 43740,
+    "timestampMs": 43630,
+    "confidence": null
+  },
+  {
+    "text": " infarto",
+    "startMs": 43740,
+    "endMs": 44160,
+    "timestampMs": 43950,
+    "confidence": null
+  },
+  {
+    "text": " da",
+    "startMs": 44160,
+    "endMs": 44360,
+    "timestampMs": 44260,
+    "confidence": null
+  },
+  {
+    "text": " CIA.",
+    "startMs": 44360,
+    "endMs": 44680,
+    "timestampMs": 44520,
+    "confidence": null
+  }
+]
