@@ -1,0 +1,84 @@
+{
+ "reconhecido_pct": 92.3,
+ "fracas": [
+  {
+   "i": 0,
+   "ok": "0/1",
+   "texto": "Julho.",
+   "ouvido": ""
+  },
+  {
+   "i": 20,
+   "ok": "9/15",
+   "texto": "A história começa em São Francisco, em abril de mil oitocentos e setenta e dois.",
+   "ouvido": "A história começa em São Francisco, em abril de 1872."
+  },
+  {
+   "i": 37,
+   "ok": "13/19",
+   "texto": "Em mil oitocentos e setenta e oito, o clube fez o primeiro acampamento de verão numa floresta de sequoias.",
+   "ouvido": "Em 1878 o clube fez o primeiro acampamento de verão numa floresta de sequoias."
+  },
+  {
+   "i": 47,
+   "ok": "1/3",
+   "texto": "Cave Man Camp.",
+   "ouvido": "Camp"
+  },
+  {
+   "i": 48,
+   "ok": "0/2",
+   "texto": "Owls Nest.",
+   "ouvido": ""
+  },
+  {
+   "i": 68,
+   "ok": "7/13",
+   "texto": "Ela foi feita pela primeira vez em mil oitocentos e oitenta e um.",
+   "ouvido": "Ela foi feita pela primeira vez em 1881."
+  },
+  {
+   "i": 69,
+   "ok": "12/18",
+   "texto": "Em mil novecentos e vinte e três, o roteiro foi fixado, e é praticamente o mesmo até hoje.",
+   "ouvido": "Em 1923, o roteiro foi fixado e é praticamente o mesmo até hoje."
+  },
+  {
+   "i": 84,
+   "ok": "14/27",
+   "texto": "Herbert Hoover, presidente dos Estados Unidos entre mil novecentos e vinte e nove e mil novecentos e trinta e três, foi sócio por mais de quarenta anos.",
+   "ouvido": "Herbert Hoover, presidente dos Estados Unidos, entre 1929 e 1933, foi sócio por mais de 40 anos."
+  },
+  {
+   "i": 85,
+   "ok": "12/18",
+   "texto": "Em julho de mil novecentos e cinquenta, Hoover recebeu dois convidados no seu acampamento, o Cave Man Camp.",
+   "ouvido": "Em julho de 1950, Hoover recebeu dois convidados no seu acampamento, o Caveman Camp."
+  },
+  {
+   "i": 132,
+   "ok": "10/16",
+   "texto": "A reportagem saiu em novembro de mil novecentos e oitenta e nove, com um título irônico:",
+   "ouvido": "A reportagem saiu em novembro de 1989 com um título irônico."
+  },
+  {
+   "i": 148,
+   "ok": "1/2",
+   "texto": "Sacrifício ritual.",
+   "ouvido": "o ritual."
+  },
+  {
+   "i": 167,
+   "ok": "8/14",
+   "texto": "A coruja é o símbolo do clube desde mil oitocentos e setenta e dois.",
+   "ouvido": "A Coruja é o símbolo do clube desde 1872."
+  },
+  {
+   "i": 175,
+   "ok": "13/22",
+   "texto": "Em mil novecentos e noventa e nove, Bonacci ganhou um processo civil de um milhão de dólares contra o ex-gerente da cooperativa.",
+   "ouvido": "Em 1999, Bonati ganhou um processo civil de 1 milhão de dólares contra o ex -gerente da cooperativa."
+  }
+ ],
+ "pausa_mediana": 0.86
+}
