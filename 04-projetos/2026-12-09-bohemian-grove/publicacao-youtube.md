@@ -11,6 +11,7 @@
 Opções:
 - O Ritual Secreto da Elite Americana: o Que os Documentos Provam
 - Bohemian Grove: a Floresta Onde Presidentes Queimam um Corpo Todo Verão
+- Combina com a capa J1: Eles Invocam uma Coruja Gigante Toda Noite de Julho. Presidentes Estavam Lá
 - Formato Acervo R: o acampamento secreto dos presidentes onde eles QUEIMAM UM CORPO
 
 ## Capa
@@ -23,7 +24,7 @@ Opções:
 ## Descrição
 
 ```
-Todo mês de julho, numa floresta de sequoias da Califórnia, homens de capuz queimam uma figura diante de uma coruja de pedra. Entre os frequentadores do lugar estão presidentes dos Estados Unidos, donos das maiores empresas do país e cientistas da bomba atômica.
+Todo mês de julho, numa floresta de sequoias da Califórnia, homens de capuz invocam uma coruja gigante e queimam uma figura diante dela. Quem diz isso é o próprio clube, num livro de 1908: "The Bohemians invoke the Owl". Entre os frequentadores do lugar estão presidentes dos Estados Unidos, donos das maiores empresas do país e cientistas da bomba atômica.
 
 Neste vídeo: o que existe de documento sobre o Bohemian Grove, quem frequenta, quem entrou escondido e o que viu, de onde veio a teoria do sacrifício e de Moloch, e onde a prova acaba e começa a lenda.
 
