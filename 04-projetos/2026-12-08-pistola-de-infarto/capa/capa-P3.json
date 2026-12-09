@@ -1,0 +1,6 @@
+{"rosto": {"arq": "/home/user/mk/pist/recorte/colby.png", "altura": 800, "cx": 640, "base": 790, "corte_y": [0.0, 0.62], "contraste": 1.15},
+ "fundo": {"cor": [140, 8, 10]},
+ "simbolos": [{"arq": "/home/user/mk/pist/simb/cia.png", "largura": 600, "pos": [300, -110], "giro": 0}],
+ "polaroides": [
+  {"arq": "/home/user/mk/pist/pdf/pg/p21.jpg", "caixa": [110, 583, 720, 690], "marcas": [[124, 590, 514, 631], [282, 645, 694, 686]], "largura": 380, "pos": [-20, 300], "giro": -9},
+  {"arq": "/home/user/mk/pist/pdf/pg/p194.jpg", "caixa": [1200, 372, 1500, 445], "marcas": [[1264, 397, 1485, 428]], "largura": 320, "pos": [895, 330], "giro": 8}]}

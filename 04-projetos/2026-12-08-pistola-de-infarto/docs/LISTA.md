@@ -32,6 +32,10 @@ Markov e Litvinenko: os retratos do Wikipedia são de uso restrito ("fair use") 
 
 Sem foto nesta versão (o Wikimedia recusou o download por limite de pedidos, ou a licença não foi confirmada): Sidney Gottlieb, Carlos Lacerda, o portão de Fort Detrick e a fórmula da saxitoxina. Nesses trechos entram páginas do Senado ou filme de arquivo. A foto de JK foi baixada em 500 px (a versão grande seguiu bloqueada).
 
+## Símbolo da capa
+
+- `/home/user/mk/pist/simb/cia.png`: selo da CIA (`Seal_of_the_Central_Intelligence_Agency.svg`, Wikimedia Commons), domínio público como obra do governo dos EUA. Restrição legal: o uso não pode sugerir que a CIA aprova o vídeo (50 U.S.C. § 3513). Entra só na capa P3, atrás do rosto.
+
 ## Filmes
 
 Arquivo público dos EUA (Prelinger / Internet Archive), os mesmos do vídeo dos testes biológicos, em `/home/user/mk/bio/raw`: "What You Should Know About Biological Warfare" (Defesa Civil, 1951), "The Atom and Biological Science" (anos 1950) e "Bacteria: Friend and Foe" (1953).

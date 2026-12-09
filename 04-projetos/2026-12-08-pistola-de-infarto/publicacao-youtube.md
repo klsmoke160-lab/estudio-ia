@@ -55,5 +55,6 @@ pistola de infarto, heart attack gun, cia, comitê church, mknaomi, fort detrick
 
 ## Capa
 
+- **Caminho do Mistère (09/12):** `render/capa-P3.jpg` (receita em `capa/capa-P3.json`). Colby no centro, o selo da CIA atrás da cabeça, os grifos "Almost silently / One hundred meters" e "Death in seconds" inclinados dos lados, sem texto, como "A CIA Encontrou um Fantasma no Brasil".
 - **Principal:** `render/capa-P2.jpg` (receita em `capa/capa-P2.json`). William Colby no centro, "100 METROS / EM SILÊNCIO" e uma seta vermelha apontando o depoimento grifado ("Almost silently; yes" / "One hundred meters", p. 17). Embaixo, "Death in seconds" (inventário, p. 192) e a foto da audiência de 1975. Feita a partir das capas do tema (`03-referencias/analises/2026-12-08-capas-pistola-de-infarto.md`).
 - **Teste:** `render/capa-P1.jpg` ("SEM DEIXAR / RASTRO", com "a very serious weapon" e "Death in seconds").
