@@ -1,6 +1,6 @@
 # Bohemian Grove: a floresta, a coruja e a teoria
 
-> Data: 2026-12-09 · Tipo: projeto · Status: narração tratada; aguardando aprovação do áudio
+> Data: 2026-12-09 · Tipo: projeto · Status: pronto para publicar
 
 **Resumo:** documentário longo do Rasura sobre o Bohemian Grove, o acampamento de verão só para homens do Bohemian Club, frequentado por presidentes americanos, e a teoria de que ali acontecem rituais de sacrifício e decisões secretas. O roteiro tem cerca de 2.700 palavras e 13 capítulos (cerca de 17 min). Regra do vídeo: separar o que os documentos provam do que é lenda.
 
@@ -20,13 +20,13 @@ Pesquisa: [03-referencias/analises/2026-12-09-bohemian-grove.md](../../03-refere
 - [x] 1. Ideia e critério de pronto
 - [x] 2. Roteiro (`roteiro-completo.txt`) e versões para o DarkPlanner
 - [x] 3. Narração (dono, DarkPlanner, 2 partes completas: 8:05 + 9:01; tratada: 17:19, 92% das palavras reconhecidas; o resto é número escrito por extenso)
-- [ ] 4. Aprovação do áudio
-- [ ] 5. Documentos, fotos e filmes com licença (`docs/LISTA.md`)
-- [ ] 6. Capa por referência
-- [ ] 7. Trilha e sound design
-- [ ] 8. Montagem
-- [ ] 9. Revisão e entrega
-- [ ] 10. Aprendizados registrados
+- [x] 4. Aprovação do áudio (o dono achou o tratado pior: "usa o original mesmo"; vale o áudio do DarkPlanner sem filtro, `tratar_narracao.py --original`)
+- [x] 5. Documentos, fotos e filmes com licença (`docs/LISTA.md`)
+- [x] 6. Capa por referência
+- [x] 7. Trilha e sound design
+- [x] 8. Montagem (`render/bohemian-grove.mp4`, 17:11, −16 LUFS; cópia de envio `bohemian-grove-envio.mp4`)
+- [x] 9. Revisão e entrega
+- [x] 10. Aprendizados registrados
 
 ## Gancho (regra em `06-metodo/ganchos.md`)
 

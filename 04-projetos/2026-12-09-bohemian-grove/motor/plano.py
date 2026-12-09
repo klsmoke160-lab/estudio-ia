@@ -122,13 +122,13 @@ KEY = [("abril de mil oitocentos e setenta e dois", "1872"), ("dez por cento dos
        ("Em dois mil e dezenove", "2019"), ("quarenta das cinquenta maiores", "40 DAS 50")]
 LISTA = [("Herbert Hoover, presidente", "HOOVER"), ("Um era o general Dwight Eisenhower", "EISENHOWER"),
          ("chamado Richard Nixon", "NIXON"), ("Nela aparecem Nixon, Ronald Reagan", "REAGAN")]
-CARDS = [("aranhas que tecem não vêm aqui.", "\"WEAVING SPIDERS COME NOT HERE\"", "amarelo"),
+CARDS = [("aranhas que tecem não vêm aqui.", "WEAVING SPIDERS\nCOME NOT HERE", "amarelo"),
          ("A cremação da preocupação.", "CREMATION OF CARE", "vermelho"),
          ("Sacrifício ritual.", "\"RITUAL SACRIFICE\"", "vermelho"),
          ("uma festa de fraternidade que cresceu demais.", "\"AN OVERGROWN FRAT PARTY\"", "amarelo"),
          ("Moloch.", "MOLOCH", "vermelho"),
          ("Estava armado.", "ARMADO", "vermelho"),
-         ("Sem imprensa, sem mulheres, sem registro.", "SEM IMPRENSA · SEM MULHERES · SEM REGISTRO", "branco")]
+         ("Sem imprensa, sem mulheres, sem registro.", "SEM REGISTRO", "branco")]
 
 POOL = {   # rostos de pessoas só entram por regra; aqui só livro, fotos sem rosto conhecido e filmes
     "ABERTURA": Dc("fogo", "noite", "rio") + MATA + CORUJA,
