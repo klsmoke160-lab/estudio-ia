@@ -1,14 +1,14 @@
 """Trata uma narração gravada (DarkPlanner) para um projeto do estúdio:
 alinha com roteiro-completo.txt, confere o texto, dá timbre mais natural e redistribui as pausas sem cortar fala.
 Só alonga pausas (nunca encurta) e sempre no meio do silêncio entre duas frases.
-Uso: uv run python scripts/som/tratar_narracao.py <pasta_do_projeto> <audio> [--linha 0.45] [--curta 0.8] [--capitulo 1.9] [--titulo 5.0] [--so-conferir]
+Uso: uv run python scripts/som/tratar_narracao.py <pasta_do_projeto> <audio> [--linha 0.45] [--curta 0.8] [--capitulo 1.9] [--titulo 5.0] [--so-conferir] [--original]
 Saídas: narracao/narracao_tratada.wav e .mp3, audio/timeline_novo.json, narracao/conferencia.json"""
 import sys, json, re, subprocess, pathlib, unicodedata, difflib, statistics as st
 import numpy as np, soundfile as sf
 from faster_whisper import WhisperModel
 P=pathlib.Path(sys.argv[1]); SRC=pathlib.Path(sys.argv[2]); A=sys.argv[3:]
 opt=lambda k,d: float(A[A.index(k)+1]) if k in A else d
-LINHA,CURTA,CAP,TIT=opt("--linha",0.45),opt("--curta",0.8),opt("--capitulo",1.9),opt("--titulo",5.0); SO="--so-conferir" in A
+LINHA,CURTA,CAP,TIT=opt("--linha",0.45),opt("--curta",0.8),opt("--capitulo",1.9),opt("--titulo",5.0); SO="--so-conferir" in A; ORIG="--original" in A   # --original: áudio do DarkPlanner sem filtro, sem pausa extra e sem normalizar (o dono achou o tratado pior em 09/12)
 N=P/"narracao"; N.mkdir(exist_ok=True); (P/"audio").mkdir(exist_ok=True); SR=48000
 norm=lambda s:re.sub(r"[^a-z0-9 ]","",unicodedata.normalize("NFD",s.lower()).encode("ascii","ignore").decode())
 # frases do roteiro: cada linha é um parágrafo; cada frase guarda capítulo e se fecha a linha / o capítulo
@@ -64,7 +64,7 @@ if SO: sys.exit()
 # timbre: só tira o grave inaudível. O dono ouviu a voz "dobrada" com de-esser e equalização (17/11) e limpa no original: não mexer no timbre da DarkPlanner
 limpo=N/"_limpo.wav"
 subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(bruto),"-af",
- "highpass=f=60","-c:a","pcm_s16le",str(limpo)],check=True)
+ "anull" if ORIG else "highpass=f=60","-c:a","pcm_s16le",str(limpo)],check=True)
 y,_=sf.read(str(limpo),dtype="float32"); y=y.reshape(-1); limpo.unlink(); bruto.unlink()   # libera disco cedo (cada wav de 20 min tem ~130 MB)
 # silêncio "vivo": ruído de sala muito baixo, para a pausa não soar como corte digital
 rng=np.random.default_rng(3)
@@ -75,7 +75,7 @@ for k,f in enumerate(F):
     prox=(fim[k]+ini[k+1])/2 if k+1<len(F) else dur
     seg=y[int(corte_ant*SR):int(prox*SR)].copy(); gap=(ini[k+1]-fim[k]) if k+1<len(F) else 0
     alvo=0.0
-    if k+1<len(F):
+    if k+1<len(F) and not ORIG:
         if k==ult_abertura: alvo=1.0+TIT
         elif f["fim_cap"]: alvo=CAP
         elif curta(k) or curta(k+1): alvo=CURTA
@@ -102,9 +102,9 @@ partes.append(sala(2.0)); total=t+2.0
 junto=N/"_junto.wav"; sf.write(str(junto),np.concatenate(partes),SR)
 final=N/"narracao_tratada.wav"
 del y, partes
-subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(junto),"-af","loudnorm=I=-16:TP=-1.5:LRA=9","-ar",str(SR),"-c:a","pcm_s16le",str(final)],check=True); junto.unlink()
+subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(junto),*([] if ORIG else ["-af","loudnorm=I=-16:TP=-1.5:LRA=9"]),"-ar",str(SR),"-c:a","pcm_s16le",str(final)],check=True); junto.unlink()
 subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(final),"-c:a","libmp3lame","-b:a","192k",str(N/"narracao_tratada.mp3")],check=True)
-json.dump(dict(intro=INTRO,total=round(total,3),voz="DarkPlanner (tratada)",frases=out),open(P/"audio"/"timeline_novo.json","w"),ensure_ascii=False,indent=1)
+json.dump(dict(intro=INTRO,total=round(total,3),voz="DarkPlanner (original)" if ORIG else "DarkPlanner (tratada)",frases=out),open(P/"audio"/"timeline_novo.json","w"),ensure_ascii=False,indent=1)
 for x in (bruto,limpo,junto): x.unlink(missing_ok=True)
 g2=[out[k+1]["ini"]-out[k]["fim"] for k in range(len(out)-1)]
 print(f"pronto: {total/60:.2f} min | pausas agora: mediana {st.median(g2):.2f} s | alongadas: {sum(o['pausa']>0 for o in out)} de {len(out)}")
