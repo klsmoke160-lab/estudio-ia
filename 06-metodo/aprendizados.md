@@ -36,3 +36,7 @@
 - **Causa provável:** a mixagem passava por um limitador a -6 dBFS (`alimiter=limit=0.5`), que agia em 27% da fala, cortando até 4,5 dB. Depois vinha outro limitador para chegar a -14 LUFS.
 - **Agora:** sem limitador no meio da mixagem. No final há só um limitador suave em -1 dB, e o alvo de volume vem do plano (`ESTILO["lufs"]`). Para a voz da DarkPlanner, que já sai em -16 LUFS, use -16: quase nada é limitado.
 - **Testes:** voz, música e efeitos isolados (vídeos de 45 s) soavam iguais, porque a música fica cerca de 28 dB abaixo da voz quando ela fala. A trilha não era a causa.
+
+## 2026-12-09 — pauta: conferir o que já foi feito antes de sugerir
+
+Antes de sugerir tema, listar `04-projetos/` e cortar o que já virou vídeo ou é variação dele. O dono recusou 5 rodadas porque repetiam MKUltra, Northwoods etc. ou eram amplas demais. O que ele aceita: mistério ou conspiração conhecida, com cerimônia ou cena forte, para o Rasura separar prova de lenda.
