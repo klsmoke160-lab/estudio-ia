@@ -100,7 +100,7 @@ NOMES_CAP = {k: k for k in T_}
 
 _M = pathlib.Path("/home/user/estudio-ia/05-biblioteca/musica/mixkit")
 ESTILO = dict(cinema=True, tint=T_, dur_plano=4.0, zoom=0.045, nasce=4.0, nasce_abertura=0.4, brilho=0.05,
-              cama=-24, golpe=-3, lufs=-16.0,
+              cama=-24, golpe=-3, lufs=-16.0, voz_original=True,
               trilha=[(_M / "piano-horror-francisco-alvear.mp3", "ABERTURA", -16),
                       (_M / "tapis-eugenio-mininni.mp3", "UM CLUBE DE JORNALISTAS", -19),
                       (_M / "echoes-andrew-ev.mp3", "A CORUJA E O FOGO", -16),

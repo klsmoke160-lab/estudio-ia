@@ -197,7 +197,7 @@ if __name__=="__main__":
         for s in e["shots"]:
             if s["tipo"]=="doc" and not s.get("titulo"): EV.append((s["a"],"papel/papel-%d"%(1+len(EV)%3),-19))
         EV=[x for x in EV if (SFX/(x[1]+".wav")).exists()]
-        inp=["-i",str(P/"narracao/narracao_tratada.wav")]; bed=E.get("cama",-27)
+        inp=["-i",str(P/("narracao/voz_original.wav" if E.get("voz_original") else "narracao/narracao_tratada.wav"))]; bed=E.get("cama",-27)
         TR=E.get("trilha")   # [(arquivo, capitulo_ou_segundo), ...]: música de verdade no lugar do zumbido sintético
         if TR:
             caps={}
@@ -224,6 +224,9 @@ if __name__=="__main__":
         def med(f):
             r=subprocess.run(["ffmpeg","-nostats","-i",str(f),"-af","ebur128=peak=true","-f","null","-"],capture_output=True,text=True).stderr
             return float(re.findall(r"I:\s+(-?[\d.]+) LUFS",r)[-1]),float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS",r)[-1])
+        if E.get("voz_original"):   # dono pediu a voz como veio: sem ganho, sem limitador, sem normalizar
+            subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(P/"audio/mix.wav"),"-ar","48000","-c:a","pcm_s16le",str(P/"audio/final.wav")],check=True)
+            I2,pk=med(P/"audio/final.wav"); print("som (voz original):",len(EV),"eventos |",I2,"LUFS | pico",pk); sys.exit(0)
         ALVO=E.get("lufs",-14.0); I,_=med(P/"audio/mix.wav"); g=ALVO-I
         for _ in range(3):
             subprocess.run(["ffmpeg","-loglevel","error","-y","-i",str(P/"audio/mix.wav"),"-af",f"volume={g:.2f}dB,alimiter=limit=0.891:level=0:attack=5:release=150","-ar","48000","-c:a","pcm_s16le",str(P/"audio/final.wav")],check=True)
