@@ -11,7 +11,7 @@
 Opções:
 - Bohemian Grove: o Que os Presidentes Fazem na Floresta Onde Mulheres Não Entram
 - o ritual SECRETO dos homens mais PODEROSOS da América
-- Eles Queimam um "Corpo" Todo Verão. E os Presidentes Assistem
+- A Floresta Secreta Que Recebeu Nixon, Reagan e Eisenhower
 - O Que Acontece na Floresta Onde os Presidentes Americanos Se Escondem (o anterior)
 - O Ritual Secreto da Elite Americana: o Que os Documentos Provam
 - Bohemian Grove: a Floresta Onde Presidentes Queimam um Corpo Todo Verão
