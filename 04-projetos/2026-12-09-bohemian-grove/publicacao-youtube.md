@@ -11,7 +11,7 @@
 Opções:
 - O Ritual Secreto da Elite Americana: o Que os Documentos Provam
 - Bohemian Grove: a Floresta Onde Presidentes Queimam um Corpo Todo Verão
-- Combina com a capa J1: Eles Invocam uma Coruja Gigante Toda Noite de Julho. Presidentes Estavam Lá
+- Combina com a capa J1: Eles Invocam uma Coruja Gigante na Floresta. Presidentes Americanos Estavam Lá
 - Formato Acervo R: o acampamento secreto dos presidentes onde eles QUEIMAM UM CORPO
 
 ## Capa
