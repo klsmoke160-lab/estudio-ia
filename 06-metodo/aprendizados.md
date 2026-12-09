@@ -43,4 +43,4 @@ Antes de sugerir tema, listar `04-projetos/` e cortar o que já virou vídeo ou 
 
 ## 2026-12-09 — narração: o dono prefere o áudio do DarkPlanner sem tratamento
 
-No Bohemian Grove, o dono ouviu a versão tratada (filtro de graves, pausas alongadas e loudnorm) e pediu o original. Por padrão, usar `tratar_narracao.py --original` (só alinha) e mandar a versão tratada apenas se ele pedir. Também: letreiro de tela cheia com mais de cerca de 25 caracteres sai da tela na fonte do `doc_motor`; quebrar em duas linhas com `\n` ou encurtar.
+No Bohemian Grove, o dono ouviu a versão tratada (filtro de graves, pausas alongadas e loudnorm) e pediu o original. Por padrão, usar `tratar_narracao.py --original` (só alinha) e mandar a versão tratada apenas se ele pedir. Depois ele pediu o áudio "não tratado" de vez: o padrão para ele passa a ser `voz_original=True` no ESTILO do plano (voz como veio do DarkPlanner, sem normalizar nem limitar a mixagem final; trilha e efeitos por baixo). Também: letreiro de tela cheia com mais de cerca de 25 caracteres sai da tela na fonte do `doc_motor`; quebrar em duas linhas com `\n` ou encurtar.
