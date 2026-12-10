@@ -22,7 +22,7 @@ Pesquisa: [03-referencias/analises/2026-12-09-karl-koch.md](../../03-referencias
 - [x] 3. Narração (dono, DarkPlanner): parte 1 leve (5:47), 2a (3:17) e 2b (4:57), conferidas por transcrição sem falta de frase
 - [x] 4. Documentos, fotos e filmes com licença (`docs/LISTA.md`)
 - [x] 5. Capa, título e descrição (`render/capa-J1.jpg`, `capa-J2.jpg`, `publicacao-youtube.md`)
-- [x] 6. Montagem, som e revisão: `render/karl-koch.mp4` (envio: `karl-koch-envio.mp4`), 226 planos, voz original −21 LUFS, sincronia conferida em 4 pontos, nenhum plano escuro
+- [x] 6. Montagem, som e revisão: `render/karl-koch.mp4` (envio: `karl-koch-envio.mp4`, vídeo a 3 Mbps para caber no limite de 400 MB), 226 planos, voz original −21 LUFS, sincronia conferida em 4 pontos, nenhum plano escuro
 
 ## Gancho (regra em `06-metodo/ganchos.md`)
 
