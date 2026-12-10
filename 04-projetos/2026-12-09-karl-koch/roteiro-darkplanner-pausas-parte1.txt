@@ -12,7 +12,7 @@ E o que os documentos dizem, e o que não dizem, sobre a morte na floresta. <bre
 Karl Werner Lothar Koch nasceu em Hannover, no dia vinte e dois de julho de mil novecentos e sessenta e cinco. <break time="0.5s"/>
 A infância não foi fácil. <break time="0.5s"/> A mãe morreu de câncer quando ele ainda era criança. <break time="0.5s"/> O pai bebia. <break time="0.8s"/>
 Karl gostava de astronomia e participava do conselho estadual de estudantes. <break time="0.5s"/>
-Em mil novecentos e setenta e nove, o pai deu a ele um livro. <break time="0.5s"/> Era um volume de uma trilogia americana chamada Illuminatus! <break time="0.5s"/> , de Robert Shea e Robert Anton Wilson. <break time="0.5s"/>
+Em mil novecentos e setenta e nove, o pai deu a ele um livro. <break time="0.5s"/> Era um volume de uma trilogia americana chamada Illuminatus, de Robert Shea e Robert Anton Wilson. <break time="0.5s"/>
 O livro é uma sátira. <break time="0.5s"/> Conta que todas as instituições do mundo são fachadas de uma sociedade secreta, os Illuminati. <break time="0.5s"/> Tudo é exagerado de propósito, cheio de drogas, de humor e de paranoia. <break time="0.5s"/>
 Mas Karl não leu como piada. <break time="0.5s"/>
 No livro, existe um personagem que luta contra os Illuminati. <break time="0.5s"/> Ele se chama Hagbard Celine. <break time="0.5s"/> E existe um número que aparece em todo lugar, como se fosse um sinal escondido: o vinte e três. <break time="0.5s"/>

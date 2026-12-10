@@ -1,0 +1,21 @@
+A conexão vinha de longe. <break time="0.5s"/> Os pacotes demoravam demais para ser de alguém de Berkeley. <break time="0.5s"/> O invasor usava comandos que os americanos não usavam. <break time="0.5s"/> E às vezes escolhia senhas em alemão. <break time="0.5s"/>
+O rastro passou por uma rede comercial, chegou a universidades alemãs em Bremen e em Karlsruhe, e terminou num modem público de outra cidade alemã. <break time="0.5s"/>
+Mas o invasor entrava e saía rápido. <break time="0.5s"/> Não dava tempo de rastrear a ligação até a casa dele. <break time="0.5s"/>
+Foi aí que Stoll criou uma isca. <break time="0.5s"/>
+Ele escreveu arquivos falsos. <break time="0.8s"/> Memorandos sobre computadores que apoiariam o programa SDI, cheios de jargão do governo. <break time="0.5s"/> Tudo inventado. <break time="0.8s"/> Junto, uma lista de endereços e cartas de uma secretária que não existia, oferecendo mais documentos pelo correio. <break time="0.5s"/>
+O invasor achou os arquivos. <break time="0.5s"/> E passou mais de uma hora lendo. <break time="0.5s"/>
+Foi o tempo que os técnicos alemães precisavam. <break time="0.5s"/> A ligação foi rastreada até Hannover. <break time="0.5s"/> Até o telefone de Markus Hess. <break time="0.5s"/>
+Stoll conta que comemorou com milk-shake de morango. <break time="0.5s"/>
+Mas a comemoração foi cedo demais. <break time="0.5s"/> Meses depois, chegou ao laboratório uma carta enviada de dentro dos Estados Unidos. <break time="0.5s"/> Endereçada à secretária que não existia. <break time="0.5s"/> A pessoa pedia para entrar na lista do falso projeto SDI. <break time="0.5s"/>
+A informação tinha saído de um computador em Berkeley, passado por um hacker na Alemanha e chegado a alguém nos Estados Unidos que queria documentos secretos. <break time="0.5s"/>
+Para Stoll, aquilo só tinha um nome: espionagem. <break time="0.5s"/>
+<break time="1.5s"/>
+Enquanto Stoll caçava Markus Hess, Karl Koch estava afundando. <break time="0.5s"/>
+Em abril de mil novecentos e oitenta e seis aconteceu o acidente nuclear de Chernobil. <break time="0.5s"/> Segundo o relato que virou livro na Alemanha, Karl, já viciado, chegou a achar que o desastre tinha relação com um computador de usina em que ele tinha entrado. <break time="0.5s"/>
+Em fevereiro de mil novecentos e oitenta e sete, ele interrompeu uma viagem à Espanha e se internou numa clínica psiquiátrica em Aachen para tratar a dependência. <break time="0.5s"/> Ficou três meses. <break time="0.8s"/>
+Em junho daquele ano, a polícia alemã revistou o apartamento de Markus Hess. <break time="0.5s"/> Não houve prisão. <break time="0.8s"/> O rastreamento do telefone não tinha autorização da Justiça, e o caso foi arquivado. <break time="0.5s"/>
+Em mil novecentos e oitenta e oito, Karl estava sem dinheiro. <break time="0.5s"/> Procurou repórteres de uma emissora de televisão alemã e ofereceu uma demonstração: entraria ao vivo no computador de um centro de pesquisa nuclear. <break time="0.5s"/> O preço era dez mil marcos. <break time="0.5s"/>
+A notícia chegou à polícia. <break time="0.5s"/> E Karl percebeu que estava cercado. <break time="0.5s"/>
+Na Alemanha Ocidental existia uma anistia para espiões que se entregassem e contassem tudo. <break time="0.5s"/> Em julho de mil novecentos e oitenta e oito, Karl foi ao serviço de inteligência interno do país e se entregou. <break time="0.5s"/> Outro hacker do grupo, Hans Heinrich Hübner, conhecido como Pengo, fez o mesmo. <break time="0.5s"/>
+Foi o depoimento dos dois que revelou a ligação com o KGB. <break time="0.5s"/>
+Karl passou meses sendo interrogado. <break time="0.5s"/> Primeiro pelo serviço de inteligência. <break time="0.5s"/> Depois pela polícia federal. <break time="0.8s"/> Segundo uma revista alemã de tecnologia, em parte desse tempo ele estava sob medicação forte. <break time="0.5s"/>
