@@ -32,3 +32,13 @@ Assisti a uma folha de quadros do vídeo inteiro e corrigi três coisas:
 - O filme *Vision in the Forest* (1957) mostrava a cartela "A Public Service Program" e uma família de camisa xadrez. Sobrou dele só uma cena de mata sem pessoas (136 s). As outras cenas de floresta vêm do *Redwood Saga*.
 - Cinco cenas do filme de 1970 e uma do Muro (151 s) caíam em tela preta. Troquei pelas máquinas de dados, depois de medir o brilho de cada cena.
 - Medi o brilho de todos os planos. Nenhum ficou preto; os mais escuros são os de floresta com o tom vermelho do capítulo.
+
+## Capa refeita por referência
+
+O dono achou ruins as capas J1 e J2 e pediu referências. Eu tinha pulado a etapa 1 de `06-metodo/capa.md`, que manda pesquisar as capas que funcionam no tema antes de criar.
+
+Busquei as capas do caso no YouTube. As mais vistas são a de 1,69 mi, a de 522 mil e a de 356 mil, e todas repetem o rosto no centro, a pirâmide com o olho e a floresta. A análise está em `03-referencias/analises/2026-12-10-capas-karl-koch.md`.
+
+Refiz a capa no padrão "rosto no centro" (`capa_rosto.py`). A R1 tem o texto "O QUE ELE SABIA?"; a R2 é a mesma sem texto, com o artigo de Stoll grifado.
+
+**Lição:** mesmo com um modelo de capa pedido antes (o do JFK), cada tema novo começa pela pesquisa de capas dele.
