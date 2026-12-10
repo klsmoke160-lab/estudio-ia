@@ -19,7 +19,7 @@ Pesquisa: [03-referencias/analises/2026-12-09-karl-koch.md](../../03-referencias
 
 - [x] 1. Ideia e critério de pronto
 - [x] 2. Roteiro (`roteiro-completo.txt`) e versões para o DarkPlanner (`-pausas-parte1.txt`, 7,9 mil caracteres; `-pausas-parte2.txt`, 9,7 mil, também dividida em `-parte2a.txt` e `-parte2b.txt`)
-- [ ] 3. Narração (dono, DarkPlanner)
+- [ ] 3. Narração (dono, DarkPlanner): chegaram a 2a (3:17) e a 2b (4:57) em 10/12, conferidas por transcrição sem falta de frase; falta a parte 1
 - [x] 4. Documentos, fotos e filmes com licença (`docs/LISTA.md`)
 - [x] 5. Capa, título e descrição (`render/capa-J1.jpg`, `capa-J2.jpg`, `publicacao-youtube.md`)
 - [ ] 6. Montagem, som e revisão (plano em `motor/plano.py`, ensaio mudo renderizado; falta trocar pelo áudio real)
