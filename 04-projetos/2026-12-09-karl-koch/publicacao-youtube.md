@@ -20,12 +20,15 @@ Opções:
 
 ## Capa
 
-- **Principal (modelo da capa do JFK):** `render/capa-J1.jpg`.
-  - À direita, Karl Koch em 1985 (Schnittwerk, CC BY-SA 4.0), em preto e branco sobre fundo preto.
-  - À esquerda, o texto "CAÇAVA OS / ILLUMINATI".
-  - Também à esquerda, o recorte do artigo de Stoll de 1988, com "nuclear, sdi, kh-11, norad" marcado.
-- **Teste:** `render/capa-J2.jpg`, com o texto "MORREU / NO DIA 23".
-- O vídeo cumpre a promessa da capa. Mostra a crença dele nos Illuminati, as palavras que o grupo procurava nos computadores militares e o dia em que ele sumiu (23/05/1989).
+Refeita no dia 10/12 a partir das capas de referência do caso (`03-referencias/analises/2026-12-10-capas-karl-koch.md`). O dono achou ruins as J1 e J2.
+
+- **Principal:** `render/capa-R1.jpg`.
+  - O Karl Koch real (1985, Schnittwerk, CC BY-SA 4.0) recortado no centro, sobre vermelho-escuro.
+  - À esquerda, a pirâmide da nota de um dólar, com o olho circulado.
+  - À direita, a floresta (*Redwood Saga*, 1940).
+  - Texto: "O QUE ELE / SABIA?".
+- **Teste:** `render/capa-R2.jpg`, sem texto e com o trecho grifado do artigo de Stoll.
+- **Anteriores, só para comparar:** `capa-J1.jpg` e `capa-J2.jpg`, no modelo do JFK.
 
 ## Descrição
 
