@@ -21,12 +21,12 @@ def Dc(*ks): return [("doc", k) for k in ks]
 
 # ---------- filmes ----------
 MURO = C("Wall1962", 23, 46, 81, 349, 427, 337, 431, 535)       # o Muro (The Wall, USIA 1962)
-NOITE = C("Wall1962", 151, 221, 407)                             # Berlim à noite
+NOITE = C("Wall1962", 338, 43, 407, 539)                         # arame, sombra, rua vazia (sem tela preta)
 BERLIM = C("Berlin1961", 11, 16, 63, 58, 72, 77, 84, 2)           # Berlim 1961 (cinejornal Universal)
-COMP = C("Fairchild1960", 232, 180, 206, 129, 258, 801, 832, 981, 1059, 1105)   # salas de computador
+COMP = C("Fairchild1960", 232, 180, 206, 129, 801, 981, 1059, 1105)   # salas de computador
 ESCURO = C("Fairchild1960", 559, 180)                            # painel no escuro
-DADOS = C("DataProc1970", 75, 94, 188, 226, 301, 320, 470, 602)   # processamento de dados
-MATA = C("Forest1957", 6, 112, 131, 310) + C("RedwoodS1940", 159, 207, 231)   # floresta
+DADOS = C("DataProc1970", 95, 184, 204, 234, 318, 466, 480, 600, 610, 87)   # máquinas de dados, sem rostos
+MATA = C("RedwoodS1940", 236, 207, 165, 112) + C("Forest1957", 136) + C("RedwoodS1940", 220, 159, 187)   # só árvores (conferido o brilho)
 
 # ---------- documento: Stoll, CACM 1988 ----------
 LV = "Clifford Stoll, \"Stalking the Wily Hacker\", Communications of the ACM, maio de 1988"
