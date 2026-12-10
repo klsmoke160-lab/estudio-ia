@@ -24,3 +24,11 @@
 ## Próximo passo
 
 O dono manda o áudio do DarkPlanner. Aí entram a voz original sem tratamento, o render final, a revisão do vídeo inteiro e os tempos dos capítulos.
+
+## Revisão do ensaio
+
+Assisti a uma folha de quadros do vídeo inteiro e corrigi três coisas:
+
+- O filme *Vision in the Forest* (1957) mostrava a cartela "A Public Service Program" e uma família de camisa xadrez. Sobrou dele só uma cena de mata sem pessoas (136 s). As outras cenas de floresta vêm do *Redwood Saga*.
+- Cinco cenas do filme de 1970 e uma do Muro (151 s) caíam em tela preta. Troquei pelas máquinas de dados, depois de medir o brilho de cada cena.
+- Medi o brilho de todos os planos. Nenhum ficou preto; os mais escuros são os de floresta com o tom vermelho do capítulo.
