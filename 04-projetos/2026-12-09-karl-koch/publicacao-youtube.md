@@ -6,17 +6,19 @@
 
 ## Título
 
-**Escolhido:** O Hacker Que Caçava os Illuminati Foi Encontrado Queimado numa Floresta
+**Escolhido:** O Hacker Obcecado pelo Número 23 Sumiu no Dia 23
 
-Tudo o que o título promete aparece no vídeo. Karl dizia combater os Illuminati (biografia e Phrack 27). O corpo foi achado carbonizado num bosque perto de Ohof (Phrack 27, Spiegel).
+Tem 48 caracteres e cabe inteiro no celular. O título anterior era quase igual ao do vídeo de 1,69 mi sobre o mesmo caso ("The Hacker Who Chased the Illuminati and Was Found Burned in a Forest") e não se diferenciava. Este usa a coincidência que o vídeo explica no capítulo "O número vinte e três" e que ainda não está nos títulos dos concorrentes. A capa ("O QUE ELE SABIA?", com a pirâmide) completa o título sem repetir.
+
+Tudo o que ele afirma tem documento. A obsessão pelo 23 vem do livro *Illuminatus!* (DE-K, biografia de 1999). O sumiço em 23/05/1989 está na Phrack 27 e no DE-K. Cuidado: ele **sumiu** no dia 23; o corpo foi achado cerca de uma semana depois, e a data da morte não foi provada. Nunca escrever "morreu no dia 23".
 
 Opções:
-- Ele Vendeu Segredos dos EUA ao KGB e Apareceu Queimado numa Floresta
-- O Garoto Que Acreditava nos Illuminati e Invadiu os Computadores Militares dos EUA
-- 75 Centavos: o Erro Que Revelou uma Rede de Espionagem do KGB
-- o hacker que caçava os ILLUMINATI morreu aos 23 anos, no dia 23 (formato Acervo R)
-- Karl Koch: o Hacker do KGB Que Morreu Obcecado pelo Número 23
-- A Testemunha do Maior Caso de Espionagem da Alemanha Apareceu Queimada
+- Obcecado pelo Número 23, Ele Sumiu no Dia 23 e Foi Achado Queimado numa Floresta (mais completo, 77 caracteres)
+- O Hacker Que Vendia Segredos ao KGB Sumiu Justamente no Dia 23
+- Ele Tinha 23 Anos, Era Obcecado pelo 23 e Sumiu no Dia 23
+- A Testemunha do KGB Que Sumiu no Dia 23 e Apareceu Queimada numa Floresta
+- 75 Centavos: o Erro Que Revelou uma Rede de Espionagem do KGB (linha do Stoll, para outro vídeo ou um Short)
+- O Hacker Que Caçava os Illuminati Foi Encontrado Queimado numa Floresta (o anterior, igual ao concorrente)
 
 ## Capa
 
@@ -33,7 +35,7 @@ Refeita no dia 10/12 a partir das capas de referência do caso (`03-referencias/
 ## Descrição
 
 ```
-Em 1989, o corpo de um hacker de 23 anos foi encontrado queimado numa floresta da Alemanha. Karl Koch acreditava que os Illuminati governavam o mundo, invadiu computadores militares dos Estados Unidos com um grupo que vendia o que achava ao KGB, e era a principal testemunha do caso. Tinha sumido no dia 23.
+Karl Koch tinha 23 anos e passou a vida obcecado pelo número 23. No dia 23 de maio de 1989, saiu do trabalho para almoçar e não voltou. Uma semana depois, foi encontrado queimado numa floresta da Alemanha. Ele acreditava que os Illuminati governavam o mundo, fazia parte de um grupo de hackers que vendia ao KGB o que achava em computadores do Ocidente, e era a principal testemunha do caso.
 
 Neste vídeo: como um garoto de Hannover virou "Hagbard", como um astrônomo americano descobriu a invasão por causa de 75 centavos e montou uma armadilha com documentos falsos, e o que os documentos dizem, e o que não dizem, sobre a morte na floresta.
 
