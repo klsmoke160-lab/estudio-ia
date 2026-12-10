@@ -54,3 +54,9 @@ O dono avisou que a 2b "não tá indo". Como a parte 1, com 7,9 mil caracteres, 
 - **Parte 1:** o dono reclamou que a voz parava toda hora. A parte 1 saiu no modo `--leve` (só 4 pausas, entre capítulos) e o áudio veio limpo.
 - **Montagem:** juntei 1 + 2a + 2b e alinhei com `--original`. Cuidado: o alinhador abre 3,5 s para a cartela de título, então a voz do vídeo precisa ser a versão alinhada (mesmo nível da crua), não a junção direta.
 - **Resultado:** `render/karl-koch.mp4`, 14:10, com 226 planos. Conferi a folha de quadros, o brilho de cada plano (nenhum escuro) e a sincronia em 4 pontos, com a fala ouvida batendo com a legenda. Os capítulos da descrição foram atualizados.
+
+## Título novo e niche finder de espionagem
+
+- **Título:** o anterior era quase igual ao do concorrente de 1,8 mi. O novo é "O Hacker Obcecado pelo Número 23 Sumiu no Dia 23". Corrigi uma opção antiga que dizia "morreu no dia 23"; ele sumiu nesse dia, e a data da morte não foi provada.
+- **Niche finder:** 20 termos de hackers, espionagem, KGB, CIA e mortes misteriosas. Foram 279 canais conferidos e 24 novos passaram no filtro. Sugeri 5 temas, com o "The Thing" (a embaixada que era um microfone) em primeiro. Análise em `03-referencias/analises/2026-12-10-niche-finder-espionagem-temas.md`.
+- **Detalhe técnico:** `pgrep -f` com caminho relativo não acha o processo iniciado com outro caminho; esperar pelo PID.
