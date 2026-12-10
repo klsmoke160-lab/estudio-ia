@@ -51,3 +51,7 @@ O 1 ganhou porque é uma cena concreta com uma morte sem explicação, combina c
 ## Parte 2b reescrita (10/12)
 
 O DarkPlanner não aceitou a parte 2b. Ela concentrava as palavras sobre a morte ("corpo carbonizado", "queimado com gasolina", "ateado fogo ao próprio corpo", "suicídio", "matá-lo", "assassinato", "drogas") e tinha o apóstrofo de "Cuckoo's". Reescrevi 13 frases no `roteiro-completo.txt` com palavras mais leves e os mesmos fatos: "já sem vida", "havia gasolina no local", "nenhuma outra pessoa estava envolvida", "quem duvida da versão oficial", "O Ovo do Cuco". Os textos do DarkPlanner agora saem do `motor/darkplanner.py`, que segue a mesma regra de pausas (conferi contra as partes 1 e 2a). A 2b também ficou em duas: `-parte2b1.txt` (2,4 mil caracteres) e `-parte2b2.txt` (3,4 mil).
+
+## Parte 1 com menos pausas (10/12)
+
+O dono disse que a voz parava toda hora na parte 1. Saiu a `roteiro-darkplanner-parte1-leve.txt` (`motor/darkplanner.py --leve`): sem pausa entre frases, só 1,2 s entre capítulos (4 pausas no total, antes eram mais de 60). Corrige também o "Illuminatus! <pausa> ," da versão antiga, que o dono ainda estava usando.

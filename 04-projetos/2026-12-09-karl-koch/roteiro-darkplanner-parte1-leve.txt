@@ -1,0 +1,49 @@
+Junho de mil novecentos e oitenta e nove. Uma floresta no norte da Alemanha Ocidental.
+A polícia encontra um carro abandonado entre as árvores. Perto dele, no chão, está um corpo queimado.
+O corpo é de Karl Koch. Ele tinha vinte e três anos.
+Tinha sumido no dia vinte e três de maio. E passou boa parte da vida obcecado pelo número vinte e três.
+Três meses antes, a televisão alemã tinha anunciado o maior caso de espionagem do país em quinze anos. Karl era um dos hackers que venderam ao KGB, o serviço secreto soviético, o que encontravam dentro de computadores do Ocidente.
+E ele era a testemunha que tinha contado tudo à polícia.
+A polícia disse que foi suicídio. Muita gente até hoje não acredita.
+Nesse vídeo eu vou contar como um garoto de Hannover, que acreditava que os Illuminati governavam o mundo, foi parar dentro dos computadores militares dos Estados Unidos.
+Como um astrônomo americano descobriu tudo por causa de uma diferença de setenta e cinco centavos.
+E o que os documentos dizem, e o que não dizem, sobre a morte na floresta.
+<break time="1.2s"/>
+Karl Werner Lothar Koch nasceu em Hannover, no dia vinte e dois de julho de mil novecentos e sessenta e cinco.
+A infância não foi fácil. A mãe morreu de câncer quando ele ainda era criança. O pai bebia.
+Karl gostava de astronomia e participava do conselho estadual de estudantes.
+Em mil novecentos e setenta e nove, o pai deu a ele um livro. Era um volume de uma trilogia americana chamada Illuminatus, de Robert Shea e Robert Anton Wilson.
+O livro é uma sátira. Conta que todas as instituições do mundo são fachadas de uma sociedade secreta, os Illuminati. Tudo é exagerado de propósito, cheio de drogas, de humor e de paranoia.
+Mas Karl não leu como piada.
+No livro, existe um personagem que luta contra os Illuminati. Ele se chama Hagbard Celine. E existe um número que aparece em todo lugar, como se fosse um sinal escondido: o vinte e três.
+Em mil novecentos e oitenta e dois, Karl comprou o primeiro computador com o dinheiro que ganhava no conselho de estudantes. Deu a ele o nome do computador do livro.
+Em agosto de mil novecentos e oitenta e quatro, o pai também morreu de câncer. Karl tinha dezenove anos e estava sozinho.
+<break time="1.2s"/>
+Segundo a biografia escrita depois da morte dele, Karl herdou duzentos e quarenta mil marcos e deu metade às irmãs. Com a outra metade, alugou um apartamento em Hannover e comprou computadores.
+Foi nessa época que ele conheceu a cocaína. E foi nessa época que ele virou Hagbard.
+Era o nome que ele usava nas redes de computador. O mesmo nome do herói do livro.
+Karl estava convencido de que os Illuminati existiam de verdade, do jeito que o livro descrevia. E, como o personagem, queria combatê-los. A arma dele era o computador.
+Em mil novecentos e oitenta e cinco, ele e outros hackers começaram a se encontrar num café de Hannover. O grupo depois virou a filial da cidade do Chaos Computer Club, o clube de hackers mais famoso da Alemanha.
+Naquele tempo, a internet ainda não existia como hoje. Mas universidades, laboratórios e bases militares já estavam ligados por redes. E quase ninguém se preocupava com senha.
+Em uma de cada vinte máquinas, para entrar, bastava o nome de usuário e a senha que vinham de fábrica.
+<break time="1.2s"/>
+No grupo de Karl havia um programador de Hannover chamado Markus Hess. Havia um especialista em computadores da Siemens chamado Dirk Brezinski. E havia um ex-crupiê de cassino chamado Peter Carl, que vivia sem dinheiro.
+Foi dele a ideia. Se eles conseguiam entrar em computadores americanos, alguém pagaria pelo que encontravam lá dentro.
+E do outro lado do Muro de Berlim estava o KGB.
+Em mil novecentos e oitenta e seis, eles foram oferecer o serviço em Berlim Oriental. Segundo a reconstituição do caso, primeiro riram deles. Depois, um oficial soviético chamado Sergei aceitou ouvir. E pediu uma prova.
+Os hackers entregaram material de teste. Senhas. Endereços de computadores. Programas.
+Peter Carl virou o mensageiro. Levava disquetes para o lado oriental e voltava com dinheiro e novos pedidos.
+O KGB queria programas de projeto de chips, de engenharia, de computação do Ocidente, tudo o que a União Soviética não conseguia comprar.
+Quanto eles ganharam nunca ficou claro. A imprensa falou em centenas de milhares de marcos. O tribunal, anos depois, chegou a cerca de noventa mil.
+Enquanto isso, quem fazia o trabalho de entrar nas máquinas eram principalmente Markus Hess e o próprio Karl. E, do outro lado do oceano, alguém começou a perceber.
+<break time="1.2s"/>
+Agosto de mil novecentos e oitenta e seis. Laboratório Lawrence Berkeley, na Califórnia.
+Clifford Stoll era astrônomo. Tinha acabado de ser transferido para cuidar dos computadores do laboratório.
+Uma das primeiras tarefas dele foi conferir a conta de uso das máquinas. E a conta não fechava. Faltavam setenta e cinco centavos de dólar.
+Alguém tinha usado o computador sem pagar. E não havia nenhuma conta de cobrança com o nome dessa pessoa.
+Qualquer um teria ignorado. Stoll foi atrás.
+E descobriu que tinha um invasor dentro do sistema. Alguém que entrava de fora, virava administrador da máquina e usava o laboratório como trampolim para outros computadores.
+Stoll tomou uma decisão estranha. Em vez de fechar a porta, deixou o invasor entrar. E passou a imprimir tudo o que ele fazia.
+No artigo que publicou em maio de mil novecentos e oitenta e oito, Stoll conta o que viu em dez meses. O invasor tentou entrar em cerca de quatrocentos e cinquenta computadores. Conseguiu entrar em mais de trinta.
+A maioria era de bases militares e de empresas que trabalhavam para a defesa americana.
+E ele procurava sempre as mesmas palavras dentro dos arquivos. Nuclear. SDI, o programa de defesa antimísseis do presidente Reagan. NORAD, o comando de defesa aérea. E KH onze, um satélite espião.
