@@ -1,6 +1,6 @@
 # Karl Koch: o hacker que caçava os Illuminati
 
-> Data: 2026-12-09 · Tipo: projeto · Status: roteiro pronto, aguardando a narração
+> Data: 2026-12-09 · Tipo: projeto · Status: montado em ensaio, aguardando a narração
 
 **Resumo:** documentário longo do Rasura sobre Karl Koch, o hacker de Hannover que acreditava nos Illuminati, participou da venda de dados ao KGB, se entregou e foi achado carbonizado numa floresta em 1989. O roteiro tem cerca de 2.300 palavras e 11 capítulos (cerca de 15 min). Regra do vídeo: separar o que é documento do que é lenda. O tema saiu do niche finder de seitas de 09/12, escolhido pelo dono.
 
@@ -18,11 +18,11 @@ Pesquisa: [03-referencias/analises/2026-12-09-karl-koch.md](../../03-referencias
 ## Checklist
 
 - [x] 1. Ideia e critério de pronto
-- [x] 2. Roteiro (`roteiro-completo.txt`) e versões para o DarkPlanner (`-pausas-parte1.txt`, 7,9 mil caracteres; `-pausas-parte2.txt`, 9,7 mil)
+- [x] 2. Roteiro (`roteiro-completo.txt`) e versões para o DarkPlanner (`-pausas-parte1.txt`, 7,9 mil caracteres; `-pausas-parte2.txt`, 9,7 mil, também dividida em `-parte2a.txt` e `-parte2b.txt`)
 - [ ] 3. Narração (dono, DarkPlanner)
-- [ ] 4. Documentos, fotos e filmes com licença
-- [ ] 5. Capa, título e descrição
-- [ ] 6. Montagem, som e revisão
+- [x] 4. Documentos, fotos e filmes com licença (`docs/LISTA.md`)
+- [x] 5. Capa, título e descrição (`render/capa-J1.jpg`, `capa-J2.jpg`, `publicacao-youtube.md`)
+- [ ] 6. Montagem, som e revisão (plano em `motor/plano.py`, ensaio mudo renderizado; falta trocar pelo áudio real)
 
 ## Gancho (regra em `06-metodo/ganchos.md`)
 
@@ -40,3 +40,10 @@ O 1 ganhou porque é uma cena concreta com uma morte sem explicação, combina c
 - Os sapatos e o círculo de grama queimada entram como boato sem documento, e o roteiro diz isso.
 - Chernobyl entra com "segundo o relato".
 - Nenhuma imagem de IA. Capas de livro e cenas do filme *23* têm dono.
+
+## Quando a narração chegar
+
+1. Salvar as partes em `narracao/` (parte1 e parte2, ou parte1, parte2a e parte2b).
+2. Juntar as partes como no Bohemian Grove, com 1,5 s de silêncio no começo e entre elas, em `narracao/voz_original.wav`. Depois alinhar o texto com `scripts/som/tratar_narracao.py <proj> <audio> --original`.
+3. `doc_motor.py <proj> edl`, `render`, `juntar`, `som` e `final karl-koch.mp4`.
+4. Trocar os tempos dos capítulos em `publicacao-youtube.md` pelos do áudio real.

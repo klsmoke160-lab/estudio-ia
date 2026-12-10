@@ -65,7 +65,7 @@ FOTOS_D = {
     "vax": foto("vax.jpg", 0.5, 0.95, "Computador VAX-11/780 · Emiliano Russo · domínio público"),
     "vt100": foto("vt100.jpg", 0.5, 0.95, "Terminal DEC VT100 · Jason Scott · CC BY 2.0"),
     "wilson": foto("wilson.jpg", 0.35, 0.9, "Robert Anton Wilson · frankenstoen · CC BY 2.0"),
-    "arpanet": foto("arpanet.png", 0.5, 0.95, "Mapa da ARPANET, março de 1977 · domínio público"),
+    "arpanet": foto("arpanet.jpg", 0.5, 0.95, "Mapa da ARPANET, março de 1977 · domínio público"),
     "teletype": foto("teletype.jpg", 0.5, 0.95, "Teletipo · Rama & Musée Bolo · CC BY-SA 2.0 fr"),
     "ccc": foto("ccc.jpg", 0.5, 0.95, "Chaos Computer Club, 2003 · Paul Vlaar · CC BY-SA 3.0"),
     "wau": foto("wau.jpg", 0.35, 0.9, "Wau Holland, fundador do Chaos Computer Club · Werner Pieper"),
@@ -170,7 +170,7 @@ R = [
 ("Stoll tomou uma decisão estranha", STOLL), ("E passou a imprimir tudo", F("teletype", COMP[2:3])),
 ("No artigo que publicou em maio", Dc("titulo")), ("O invasor tentou entrar", Dc("450")),
 ("A maioria era de bases militares", Dc("militar") + F("pentagono", [])), ("E ele procurava sempre", Dc("palavras")),
-("SDI, o programa", F("reagan", [])), ("NORAD, o comando", F("pentagono", [])), ("E KH onze", F("kh11", [])),
+("SDI, o programa", F("sdi", []) + F("reagan", [])), ("NORAD, o comando", F("pentagono", [])), ("E KH onze", F("kh11", [])),
 # A ARMADILHA
 ("A conexão vinha de longe", Dc("fig1")), ("E às vezes escolhia senhas em alemão", Dc("alemao")),
 ("O rastro passou por uma rede", Dc("bremen")), ("Mas o invasor entrava e saía", F("modem", COMP[:1])),
