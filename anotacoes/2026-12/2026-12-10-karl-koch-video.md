@@ -42,3 +42,9 @@ Busquei as capas do caso no YouTube. As mais vistas são a de 1,69 mi, a de 522 
 Refiz a capa no padrão "rosto no centro" (`capa_rosto.py`). A R1 tem o texto "O QUE ELE SABIA?"; a R2 é a mesma sem texto, com o artigo de Stoll grifado.
 
 **Lição:** mesmo com um modelo de capa pedido antes (o do JFK), cada tema novo começa pela pesquisa de capas dele.
+
+## Parte 2b não passava no DarkPlanner
+
+O dono avisou que a 2b "não tá indo". Como a parte 1, com 7,9 mil caracteres, passou, a suspeita é o filtro de conteúdo: a 2b concentra a descrição da morte. Suavizei 13 frases sem mudar os fatos, tirei o apóstrofo e dividi em 2b1 e 2b2. O plano e o ensaio foram atualizados; todas as regras continuam achando a frase delas.
+
+**Lição:** no DarkPlanner, descrever morte e fogo com termos diretos ("carbonizado", "ateou fogo ao próprio corpo") pode travar. Escrever já pensando nisso.

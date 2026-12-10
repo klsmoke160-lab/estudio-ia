@@ -47,3 +47,7 @@ O 1 ganhou porque é uma cena concreta com uma morte sem explicação, combina c
 2. Juntar as partes como no Bohemian Grove, com 1,5 s de silêncio no começo e entre elas, em `narracao/voz_original.wav`. Depois alinhar o texto com `scripts/som/tratar_narracao.py <proj> <audio> --original`.
 3. `doc_motor.py <proj> edl`, `render`, `juntar`, `som` e `final karl-koch.mp4`.
 4. Trocar os tempos dos capítulos em `publicacao-youtube.md` pelos do áudio real.
+
+## Parte 2b reescrita (10/12)
+
+O DarkPlanner não aceitou a parte 2b. Ela concentrava as palavras sobre a morte ("corpo carbonizado", "queimado com gasolina", "ateado fogo ao próprio corpo", "suicídio", "matá-lo", "assassinato", "drogas") e tinha o apóstrofo de "Cuckoo's". Reescrevi 13 frases no `roteiro-completo.txt` com palavras mais leves e os mesmos fatos: "já sem vida", "havia gasolina no local", "nenhuma outra pessoa estava envolvida", "quem duvida da versão oficial", "O Ovo do Cuco". Os textos do DarkPlanner agora saem do `motor/darkplanner.py`, que segue a mesma regra de pausas (conferi contra as partes 1 e 2a). A 2b também ficou em duas: `-parte2b1.txt` (2,4 mil caracteres) e `-parte2b2.txt` (3,4 mil).

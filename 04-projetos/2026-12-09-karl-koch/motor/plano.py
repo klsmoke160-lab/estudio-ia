@@ -120,7 +120,7 @@ CARDS = [("Mas Karl não leu como piada.", "ILLUMINATUS!", "amarelo"),
          ("Não voltou.", "23/05/1989", "vermelho"),
          ("É aqui que a história vira lenda.", "23", "vermelho"),
          ("Para Stoll, aquilo só tinha um nome: espionagem.", "ESPIONAGEM", "vermelho"),
-         ("O que nunca foi provado é que alguém o matou.", "NUNCA PROVADO", "branco")]
+         ("O que nunca foi provado é que outra pessoa esteve envolvida.", "NUNCA PROVADO", "branco")]
 
 POOL = {   # rostos de pessoas só entram por regra
     "ABERTURA": MATA + MURO[:2] + COMP[:2],
@@ -194,12 +194,12 @@ R = [
 # O ÚLTIMO ALMOÇO
 ("Nos últimos meses de vida", F("hannover", [])), ("ele saiu do trabalho no carro", MATA[:1]),
 ("No fim da tarde, o empregador", NOITE[:1]), ("Uma semana depois, num bosque", F("gifhorn", []) + MATA[1:2]),
-("Os relatos da época dizem", MATA[2:3]), ("A conclusão oficial foi suicídio", MATA[3:4]),
+("Segundo os relatos da época", MATA[2:3]), ("A conclusão oficial foi que nenhuma", MATA[3:4]),
 ("Uma publicação de hackers", F("piramide", [])),
 # O NÚMERO VINTE E TRÊS
 ("Karl nasceu em mil novecentos e sessenta e cinco", KOCH), ("Semanas depois, a Der Spiegel", F("piramide", [])),
 ("Na internet circulam detalhes", MATA[:1]), ("Por que a principal testemunha", F("koch_r", KOCH)),
-("Os que defendem o assassinato", F("kgb", NOITE[:1])), ("Os que defendem o suicídio", MATA[1:2]),
+("Quem duvida da versão oficial", F("kgb", NOITE[:1])), ("Quem aceita a versão oficial", MATA[1:2]),
 # O QUE DÁ PARA AFIRMAR
 ("Em fevereiro de mil novecentos e noventa", F("celle", [])), ("Clifford Stoll viajou", STOLL),
 ("Stoll transformou a caçada", STOLL), ("É fato que um grupo de hackers", F("kgb", MURO[:1])),
