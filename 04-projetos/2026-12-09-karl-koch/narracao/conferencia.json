@@ -1,0 +1,168 @@
+{
+ "reconhecido_pct": 89.1,
+ "fracas": [
+  {
+   "i": 0,
+   "ok": "2/8",
+   "texto": "Junho de mil novecentos e oitenta e nove.",
+   "ouvido": "Junho de 1989,"
+  },
+  {
+   "i": 5,
+   "ok": "3/6",
+   "texto": "Ele tinha vinte e três anos.",
+   "ouvido": "Ele tinha 23 anos,"
+  },
+  {
+   "i": 6,
+   "ok": "6/9",
+   "texto": "Tinha sumido no dia vinte e três de maio.",
+   "ouvido": "tinha sumido no dia 23 de maio,"
+  },
+  {
+   "i": 16,
+   "ok": "9/21",
+   "texto": "Karl Werner Lothar Koch nasceu em Hannover, no dia vinte e dois de julho de mil novecentos e sessenta e cinco.",
+   "ouvido": "Karl Werner Lotharkok nasceu em Hanover no dia 22 de julho de 1965."
+  },
+  {
+   "i": 21,
+   "ok": "8/14",
+   "texto": "Em mil novecentos e setenta e nove, o pai deu a ele um livro.",
+   "ouvido": "Em 1979, o pai deu a ele um livro."
+  },
+  {
+   "i": 30,
+   "ok": "1/4",
+   "texto": "o vinte e três.",
+   "ouvido": "o 23."
+  },
+  {
+   "i": 33,
+   "ok": "9/15",
+   "texto": "Em agosto de mil novecentos e oitenta e quatro, o pai também morreu de câncer.",
+   "ouvido": "Em agosto de 1984, o pai também morreu de câncer."
+  },
+  {
+   "i": 44,
+   "ok": "13/19",
+   "texto": "Em mil novecentos e oitenta e cinco, ele e outros hackers começaram a se encontrar num café de Hannover.",
+   "ouvido": "Em 1985, ele e outros hackers começaram a se encontrar num café de Hannover."
+  },
+  {
+   "i": 56,
+   "ok": "9/15",
+   "texto": "Em mil novecentos e oitenta e seis, eles foram oferecer o serviço em Berlim Oriental.",
+   "ouvido": "Em 1986 eles foram oferecer o serviço em Berlim Oriental."
+  },
+  {
+   "i": 72,
+   "ok": "2/8",
+   "texto": "Agosto de mil novecentos e oitenta e seis.",
+   "ouvido": "Agosto de 1986,"
+  },
+  {
+   "i": 78,
+   "ok": "4/7",
+   "texto": "Faltavam setenta e cinco centavos de dólar.",
+   "ouvido": "Faltavam 75 centavos de dólar."
+  },
+  {
+   "i": 88,
+   "ok": "14/21",
+   "texto": "No artigo que publicou em maio de mil novecentos e oitenta e oito, Stoll conta o que viu em dez meses.",
+   "ouvido": "No artigo que publicou em maio de 1988, Stoll conta o que viu em 10 meses."
+  },
+  {
+   "i": 96,
+   "ok": "4/6",
+   "texto": "E KH onze, um satélite espião.",
+   "ouvido": "E KH11, um satélite espião."
+  },
+  {
+   "i": 112,
+   "ok": "4/6",
+   "texto": "A ligação foi rastreada até Hannover.",
+   "ouvido": "A ligação foi rastreada à Terra Nova."
+  },
+  {
+   "i": 122,
+   "ok": "6/9",
+   "texto": "Enquanto Stoll caçava Markus Hess, Karl Koch estava afundando.",
+   "ouvido": "Enquanto Stol caçava Marcos Hess, Carl Koch estava afundando."
+  },
+  {
+   "i": 123,
+   "ok": "8/15",
+   "texto": "Em abril de mil novecentos e oitenta e seis aconteceu o acidente nuclear de Chernobil.",
+   "ouvido": "Em abril de 1986, aconteceu o acidente nuclear de Chernobyl."
+  },
+  {
+   "i": 130,
+   "ok": "5/11",
+   "texto": "Em mil novecentos e oitenta e oito, Karl estava sem dinheiro.",
+   "ouvido": "Em 1988, o Karl estava sem dinheiro."
+  },
+  {
+   "i": 137,
+   "ok": "14/21",
+   "texto": "Em julho de mil novecentos e oitenta e oito, Karl foi ao serviço de inteligência interno do país e se entregou.",
+   "ouvido": "tudo. Em julho de 1988, Carl foi ao serviço de inteligência interno do país e se entregou."
+  },
+  {
+   "i": 144,
+   "ok": "3/10",
+   "texto": "Dois de março de mil novecentos e oitenta e nove.",
+   "ouvido": "de março de 1989."
+  },
+  {
+   "i": 150,
+   "ok": "8/12",
+   "texto": "Entre eles, o de Karl Koch, vinte e três anos, de Hannover.",
+   "ouvido": "Entre eles, o de Karl Koch, 23 anos de Hanover."
+  },
+  {
+   "i": 156,
+   "ok": "13/22",
+   "texto": "No dia vinte e três de maio de mil novecentos e oitenta e nove, ele saiu do trabalho no carro para almoçar.",
+   "ouvido": "No dia 23 de maio de 1989, ele saiu do trabalho no carro para almoçar."
+  },
+  {
+   "i": 174,
+   "ok": "2/9",
+   "texto": "Karl nasceu em mil novecentos e sessenta e cinco.",
+   "ouvido": "nasceu em 1965."
+  },
+  {
+   "i": 175,
+   "ok": "3/6",
+   "texto": "Morreu com vinte e três anos.",
+   "ouvido": "Morreu com 23 anos."
+  },
+  {
+   "i": 176,
+   "ok": "3/6",
+   "texto": "Sumiu no dia vinte e três.",
+   "ouvido": "Sumiu no dia 23."
+  },
+  {
+   "i": 189,
+   "ok": "9/14",
+   "texto": "Em fevereiro de mil novecentos e noventa, o tribunal de Celle julgou o caso.",
+   "ouvido": "Em fevereiro de 1990, o tribunal de Selle julgou o caso."
+  },
+  {
+   "i": 194,
+   "ok": "8/15",
+   "texto": "Em mil novecentos e noventa e oito, a vida de Karl virou filme na Alemanha.",
+   "ouvido": "Em 1998, a vida de Carl virou filme na Alemanha."
+  },
+  {
+   "i": 195,
+   "ok": "3/6",
+   "texto": "O título era vinte e três.",
+   "ouvido": "O título era 23."
+  }
+ ],
+ "pausa_mediana": 0.6
+}

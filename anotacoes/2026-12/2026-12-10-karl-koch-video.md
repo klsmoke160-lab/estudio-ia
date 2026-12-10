@@ -48,3 +48,9 @@ Refiz a capa no padrão "rosto no centro" (`capa_rosto.py`). A R1 tem o texto "O
 O dono avisou que a 2b "não tá indo". Como a parte 1, com 7,9 mil caracteres, passou, a suspeita é o filtro de conteúdo: a 2b concentra a descrição da morte. Suavizei 13 frases sem mudar os fatos, tirei o apóstrofo e dividi em 2b1 e 2b2. O plano e o ensaio foram atualizados; todas as regras continuam achando a frase delas.
 
 **Lição:** no DarkPlanner, descrever morte e fogo com termos diretos ("carbonizado", "ateou fogo ao próprio corpo") pode travar. Escrever já pensando nisso.
+
+## Vídeo final
+
+- **Parte 1:** o dono reclamou que a voz parava toda hora. A parte 1 saiu no modo `--leve` (só 4 pausas, entre capítulos) e o áudio veio limpo.
+- **Montagem:** juntei 1 + 2a + 2b e alinhei com `--original`. Cuidado: o alinhador abre 3,5 s para a cartela de título, então a voz do vídeo precisa ser a versão alinhada (mesmo nível da crua), não a junção direta.
+- **Resultado:** `render/karl-koch.mp4`, 14:10, com 226 planos. Conferi a folha de quadros, o brilho de cada plano (nenhum escuro) e a sincronia em 4 pontos, com a fala ouvida batendo com a legenda. Os capítulos da descrição foram atualizados.

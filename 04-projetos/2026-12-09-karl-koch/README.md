@@ -1,6 +1,6 @@
 # Karl Koch: o hacker que caçava os Illuminati
 
-> Data: 2026-12-09 · Tipo: projeto · Status: montado em ensaio, aguardando a narração
+> Data: 2026-12-09 · Tipo: projeto · Status: vídeo final pronto (14:10), aguardando aprovação do dono
 
 **Resumo:** documentário longo do Rasura sobre Karl Koch, o hacker de Hannover que acreditava nos Illuminati, participou da venda de dados ao KGB, se entregou e foi achado carbonizado numa floresta em 1989. O roteiro tem cerca de 2.300 palavras e 11 capítulos (cerca de 15 min). Regra do vídeo: separar o que é documento do que é lenda. O tema saiu do niche finder de seitas de 09/12, escolhido pelo dono.
 
@@ -19,10 +19,10 @@ Pesquisa: [03-referencias/analises/2026-12-09-karl-koch.md](../../03-referencias
 
 - [x] 1. Ideia e critério de pronto
 - [x] 2. Roteiro (`roteiro-completo.txt`) e versões para o DarkPlanner (`-pausas-parte1.txt`, 7,9 mil caracteres; `-pausas-parte2.txt`, 9,7 mil, também dividida em `-parte2a.txt` e `-parte2b.txt`)
-- [ ] 3. Narração (dono, DarkPlanner): chegaram a 2a (3:17) e a 2b (4:57) em 10/12, conferidas por transcrição sem falta de frase; falta a parte 1
+- [x] 3. Narração (dono, DarkPlanner): parte 1 leve (5:47), 2a (3:17) e 2b (4:57), conferidas por transcrição sem falta de frase
 - [x] 4. Documentos, fotos e filmes com licença (`docs/LISTA.md`)
 - [x] 5. Capa, título e descrição (`render/capa-J1.jpg`, `capa-J2.jpg`, `publicacao-youtube.md`)
-- [ ] 6. Montagem, som e revisão (plano em `motor/plano.py`, ensaio mudo renderizado; falta trocar pelo áudio real)
+- [x] 6. Montagem, som e revisão: `render/karl-koch.mp4` (envio: `karl-koch-envio.mp4`), 226 planos, voz original −21 LUFS, sincronia conferida em 4 pontos, nenhum plano escuro
 
 ## Gancho (regra em `06-metodo/ganchos.md`)
 
@@ -55,3 +55,7 @@ O DarkPlanner não aceitou a parte 2b. Ela concentrava as palavras sobre a morte
 ## Parte 1 com menos pausas (10/12)
 
 O dono disse que a voz parava toda hora na parte 1. Saiu a `roteiro-darkplanner-parte1-leve.txt` (`motor/darkplanner.py --leve`): sem pausa entre frases, só 1,2 s entre capítulos (4 pausas no total, antes eram mais de 60). Corrige também o "Illuminatus! <pausa> ," da versão antiga, que o dono ainda estava usando.
+
+## Vídeo final (10/12)
+
+As três partes foram juntadas com 1,5 s de silêncio no começo e entre elas (`narracao/voz_juntada.wav`, 14:06). O `tratar_narracao.py --original` alinhou o texto e abriu os 3,5 s da cartela de título. O resultado (`narracao_tratada.wav`, 14:10) tem o mesmo nível da voz crua, −21 LUFS e pico −0,5 dB, e virou o `voz_original.wav`. Sem isso, a fala sairia do tempo depois do título. Os tempos dos capítulos da descrição saíram da linha do tempo real.

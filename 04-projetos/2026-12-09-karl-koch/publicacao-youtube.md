@@ -1,8 +1,8 @@
 # Karl Koch: publicação no YouTube
 
-> Data: 2026-12-10 · Tipo: publicação · Status: rascunho, os tempos dos capítulos saem do áudio real
+> Data: 2026-12-10 · Tipo: publicação · Status: pronto para publicar
 
-**Resumo:** título, capa, descrição, capítulos e tags do vídeo sobre Karl Koch. Ficam no formato de frase completa, com o fato e a tensão, como no Bohemian Grove. Os tempos dos capítulos serão trocados pelos da narração real quando ela chegar.
+**Resumo:** título, capa, descrição, capítulos e tags do vídeo sobre Karl Koch. Ficam no formato de frase completa, com o fato e a tensão, como no Bohemian Grove.
 
 ## Título
 
@@ -37,18 +37,18 @@ Em 1989, o corpo de um hacker de 23 anos foi encontrado queimado numa floresta d
 
 Neste vídeo: como um garoto de Hannover virou "Hagbard", como um astrônomo americano descobriu a invasão por causa de 75 centavos e montou uma armadilha com documentos falsos, e o que os documentos dizem, e o que não dizem, sobre a morte na floresta.
 
-CAPÍTULOS (tempos provisórios)
+CAPÍTULOS
 0:00 Abertura
 1:02 O livro do pai
-2:30 Hagbard
-3:45 Berlim Oriental
-5:24 Setenta e cinco centavos
-7:00 A armadilha
-8:40 O garoto que queria sair
-10:20 A noite de dois de março
-11:20 O último almoço
-12:50 O número vinte e três
-14:10 O que dá para afirmar
+2:14 Hagbard
+3:15 Berlim Oriental
+4:31 Setenta e cinco centavos
+5:49 A armadilha
+7:25 O garoto que queria sair
+9:07 A noite de dois de março
+9:58 O último almoço
+11:11 O número vinte e três
+12:21 O que dá para afirmar
 
 FONTES
 - Clifford Stoll, "Stalking the Wily Hacker", Communications of the ACM, vol. 31, n. 5, maio de 1988 (cópia no National Security Archive)
