@@ -12,6 +12,13 @@
 - Capa R3 (`capa/capa-R3.json`): rosto no centro-esquerda, só a pirâmide como pista, "O QUE ELE / SABIA?" em negrito com tarja, seta do texto até o olho. Conferida em 336×189 ao lado da R1 e da referência de 1,69 mi.
 - `publicacao-youtube.md`: R3 principal; R1 e R2 no "Testar e comparar".
 
+## Aula de títulos (mesmo curso, módulo 9)
+
+- Análise: `03-referencias/analises/2026-12-11-aula-titulos-project-dark.md` (8 slides; faltam os das fórmulas número, pergunta e contraste).
+- Método novo: `06-metodo/titulos.md`, ligado no `_LEIA.md` da pasta.
+- Título do Karl Koch conferido: 48 caracteres, fórmula de curiosidade com contraste, sem repetir a capa. Sugerida uma opção de teste (verdade oculta).
+- Decisão aberta: maiúsculas em PT-BR (curso: frase normal; Mistère: Title Case).
+
 ## Pendente
 
 - O dono ainda não escolheu o próximo tema entre os 5 do niche finder de 10/12.
