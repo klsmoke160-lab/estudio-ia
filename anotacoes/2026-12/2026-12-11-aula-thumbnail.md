@@ -22,3 +22,10 @@
 ## Pendente
 
 - O dono ainda não escolheu o próximo tema entre os 5 do niche finder de 10/12.
+
+## Niche finder: desaparecimentos e casos sem solução
+
+- O dono pediu o niche finder; comecei com acidentes nucleares, o dono pediu outro assunto e escolheu "desaparecimentos e casos sem solução". A primeira rodada foi parada e apagada.
+- 299 canais conferidos, 14 novos passaram. Análise e 5 temas: `03-referencias/analises/2026-12-11-niche-finder-desaparecimentos-temas.md`. Dados em `03-referencias/modelagem/2026-12-11-niche-finder-desaparecimentos/`.
+- Obstáculo: depois da rodada, o YouTube recusou o yt-dlp (429 e pedido de login). As capas vieram do i.ytimg.com, que continuou aberto.
+- Recomendado: Operação Prato com a Ilha dos Caranguejos (1977). Esperando a escolha do dono.
