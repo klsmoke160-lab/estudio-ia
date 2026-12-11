@@ -1,0 +1,108 @@
+{
+ "reconhecido_pct": 90.8,
+ "fracas": [
+  {
+   "i": 0,
+   "ok": "3/12",
+   "texto": "Vinte e oito de maio de mil novecentos e cinquenta e nove.",
+   "ouvido": "de maio de 1959,"
+  },
+  {
+   "i": 12,
+   "ok": "15/26",
+   "texto": "No dia vinte e três de janeiro de mil novecentos e cinquenta e nove, dez pessoas saíram de Sverdlovsk, a cidade que hoje se chama Ecaterimburgo.",
+   "ouvido": "No dia 23 de janeiro de 1959, 10 pessoas saíram de Sverdlovsk, a cidade que hoje se chama Ekaterinburgo."
+  },
+  {
+   "i": 16,
+   "ok": "4/9",
+   "texto": "Rustem Slobodin, Yuri Krivonischenko e Nikolai Thibeaux-Brignolle, jovens engenheiros.",
+   "ouvido": "Yuri Kryvonyshenko e Nikolaj Tbobrynjol, jovens engenheiros."
+  },
+  {
+   "i": 19,
+   "ok": "7/11",
+   "texto": "Mais de trezentos quilômetros, em dezesseis a dezoito dias, no inverno.",
+   "ouvido": "Mais de 300 km em 16 a 18 dias no inverno. Era"
+  },
+  {
+   "i": 21,
+   "ok": "13/19",
+   "texto": "O documento de mil novecentos e cinquenta e nove diz que todos tinham boa preparação, equipamento e comida suficientes.",
+   "ouvido": "época. O documento de 1959 diz que todos tinham boa preparação, equipamento e comida suficientes."
+  },
+  {
+   "i": 40,
+   "ok": "6/9",
+   "texto": "umas cinco da tarde do dia primeiro de fevereiro.",
+   "ouvido": "da tarde do dia 1º de fevereiro."
+  },
+  {
+   "i": 68,
+   "ok": "4/8",
+   "texto": "Cento e oitenta metros acima, estava Rustem Slobodin.",
+   "ouvido": "metros acima estava Huston Slobodin, 150"
+  },
+  {
+   "i": 69,
+   "ok": "4/7",
+   "texto": "Cento e cinquenta metros depois, Zina Kolmogorova.",
+   "ouvido": "metros depois Zina Kolmogorova."
+  },
+  {
+   "i": 73,
+   "ok": "5/10",
+   "texto": "O relógio de Slobodin marcava oito e quarenta e cinco.",
+   "ouvido": "O relógio de Slobodin marcava 8"
+  },
+  {
+   "i": 74,
+   "ok": "3/8",
+   "texto": "O de Dyatlov, cinco e trinta e um.",
+   "ouvido": "O de Dyatlov, 5"
+  },
+  {
+   "i": 81,
+   "ok": "5/10",
+   "texto": "Eram Lyudmila Dubinina, Semyon Zolotaryov, Nikolai Thibeaux-Brignolle e Alexander Kolevatov.",
+   "ouvido": "um Lyudmila Dubnina, Semyon Zolotaryov, Nikolaj Tbobrinyoli e Aleksander Kolevatov."
+  },
+  {
+   "i": 138,
+   "ok": "13/19",
+   "texto": "O problema é que os voluntários de mil novecentos e cinquenta e nove não viram sinal claro de avalanche.",
+   "ouvido": "O problema é que os voluntários de 1959 não viram sinal claro de avalanche."
+  },
+  {
+   "i": 141,
+   "ok": "11/17",
+   "texto": "Sessenta anos depois, em fevereiro de dois mil e dezenove, a Procuradoria-Geral da Rússia reabriu o caso.",
+   "ouvido": "60 anos depois, em fevereiro de 2019, a Procuradoria Geral da Rússia reabriu o caso."
+  },
+  {
+   "i": 145,
+   "ok": "10/16",
+   "texto": "Em onze de julho de dois mil e vinte, o promotor Andrei Kuryakov anunciou o resultado.",
+   "ouvido": "Em 11 de julho de 2020, o promotor Andrei Kuriyakov anunciou o resultado."
+  },
+  {
+   "i": 158,
+   "ok": "12/20",
+   "texto": "Johan Gaume e Alexander Puzrin usaram uma ideia que estava no próprio documento de mil novecentos e cinquenta e nove:",
+   "ouvido": "Johann Gaume e Alexander Pussrin usaram uma ideia que estava no próprio documento de 1959."
+  },
+  {
+   "i": 178,
+   "ok": "11/17",
+   "texto": "Em mil novecentos e sessenta e três, uma placa em memória dos nove foi colocada na montanha.",
+   "ouvido": "Em 1963, uma placa em memória dos nove foi colocada na montanha."
+  },
+  {
+   "i": 180,
+   "ok": "1/2",
+   "texto": "Passo Dyatlov.",
+   "ouvido": "passo de Atlov."
+  }
+ ],
+ "pausa_mediana": 0.44
+}
