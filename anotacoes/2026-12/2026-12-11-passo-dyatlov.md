@@ -1,8 +1,8 @@
 # Vídeo novo: Passo Dyatlov
 
-> Data: 2026-12-11 · Tipo: anotação · Status: em andamento
+> Data: 2026-12-11 · Tipo: anotação · Status: concluído
 
-**Resumo:** o dono escolheu o Passo Dyatlov na segunda lista do niche finder de desaparecimentos. Pesquisa feita com a decisão original de 1959 e roteiro de 15 minutos pronto, em 3 partes para o DarkPlanner. Próximo passo: o dono grava a narração.
+**Resumo:** o dono escolheu o Passo Dyatlov na segunda lista do niche finder de desaparecimentos. Pesquisa feita com a decisão original de 1959 e roteiro de 15 minutos pronto, em 3 partes para o DarkPlanner. A narração chegou no mesmo dia, e o vídeo foi montado, revisado e entregue com capa e texto de publicação.
 
 ## O que foi feito
 
@@ -15,3 +15,13 @@
 
 - O Commons voltou a limitar os pedidos (erro 429) no meio da busca de fotos; a busca das fotos do grupo fica para a etapa de imagens.
 - O YouTube recusou o yt-dlp desde a rodada do niche finder; a pesquisa de capas de referência fica para depois da narração.
+
+## Montagem (depois da narração)
+
+- **Narração:** um áudio só, de 804,6 s. A transcrição (faster-whisper) bate 0,92 com o roteiro, e nenhuma frase falta.
+- **OCR em russo:** instalei `tesseract-ocr-rus` pelo apt, porque o GitHub devolveu 403. Doc novo: `02-ferramentas/tesseract-ocr.md`. As caixas de cada linha das folhas 384–387, 370 e 301 viraram o marca-texto do `doc_motor`.
+- **Filmes:** 6 do archive.org (Exército dos EUA). O "Arctic Night" era outro conteúdo (Berlim) e ficou de fora.
+- **Erro achado na revisão:** a neve, com o tom forte de um canal só, virava um quadro vermelho ou azul liso. Troquei os filmes para preto e branco frio. Também tirei 3 rótulos que cobriam a lista de nomes.
+- **Pegadinha do doc_motor:** `render` sem números refaz todos os planos. Para refazer só alguns, passe os índices (`render 23 24 25`).
+- **Capa:** pesquisa das 16 capas mais vistas lendo a página de resultados do YouTube (o yt-dlp segue bloqueado). Feita com `capa_rosto.py`, com a barraca real circulada no lugar do rosto.
+- **Pendente do dono:** copiar o autor dos mapas do Commons para a descrição (a API deu 429).

@@ -88,10 +88,9 @@ ESTILO = dict(cinema=True, tint=T_, grade_filme=GRADE, dur_plano=4.0, zoom=0.045
                       (_M / "piano-horror-francisco-alvear.mp3", "O QUE DÁ PARA AFIRMAR", -17)])
 AVISO = "DOCUMENTOS ORIGINAIS · FILMES DE ARQUIVO PÚBLICO ILUSTRATIVOS"
 
+# a lista dos dez nomes ocupa o canto do capítulo DEZ ESQUIADORES: sem rótulos ali (sobrepunham, 11/12)
 KEY = [("Vinte e oito de maio de mil novecentos e cinquenta e nove", "28/05/1959"), ("a trinta graus abaixo de zero", "−30 °C"),
-       ("No dia vinte e três de janeiro", "23/01/1959"), ("Mais de trezentos quilômetros", "+300 KM"),
-       ("categoria três", "CATEGORIA III"), ("No dia vinte e oito de janeiro", "28/01/1959"),
-       ("às três horas da tarde", "15:00"), ("uns quinhentos metros para a esquerda", "500 M"),
+       ("No dia vinte e três de janeiro", "23/01/1959"), ("às três horas da tarde", "15:00"), ("uns quinhentos metros para a esquerda", "500 M"),
        ("altura mil e setenta e nove", "ALTURA 1079"), ("entre vinte e cinco e trinta graus", "−25 A −30 °C"),
        ("umas cinco da tarde", "~17:00"), ("telegrama no dia doze de fevereiro", "12/02/1959"),
        ("No dia vinte, saiu", "20/02/1959"), ("No dia vinte e seis de fevereiro", "26/02/1959"),

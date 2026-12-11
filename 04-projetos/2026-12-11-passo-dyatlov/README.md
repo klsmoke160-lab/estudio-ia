@@ -1,6 +1,6 @@
 # Passo Dyatlov: a "força da natureza" de 1959
 
-> Data: 2026-12-11 · Tipo: projeto · Status: roteiro pronto, esperando a narração do dono
+> Data: 2026-12-11 · Tipo: projeto · Status: vídeo montado, pronto para revisão do dono
 
 **Resumo:** documentário longo do Rasura sobre os nove esquiadores que morreram nos Urais em fevereiro de 1959. O fio do vídeo é a decisão soviética que encerrou o caso (28/05/1959): o que ela diz, o que deixou de fora e o que a reabertura de 2019–2020 e o estudo de 2021 explicaram. Tema escolhido pelo dono na segunda lista do niche finder de desaparecimentos.
 
@@ -20,10 +20,17 @@ Pesquisa: [03-referencias/analises/2026-12-11-passo-dyatlov.md](../../03-referen
 
 - [x] 1. Ideia e critério de pronto
 - [x] 2. Roteiro (`roteiro-completo.txt`) e versões para o DarkPlanner: `roteiro-darkplanner-parte1.txt` (Abertura a A barraca, 4,6 mil caracteres), `-parte2.txt` (O cedro a O que o documento não diz, 4,6 mil) e `-parte3.txt` (As explicações ao fim, 4,1 mil)
-- [ ] 3. Narração (dono, DarkPlanner) e aprovação do áudio
-- [ ] 4. Documentos, fotos e mapas com licença (`docs/LISTA.md`)
-- [ ] 5. Capa por referência, título e descrição (`publicacao-youtube.md`)
-- [ ] 6. Montagem, som e revisão
+- [x] 3. Narração: o dono mandou um áudio único do DarkPlanner (804,6 s); a transcrição bate 92% com o roteiro, e as diferenças são só número escrito por extenso e grafia de nome. Tratada com `tratar_narracao.py --original`.
+- [x] 4. Documentos, fotos e mapas com licença (`docs/LISTA.md`). As frases citadas foram marcadas na folha original por OCR em russo (`02-ferramentas/tesseract-ocr.md`).
+- [x] 5. Capa por referência (`capa/capa-A.jpg` principal, `capa-B.jpg` teste; análise em `03-referencias/analises/2026-12-11-capas-passo-dyatlov.md`), título e descrição (`publicacao-youtube.md`)
+- [x] 6. Montagem (`motor/plano.py`, 206 planos), som e revisão quadro a quadro: `render/passo-dyatlov.mp4` (13 min 32 s) e `render/passo-dyatlov-envio.mp4`
+
+## Decisões da montagem
+
+- **Cor dos filmes:** o tom forte de cada capítulo (vermelho, azul…) transformava a neve numa mancha de cor só. Os filmes vão em preto e branco frio (`GRADE` no plano). Os documentos mantêm o papel amarelado.
+- **Lista dos dez nomes** no capítulo "Dez esquiadores", que cresce conforme a narração. Sem rótulos de data nesse trecho, porque sobrepunham a lista.
+- **Volume:** voz original sem ganho, como o dono pede (−21,5 LUFS, igual ao Karl Koch).
+- Sem fotos dos corpos e sem fotos do grupo (licença não conferida). Filmes do Exército dos EUA, ilustrativos, com aviso na abertura.
 
 ## Gancho (regra em `06-metodo/ganchos.md`)
 
