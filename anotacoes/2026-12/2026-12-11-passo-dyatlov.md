@@ -25,3 +25,4 @@
 - **Pegadinha do doc_motor:** `render` sem números refaz todos os planos. Para refazer só alguns, passe os índices (`render 23 24 25`).
 - **Capa:** pesquisa das 16 capas mais vistas lendo a página de resultados do YouTube (o yt-dlp segue bloqueado). Feita com `capa_rosto.py`, com a barraca real circulada no lugar do rosto.
 - **Pendente do dono:** copiar o autor dos mapas do Commons para a descrição (a API deu 429).
+- **Capa minimalista (pedido do dono):** `capa-M1` (foto, círculo e "FUGIRAM / DE QUÊ?") virou a principal, e `capa-M2` (só foto e "DE QUÊ?") ficou para teste. Saíram o documento, a seta e a textura do fundo.

@@ -16,7 +16,11 @@ Tem 55 caracteres. Traz a busca ("Passo Dyatlov") e o fato mais estranho que o d
 
 ## Capa
 
-- **Principal:** `capa/capa-A.jpg` mostra a barraca real de 26/02/1959 circulada, a folha 385 com "cortada por dentro" grifado e o texto "FUGIRAM / DE QUÊ?" com seta.
+Versão minimalista feita a pedido do dono em 11/12: só a foto da barraca e o texto, sem o documento, sem seta e sem textura no fundo.
+
+- **Principal (minimalista):** `capa/capa-M1.jpg`, com a barraca real de 26/02/1959, um círculo vermelho e "FUGIRAM / DE QUÊ?".
+- **Minimalista, para teste:** `capa/capa-M2.jpg`, só a foto e "DE QUÊ?" em tarja vermelha, sem círculo.
+- **Anterior (mais elementos):** `capa/capa-A.jpg` mostra a barraca real de 26/02/1959 circulada, a folha 385 com "cortada por dentro" grifado e o texto "FUGIRAM / DE QUÊ?" com seta.
 - **Teste:** `capa/capa-B.jpg` usa a mesma barraca com a folha 387 grifada em "força da natureza" e o texto "QUE / FORÇA?".
 - As versões `-336.jpg` mostram a capa no tamanho da lista do YouTube.
 
