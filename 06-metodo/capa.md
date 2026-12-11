@@ -25,3 +25,9 @@
    - O estilo anterior (Anton creme e vermelho, `capa_doc.py`) fica só para comparar no "Testar e comparar".
 4. **Conferir em 336×189** e entregar duas: a principal e uma para o "Testar e comparar".
 5. **Texto da capa só com o que o documento prova** (regra de `ganchos.md`).
+6. **Teste final antes de entregar** (aula de thumbnail do Project Dark, `03-referencias/analises/2026-12-11-aula-thumbnail-project-dark.md`):
+   - **um ponto focal só:** o rosto e uma pista no máximo; polaroide que não serve à pergunta sai;
+   - **texto de 3 a 4 palavras em fonte grossa** (`"fonte": "serif-reta-negrito.ttf"` no `capa_rosto.py`), com a palavra-chave em tarja vermelha (4.º item da linha `true`);
+   - **seta ligando a pergunta à pista**, sem entregar a resposta;
+   - **capa e título se completam:** a capa dá a emoção e a pergunta, o título dá o fato e as palavras da busca; nenhum repete o outro;
+   - responder às 5 perguntas: entende em 1 segundo? um foco sem competição? lê no celular (336×189)? desperta curiosidade sem entregar? o vídeo cumpre a promessa?

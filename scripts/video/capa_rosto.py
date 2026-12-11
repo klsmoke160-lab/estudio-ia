@@ -7,7 +7,7 @@ capa.json:
 {"rosto": {"arq": "recorte.png", "altura": 760, "cx": 640, "base": 760, "corte_y": [0, 0.62]},   (corte_y: faixa do recorte usada, em fração da altura)
  "fundo": {"cor": [120, 8, 10], "textura": "quadro.png"},                                          (textura opcional, entra escura e vermelha)
  "polaroides": [{"arq": "foto.png", "caixa": [x0,y0,x1,y1], "marcas": [[...]], "largura": 380, "pos": [x, y], "giro": -8, "borda": 14}],
- "linhas": [["A QUEDA", "branco", 96], ["DUROU 2:45", "vermelho", 110]], "texto_xy": [60, 70],
+ "linhas": [["A QUEDA", "branco", 96], ["DUROU 2:45", "vermelho", 110, true]], "texto_xy": [60, 70], "fonte": "serif-reta-negrito.ttf",   (4.º item true = tarja vermelha; fonte opcional)
  "simbolos": [{"arq": "selo.png", "largura": 330, "pos": [x, y], "giro": 12, "tira_branco": true, "frente": false}],   (logo ou emblema; tira_branco apaga o fundo branco ligado às bordas)
  "seta": [[x0, y0], [x1, y1], curva]}
 """
@@ -80,9 +80,12 @@ def rosto(tela, r):
 
 def texto(tela, c):
     x, y = c.get("texto_xy", [60, 70])
-    for txt, cor, tam in c.get("linhas", []):
-        fonte = ImageFont.truetype(str(F / "serif-reta.ttf"), tam); bb = fonte.getbbox(txt); tw, th = bb[2] - bb[0], bb[3]
-        cam = Image.new("RGBA", (tw + 40, th + 40), (0, 0, 0, 0)); ImageDraw.Draw(cam).text((20 - bb[0], 20), txt, font=fonte, fill=CORES[cor])
+    for linha in c.get("linhas", []):
+        txt, cor, tam = linha[:3]; tarja = len(linha) > 3 and linha[3]   # 4.º item true: texto branco sobre tarja vermelha
+        fonte = ImageFont.truetype(str(F / c.get("fonte", "serif-reta.ttf")), tam); bb = fonte.getbbox(txt); tw, th = bb[2] - bb[0], bb[3]
+        cam = Image.new("RGBA", (tw + 40, th + 40), (0, 0, 0, 0)); dc = ImageDraw.Draw(cam)
+        if tarja: dc.rectangle((4, 20 + bb[1] - 14, tw + 36, 20 + th + 12), fill=CORES["vermelho"]); cor = "branco"
+        dc.text((20 - bb[0], 20), txt, font=fonte, fill=CORES[cor])
         cam = cam.resize((int(cam.width * 0.86), cam.height), Image.LANCZOS)
         sh = cam.getchannel("A").filter(ImageFilter.GaussianBlur(9)).point(lambda v: min(255, v * 2))
         tela.paste((0, 0, 0), (x - 20 + 5, y - 20 + 7), sh); tela.paste(cam, (x - 20, y - 20), cam); y += int(tam * 1.0)

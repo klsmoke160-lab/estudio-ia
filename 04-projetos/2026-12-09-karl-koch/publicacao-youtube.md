@@ -24,12 +24,13 @@ Opções:
 
 Refeita no dia 10/12 a partir das capas de referência do caso (`03-referencias/analises/2026-12-10-capas-karl-koch.md`). O dono achou ruins as J1 e J2.
 
-- **Principal:** `render/capa-R1.jpg`.
-  - O Karl Koch real (1985, Schnittwerk, CC BY-SA 4.0) recortado no centro, sobre vermelho-escuro.
-  - À esquerda, a pirâmide da nota de um dólar, com o olho circulado.
-  - À direita, a floresta (*Redwood Saga*, 1940).
-  - Texto: "O QUE ELE / SABIA?".
-- **Teste:** `render/capa-R2.jpg`, sem texto e com o trecho grifado do artigo de Stoll.
+- **Principal:** `render/capa-R3.jpg`, refeita em 11/12 pela aula de thumbnail (`03-referencias/analises/2026-12-11-aula-thumbnail-project-dark.md`).
+  - O Karl Koch real (1985, Schnittwerk, CC BY-SA 4.0) recortado no centro-esquerda, sobre vermelho-escuro.
+  - Uma pista só: a pirâmide da nota de um dólar à direita, com o olho circulado.
+  - Texto em negrito: "O QUE ELE" em branco e "SABIA?" em tarja vermelha.
+  - Seta vermelha saindo do texto até o olho da pirâmide.
+- **Teste 1:** `render/capa-R1.jpg`, a principal anterior (rosto, pirâmide à esquerda, floresta à direita, letra fina).
+- **Teste 2:** `render/capa-R2.jpg`, sem texto e com o trecho grifado do artigo de Stoll.
 - **Anteriores, só para comparar:** `capa-J1.jpg` e `capa-J2.jpg`, no modelo do JFK.
 
 ## Descrição
