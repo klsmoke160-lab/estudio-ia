@@ -1,4 +1,5 @@
 - 11/12 — [Aula de thumbnail aplicada na capa do Karl Koch](2026-12-11-aula-thumbnail.md)
+- 11/12 — [Vídeo novo: Passo Dyatlov](2026-12-11-passo-dyatlov.md)
 - 10/12 — [Vídeo novo: Karl Koch, o hacker do número 23](2026-12-10-karl-koch-video.md)
 - 09/12 — [Niche finder: rodada de 09/12](2026-12-09-niche-finder.md)
 - 08/12 — [Vídeo novo: a pistola de infarto da CIA](2026-12-08-pistola-de-infarto.md)
