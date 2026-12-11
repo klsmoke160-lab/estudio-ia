@@ -29,3 +29,4 @@
 - 299 canais conferidos, 14 novos passaram. Análise e 5 temas: `03-referencias/analises/2026-12-11-niche-finder-desaparecimentos-temas.md`. Dados em `03-referencias/modelagem/2026-12-11-niche-finder-desaparecimentos/`.
 - Obstáculo: depois da rodada, o YouTube recusou o yt-dlp (429 e pedido de login). As capas vieram do i.ytimg.com, que continuou aberto.
 - Recomendado: Operação Prato com a Ilha dos Caranguejos (1977). Esperando a escolha do dono.
+- O dono recusou os 5 temas ("Outro") e pediu outros temas da mesma busca. Segunda lista na mesma análise: Alcatraz (recomendado), D. B. Cooper, Dyatlov, Mallory e Irvine, Belchior.

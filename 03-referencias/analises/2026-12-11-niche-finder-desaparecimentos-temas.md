@@ -50,3 +50,24 @@ Conferi a lista de `04-projetos/`: nenhum deles foi feito. A Operação Prato ap
 5. **Air France 447 (2009).**
    - Sinal: 137 mil (125x) em espanhol.
    - Risco: o mesmo da lista de 06/12, canais grandes de aviação já cobrem bem; a causa foi achada, então o "sem solução" não vale.
+
+## Segunda lista: outros 5 temas (o dono recusou os 5 primeiros)
+
+Mesmos dados (`outliers.json`), só casos históricos com documento oficial e que ainda não estão em `04-projetos/` nem na lista de 06/12. Fatos a conferir na pesquisa, como sempre.
+
+1. **A fuga de Alcatraz (1962). Recomendado.**
+   - Sinal: "AI Just Solved the Alcatraz Escape After 64 Years" (First Humans), 1,9 mi, 12x a mediana.
+   - Formato Rasura: três presos saíram da ilha e nunca foram achados. O FBI fechou o caso em 1979, mas a polícia federal dos EUA (US Marshals) ainda mantém o caso aberto. O arquivo do FBI é público (FBI Vault), as fotos são do governo americano e há a carta de 2013, supostamente de John Anglin, que o FBI analisou sem conclusão.
+   - Título (verdade oculta, 49 caracteres): "O Que o FBI Encontrou Depois da Fuga de Alcatraz". Capa: as cabeças falsas de papel machê com a pergunta "ELES MORRERAM?".
+2. **D. B. Cooper (1971).**
+   - Sinal: "He Stole $200,000… Jumped Into a Storm… and Vanished" (Westhaven Films), 57 mil, 8x.
+   - Formato Rasura: sequestrou um avião, pegou 200 mil dólares, saltou de paraquedas e sumiu. Em 1980, 5.800 dólares do resgate apareceram enterrados num rio. O FBI parou a investigação ativa em 2016; o arquivo do caso (NORJAK) é público.
+3. **O Passo Dyatlov (União Soviética, 1959).**
+   - Sinal: o Relatório da Noite fez 60 mil (29x) com "Russia's WORST Mystery (It's Not Dyatlov Pass)", usando o Dyatlov como referência que o público conhece.
+   - Formato Rasura: nove jovens mortos nos Urais, a barraca cortada por dentro, o processo soviético que concluiu "uma força natural irresistível", a revisão da promotoria russa em 2019 e 2020 (avalanche) e o estudo de 2021 na revista *Communications Earth & Environment*.
+4. **Mallory e Irvine no Everest (1924).**
+   - Sinal: "Climbers Who Became Landmarks on Everest" (SUBDESCENT), 429 mil, 45x; e o canal em espanhol do mesmo grupo, 159 mil.
+   - Formato Rasura: os dois sumiram a poucos metros do topo, 29 anos antes da primeira subida oficial. O corpo de Mallory apareceu em 1999; um pé de Irvine, dentro da bota, em 2024. A câmera Kodak, que poderia provar se chegaram ao topo, nunca foi achada. Fotos da expedição de 1924.
+5. **O sumiço de Belchior (2009).**
+   - Sinal: "Belchior: o sumiço e os últimos anos do cantor" (BBC News Brasil), 718 mil.
+   - É brasileiro e procurado, mas foge do estilo do canal: não tem governo nem documento secreto, e a família está viva. Fica como opção se o dono quiser um caso nacional diferente.
