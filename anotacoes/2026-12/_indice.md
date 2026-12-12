@@ -1,3 +1,4 @@
+- 12/12 — [Vídeo novo: a fuga de Alcatraz](2026-12-12-fuga-de-alcatraz.md)
 - 11/12 — [Aula de thumbnail aplicada na capa do Karl Koch](2026-12-11-aula-thumbnail.md)
 - 11/12 — [Vídeo novo: Passo Dyatlov](2026-12-11-passo-dyatlov.md)
 - 10/12 — [Vídeo novo: Karl Koch, o hacker do número 23](2026-12-10-karl-koch-video.md)
