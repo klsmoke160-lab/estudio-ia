@@ -8,4 +8,5 @@
 - **Números:** 160 canais conferidos, 8 canais novos passaram (nenhum em português) e 387 outliers.
 - **Outliers:** calculados à parte a partir do `brutos.json` (vídeo longo com 50 mil views ou mais, pelo menos 3x a mediana do canal, último ano), como na rodada de 11/12.
 - **Achado:** o canal brasileiro Fundo Falso faz 1,1 mi com PC Farias e 230 mil com Celso Daniel: morte de político + perícia contestada + documento.
+- **Segunda lista:** o dono pediu outros temas; 5 novos no fim da análise, o recomendado são os superdólares da Coreia do Norte.
 - **Próximo passo:** o dono escolhe o tema. A produção do Alcatraz continua esperando a narração.

@@ -54,3 +54,25 @@ Conferi `04-projetos/`: nenhum foi feito. Os fatos ainda precisam ser conferidos
 5. **Celso Daniel (Santo André, 2002).**
    - Sinal: 230 mil (3,6x).
    - Formato Rasura: sequestro e morte de um prefeito, com versões diferentes da polícia e do Ministério Público. Mesmo cuidado do PC Farias (pessoas vivas, caso político). Se o 1 for bem, este é o segundo da série.
+
+## Segunda lista: outros 5 temas (o dono pediu outros)
+
+Mesmos dados (`outliers.json`), sem repetir a primeira lista nem `04-projetos/`. Fatos a conferir na pesquisa.
+
+1. **Os superdólares da Coreia do Norte (anos 1990 a 2000s). Recomendado.**
+   - Sinal: "North Korea Printed Better Dollars Than America. So How Did They Get Caught?" (Lume), 2 mi, 5,7x.
+   - Formato Rasura: notas falsas de 100 dólares quase perfeitas, a Operação Royal Charm do FBI e do Serviço Secreto (2005) e a teoria, publicada por jornais suíços e alemães, de que as notas nem eram da Coreia. Documento do governo americano e uma teoria que o próprio vídeo pode testar.
+2. **O massacre da cabana de Keddie (Califórnia, 1981).**
+   - Sinal: 95 mil (4,5x), contado pelo arquivo do xerife.
+   - Formato Rasura: quatro mortos numa cabana de resort, uma menina desaparecida cujo crânio apareceu três anos depois, e uma fita que o xerife tinha guardado. O arquivo do caso foi liberado em parte.
+3. **A Klan e a armadilha para Martin Luther King (Mississippi, 1966).**
+   - Sinal: "The Klan Killed Him to Lure Martin Luther King" (Cold Case Redemption), 149 mil, 7x.
+   - Formato Rasura: o assassinato de Ben Chester White, que, segundo a acusação, era uma isca para atrair King ao Mississippi. Arquivos do FBI e do julgamento de 2003.
+4. **JonBenét Ramsey (Colorado, 1996).**
+   - Sinal: 223 mil (4,4x) com "30 anos depois: por que nunca foi resolvido".
+   - Formato Rasura: o bilhete de resgate de duas páginas e meia, escrito com papel e caneta da própria casa, é o documento central. Risco: caso muito coberto e com família viva.
+5. **O jornalista que cobria os próprios crimes (Macedônia, 2008).**
+   - Sinal: 402 mil (3,2x) num canal grande.
+   - Formato Rasura: Vlado Taneski escrevia reportagens sobre assassinatos com detalhes que só o assassino sabia. Risco: pouco documento público em língua acessível.
+
+Descartados: os vídeos "ESTADO + ANO Cold Case Solved — Arrest Shocks Community" (até 1.940x) têm cara de canal automático e os títulos podem não bater com os fatos (Adam Walsh, 1981, foi encerrado em 2008 sem prisão, porque o suspeito já tinha morrido).
