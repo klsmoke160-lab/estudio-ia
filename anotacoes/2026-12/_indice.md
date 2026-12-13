@@ -1,3 +1,4 @@
+- 13/12 — [Niche finder: crimes históricos](2026-12-13-niche-finder-crimes.md)
 - 12/12 — [Vídeo novo: a fuga de Alcatraz](2026-12-12-fuga-de-alcatraz.md)
 - 11/12 — [Aula de thumbnail aplicada na capa do Karl Koch](2026-12-11-aula-thumbnail.md)
 - 11/12 — [Vídeo novo: Passo Dyatlov](2026-12-11-passo-dyatlov.md)
