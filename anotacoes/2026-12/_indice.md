@@ -1,3 +1,4 @@
+- 15/12 — [Shorts dos 8 vídeos longos sem Short](2026-12-15-shorts-dos-longos.md)
 - 13/12 — [Vídeo novo: a Klan e a isca para Martin Luther King](2026-12-13-klan-armadilha-king.md)
 - 13/12 — [Niche finder: crimes históricos](2026-12-13-niche-finder-crimes.md)
 - 12/12 — [Vídeo novo: a fuga de Alcatraz](2026-12-12-fuga-de-alcatraz.md)

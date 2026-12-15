@@ -1,6 +1,7 @@
 """Short vertical (1080x1920) a partir de um trecho do vídeo final de um documentário do Rasura.
 Uso: python3 scripts/video/short_doc.py <projeto> <video_16x9> <inicio> <fim> <saida.mp4> "GANCHO LINHA 1" "GANCHO LINHA 2" [--cinema]
 --cinema: o vídeo tem faixas pretas de 133 px (o recorte pega só a imagem).
+Aceita o vídeo em qualquer tamanho 16:9 (a versão de envio em 720p também): ele é levado a 1920x1080 antes do recorte.
 Legenda grande gerada da linha do tempo da narração (audio/timeline_novo.json); marca Rasura no topo; cartão final de 2,2 s."""
 import json, subprocess, sys, pathlib, math
 from PIL import Image, ImageDraw, ImageFont
@@ -49,7 +50,7 @@ for n,(a,b,t) in enumerate(blocos):
     dt.append(f"drawtext=fontfile={ANTON}:textfile={tf}:fontsize=84:fontcolor=0xECE6D6:borderw=7:bordercolor=black:x=(w-text_w)/2:y=1430:enable='between(t,{a:.3f},{b:.3f})'")
 D=B-A; FIM=2.2
 RECORTE="[b]crop=1920:814:0:133,scale=2030:860,crop=1080:860[fg];" if CINE else "[b]crop=1920:810:0:110,scale=2039:860,crop=1080:860[fg];"
-fc=(f"[0:v]trim={A}:{B},setpts=PTS-STARTPTS,fps=24,split[a][b];"
+fc=(f"[0:v]scale=1920:1080,trim={A}:{B},setpts=PTS-STARTPTS,fps=24,split[a][b];"
     f"[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=24:2,eq=brightness=-0.25[bg];"
     f"{RECORTE}"
     f"[bg][fg]overlay=0:520[v1];[v1][1:v]overlay=0:0:shortest=1,{','.join(dt)},fade=t=out:st={D-0.25:.2f}:d=0.25,setsar=1,format=yuv420p[v2];"
